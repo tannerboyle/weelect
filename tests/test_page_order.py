@@ -53,6 +53,17 @@ class PageOrder(unittest.TestCase):
         self.assertEqual(titles["arizona-proposition-318"], "Designate school sports teams and private spaces by sex recorded at birth")
         self.assertFalse([k for k, t in titles.items() if t.startswith(("Restrict girls", "Restore and expand", "Further ban"))])
 
+    def test_ballot_titles_full_and_summaries_neutral(self):
+        items = {i["id"]: i for i in ms_mod.items()}
+        for k, it in items.items():
+            self.assertNotIn("abridged", it["ballot_title"], k)   # H1s carry the full official title
+        co = items["colorado-amendment-87"]["ballot_title"]
+        self.assertTrue(co.startswith("Shall state taxes be increased $2.7 billion annually"))
+        self.assertTrue(co.endswith("early child care and education programs?"))
+        self.assertIn("all taxable net income to be taxed at one rate with no added tax on income", co)
+        self.assertTrue(items["arizona-proposition-318"]["summary"].startswith("Proposition 318 would require"))
+        self.assertNotIn("Protect Girls", items["arizona-proposition-318"]["summary"])
+
 
 if __name__ == "__main__":
     unittest.main()
