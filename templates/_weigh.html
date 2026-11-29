@@ -1,0 +1,12 @@
+{# "Weigh it yourself": a neutral close. Points readers to the official text, the record and their officials. No suggested position. #}
+{% macro weigh(text_label, text_url, record_html, contact_html) %}
+<section class="weigh" aria-labelledby="weigh-h">
+  <h2 id="weigh-h">Weigh it yourself</h2>
+  <ul>
+    <li><strong>Read the official text:</strong> <a href="{{ text_url }}" target="_blank" rel="noopener">{{ text_label }}</a>.</li>
+    <li>{{ record_html }}</li>
+    <li>{{ contact_html }}</li>
+  </ul>
+  <p class="fine left">We don&rsquo;t suggest a position.</p>
+</section>
+{% endmacro %}
