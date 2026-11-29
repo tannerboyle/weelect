@@ -14,6 +14,7 @@ import results as rs_mod
 import finance as ft_mod
 import newsletter as nl_mod
 import localdata
+import seo
 from functools import lru_cache
 import requests
 import datetime
@@ -34,7 +35,10 @@ app = Flask(__name__)
 
 # Public base URL used for canonical links, Open Graph tags and the sitemap. Override with SITE_URL
 # (for example when testing on a staging host) so canonicals never point at the wrong site.
-SITE_URL = os.environ.get("SITE_URL", "https://weelect.org").rstrip("/")
+# Normalized to a lowercase scheme and host, so a value like "HTTPS://WEELECT.ORG" can never leak into canonicals.
+SITE_URL = seo.normalize_site_url(os.environ.get("SITE_URL", ""))
+GOOGLE_SITE_VERIFICATION = seo.google_site_verification()   # Search Console "HTML tag" code; unset = no tag
+INDEXNOW_KEY = seo.indexnow_key()   # public by design; served at /<key>.txt
 # TODO(Bob): set these in Render -> Environment (or hard-code them here) before merging.
 # Until they are set, the About page shows a clearly marked [TODO] instead of an address / name.
 CORRECTIONS_EMAIL = os.environ.get("CORRECTIONS_EMAIL", "").strip()
@@ -53,7 +57,9 @@ def _globals():
             "og_image": SITE_URL + OG_IMAGE_PATH,
             "corrections_email": CORRECTIONS_EMAIL,
             "responsible_name": RESPONSIBLE_NAME,
-            "state_codes": STATE_CODES}
+            "state_codes": STATE_CODES,
+            "google_site_verification": GOOGLE_SITE_VERIFICATION,
+            "jsonld_blocks": [seo.jsonld_script(seo.site_jsonld(SITE_URL))] if request.path == "/" else []}
 
 
 @app.after_request
@@ -194,7 +200,9 @@ def measures_item(slug):
         abort(404)
     items = ms_mod.items()
     i = items.index(it)
-    return render_template("measures_item.html", it=it, prev=items[i - 1] if i else None, nxt=items[i + 1] if i + 1 < len(items) else None)
+    faq = seo.measure_faq_jsonld(SITE_URL, it)
+    return render_template("measures_item.html", it=it, prev=items[i - 1] if i else None, nxt=items[i + 1] if i + 1 < len(items) else None,
+                           jsonld_blocks=[seo.jsonld_script(faq)] if faq else [])
 
 
 def _current_name(kind, oid):
@@ -358,8 +366,14 @@ def _https(u):
     return ("https://" + u[7:]) if isinstance(u, str) and u.startswith("http://") else u
 
 
+# Nebraska's one-house Legislature: members are senators. D.C.: members of the Council of the District of Columbia.
+UNICAMERAL_TITLES = {"NE": "State Senator", "DC": "Councilmember"}
+
+
 def state_summary(p, role):
     chamber = {"upper": "State Senator", "lower": "State Representative", "mayor": "Mayor"}.get(role["type"], role["type"])
+    if role["type"] == "legislature":   # unicameral bodies Open States labels just "legislature"
+        chamber = UNICAMERAL_TITLES.get(p.get("state"), chamber)
     return {"id": p["id"], "kind": "st", "name": p["name"], "initials": initials(p["name"]), "party": party_label(p["party"]),
             "pclass": party_class(p["party"]), "office": chamber,
             "where": (f'{p["state"]} district {role["district"]}' if role["district"] else (role["place"] or "").replace("_", " ").title()),
@@ -573,7 +587,8 @@ def fed_profile(bioguide):
         notable = []
     return render_template("profile.html", p=s, notable=notable, votes=vlist, votes_error=verr, votes_note=vnote, since=l["terms"][0]["start"][:4], term_end=t.get("end"),
                            contact=contact, links=links, bills=bills, bills_error=bills_error,
-                           has_key=bool(CONGRESS_KEY), kind="fed")
+                           has_key=bool(CONGRESS_KEY), kind="fed",
+                           jsonld_blocks=[seo.jsonld_script(seo.fed_person_jsonld(SITE_URL, l, s, soc))])
 
 
 @app.route("/official/st/<pid>")
@@ -589,7 +604,8 @@ def st_profile(pid):
     for o in p["offices"][:3]:
         contact[f'{(o.get("classification") or "office").title()} office'] = ", ".join(x for x in (o.get("address"), o.get("voice")) if x)
     return render_template("profile.html", p=s, notable=[], votes=None, votes_error=None, votes_note=None, since=None, term_end=None, contact=contact, links=links,
-                           bills=None, bills_error=None, has_key=False, kind="st")
+                           bills=None, bills_error=None, has_key=False, kind="st",
+                           jsonld_blocks=[seo.jsonld_script(seo.state_person_jsonld(SITE_URL, p, s))])
 
 
 @app.route("/BingSiteAuth.xml")
@@ -598,33 +614,72 @@ def bing_site_auth():
     return Response(body, mimetype="application/xml")
 
 
+@app.route(f"/{INDEXNOW_KEY}.txt")
+def indexnow_key_file():
+    """IndexNow ownership check: search engines fetch this to confirm pings for weelect.org came from us."""
+    return Response(INDEXNOW_KEY, mimetype="text/plain")
+
+
+# AI and answer-engine crawlers are named explicitly so it is clear they are welcome; they share the rules
+# of the "*" group (one group, several User-agent lines, per RFC 9309).
+AI_CRAWLERS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
+               "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Amazonbot",
+               "Meta-ExternalAgent", "DuckAssistBot", "MistralAI-User")
+
+
 @app.route("/robots.txt")
 def robots_txt():
-    body = ("User-agent: *\n"
+    # /newsletter (the public signup page) is crawlable and in the sitemap; only its form-post and email-confirm
+    # endpoints are kept out, so the two files agree.
+    body = ("User-agent: *\n" + "".join(f"User-agent: {ua}\n" for ua in AI_CRAWLERS) +
             "Allow: /\n"
+            "Allow: /newsletter\n"
             "Disallow: /lookup\n"
             "Disallow: /city-interest\n"
             "Disallow: /shop/\n"
-            "Disallow: /newsletter/\n"
+            "Disallow: /newsletter/subscribe\n"
+            "Disallow: /newsletter/confirm\n"
             f"\nSitemap: {SITE_URL}/sitemap.xml\n")
     return Response(body, mimetype="text/plain")
+
+
+def sitemap_urls():
+    """[(path, lastmod or None)] for every public page in the sitemap. lastmod is the newest real date we have for
+    that page's content: dates written in the data (last_reviewed, as_of, CHECKED) and the last git commit that
+    changed its data item or page template (data/lastmod.json, from scripts/build_lastmod.py)."""
+    fd, idate, new = seo.file_date, seo.item_date, seo.newest
+    bs_rev, ms_rev = bs_mod.meta().get("last_reviewed"), ms_mod.meta().get("last_reviewed")
+    fin = ft_mod.doc().get("items", {})
+    vote_t = fd("templates/votes_item.html", "templates/_bothsides.html")
+    meas_t = fd("templates/measures_item.html", "templates/_measure_block.html", "templates/_finance.html", "templates/_results.html")
+    vote_rows = [(f"/votes/{it['id']}", new(bs_rev, idate("votes", it["id"]), vote_t)) for it in bs_mod.items()]
+    meas_rows = [(f"/measures/{it['id']}", new(ms_rev, idate("measures", it["id"]), idate("finance", it["id"]),
+                                                 (fin.get(it["id"]) or {}).get("as_of"), meas_t)) for it in ms_mod.items()]
+    urls = [("/", fd("templates/home.html", "data/elections_2026.json")),
+            ("/support", fd("templates/support.html", "templates/_support.html", "data/shop_copy.json", "data/shop_products.json")),
+            ("/get-involved", new(gi_mod.CHECKED, fd("getinvolved.py", "templates/get_involved.html"))),
+            ("/votes", new(bs_rev, fd("templates/votes_index.html"), *(d for _, d in vote_rows))),
+            ("/measures", new(ms_rev, fd("templates/measures_index.html"), *(d for _, d in meas_rows))),
+            ("/credits", fd("templates/credits.html"))]
+    if not _recap()["empty"]:
+        urls.append(("/results", fd("templates/results_recap.html", "data/official_results.json", "data/officials_elect.json")))
+    if nl_mod.enabled():
+        urls.append(("/newsletter", fd("templates/newsletter.html")))
+    urls += vote_rows + meas_rows
+    prof_t = fd("templates/profile.html")
+    fed_f = fd("data/legislators-current.json", "data/legislators-social-media.json")
+    urls += [(f"/official/fed/{b}", new(idate("fed", b) or fed_f, prof_t)) for b in sorted(FED_BY_ID)]
+    if SITEMAP_INCLUDE_STATE:   # ~7,700 thinner pages; off by default (see PR notes)
+        st_f = fd("data/state_people.json")
+        urls += [(f"/official/st/{pid}", new(idate("st", pid) or st_f, prof_t)) for pid in sorted(STATE_BY_ID)]
+    return urls
 
 
 @app.route("/sitemap.xml")
 def sitemap_xml():
     from xml.sax.saxutils import escape
-    urls = [("/", None), ("/support", None), ("/get-involved", gi_mod.CHECKED), ("/votes", bs_mod.meta().get("last_reviewed")), ("/measures", ms_mod.meta().get("last_reviewed")), ("/credits", None)]
-    if not _recap()["empty"]:
-        urls.append(("/results", None))
-    if nl_mod.enabled():
-        urls.append(("/newsletter", None))
-    urls += [(f"/votes/{it['id']}", bs_mod.meta().get("last_reviewed")) for it in bs_mod.items()]
-    urls += [(f"/measures/{it['id']}", ms_mod.meta().get("last_reviewed")) for it in ms_mod.items()]
-    urls += [(f"/official/fed/{b}", None) for b in sorted(FED_BY_ID)]
-    if SITEMAP_INCLUDE_STATE:   # ~7,700 thinner pages; off by default (see PR notes)
-        urls += [(f"/official/st/{pid}", None) for pid in sorted(STATE_BY_ID)]
     rows = "".join(f"<url><loc>{escape(SITE_URL + path)}</loc>" + (f"<lastmod>{escape(str(last))}</lastmod>" if last else "") + "</url>"
-                   for path, last in urls)
+                   for path, last in sitemap_urls())
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + rows + "</urlset>\n")
     return Response(xml, mimetype="application/xml")

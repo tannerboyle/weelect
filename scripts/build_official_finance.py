@@ -285,9 +285,17 @@ MA_COMM = {  # OCPF CPF ID: display name (as registered)
     95538: "Coalition for Healthy Democracy 2026",
     95547: "Voter Rights MA",
     95549: "Democratic Socialists Against Reactionary Rollbacks",
+    95535: "Committee for Transparency and Democracy",
+    95550: "Democratic Socialists for a Fair Massachusetts",
 }
-MA_ALSO = {95538: ["massachusetts-question-1"], 95549: ["massachusetts-question-5", "massachusetts-question-8"]}
-MA_MEASURES = {"massachusetts-question-3": {"yes": [95538], "no": [95547, 95549]}}
+MA_SHARED = {  # every 2026 question each committee registered on (as listed for the measure pages)
+    95538: ["massachusetts-question-1", "massachusetts-question-3"],
+    95549: ["massachusetts-question-3", "massachusetts-question-5", "massachusetts-question-8"],
+    95550: ["massachusetts-question-1", "massachusetts-question-2", "massachusetts-question-4", "massachusetts-question-7",
+            "massachusetts-question-9"],
+}
+MA_MEASURES = {"massachusetts-question-3": {"yes": [95538], "no": [95547, 95549]},
+               "massachusetts-question-1": {"yes": [95538, 95535, 95550]}}
 
 
 def _get_json(url):
@@ -360,8 +368,9 @@ def build_ma(cache, fetch):
                         entries.append((ma_key(r, nm, is_org), re.sub(r"(?i)\s+c/o\b.*$", "", r.get("streetAddress") or ""),
                                         ca_person(nm) if not is_org else nm, amt, is_org))
                 c = {"name": MA_COMM[cpf], "total": round(total, 2), "url": OCPF_FILER.format(cpf)}
-                if MA_ALSO.get(cpf):
-                    c["also"] = MA_ALSO[cpf]
+                also = [m for m in MA_SHARED.get(cpf, []) if m != slug]
+                if also:
+                    c["also"] = also
                 comms.append(c)
             comms.sort(key=lambda c: -c["total"])
             it[side] = {"committees": comms, "donors": trim(merge_donors(longest_display(entries))),
