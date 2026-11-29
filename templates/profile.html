@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% block title %}{{ p.name }}, {{ p.office }} ({{ p.where }}) – We Elect{% endblock %}
 {% block meta_description %}{{ p.name }}, {{ p.office }}{% if p.where %}, {{ p.where }}{% endif %}: contact information, official links{% if kind == "fed" %} and recent votes with sources{% endif %}. Nonpartisan civic information from We Elect.{% endblock %}
-{% block body %}{% import "_bothsides.html" as B with context %}<p><a href="/">&larr; Find another address</a></p>
+{% block body %}{% import "_bothsides.html" as B with context %}{% import "_weigh.html" as W %}<p><a href="/">&larr; Find another address</a></p>
 <div class="profile p-{{ p.pclass }}"><span class="avatar big">{% if p.photo %}<img src="{{ p.photo }}" alt="Photo of {{ p.name }}" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="initials" hidden aria-hidden="true">{{ p.initials }}</span>{% else %}<span class="initials" role="img" aria-label="No photo available for {{ p.name }}">{{ p.initials }}</span>{% endif %}</span>
 <div><h1>{{ p.name }}</h1><p>{{ p.office }} &middot; {{ p.where }}{% if p.party %} &middot; <span class="party">{{ p.party }}</span>{% endif %}</p>
 {% if since %}<p>In Congress since {{ since }}{% if term_end %}; current term ends {{ term_end }}{% endif %}.</p>{% endif %}</div></div>
@@ -31,4 +31,10 @@
 </article>{% endfor %}</div>
 {% elif kind == "fed" %}<p class="note">No recorded votes on our featured bills were found for this member. <a href="/votes">See the featured votes</a>.</p>
 {% else %}<p class="note">Both-sides summaries currently cover a few notable federal votes. <a href="/votes">See them here</a>.</p>{% endif %}
+{% if kind == "fed" %}{% set rec %}<strong>See how {{ p.name }} voted:</strong> {% if votes %}the recent votes above link to the official roll calls{% else %}the House Clerk and Senate keep the official roll calls{% endif %}; <a href="/votes">key votes</a> add the strongest case for and against.{% endset %}
+{% set txt_label, txt_url = "Bills on Congress.gov", "https://www.congress.gov/member/x/" ~ p.id %}
+{% else %}{% set rec %}<strong>See how {{ p.name }} voted:</strong> the legislature&rsquo;s website has the official roll-call votes.{% endset %}
+{% set txt_label, txt_url = ("bills and records on " ~ p.name ~ "’s official page", links[0][1]) if links else ("Open States", "https://openstates.org") %}{% endif %}
+{% set con %}<strong>Contact {{ p.name }}:</strong> see Contact above.{% endset %}
+{{ W.weigh(txt_label, txt_url, rec, con) }}
 {% endblock %}

@@ -5,10 +5,11 @@
   {% for pt in it[key] %}<p>{{ pt.text }}{% for sid in pt.src %} <sup><a href="#{{ pfx }}-{{ it.id }}-s{{ nums[sid] }}" aria-label="Source {{ nums[sid] }}">[{{ nums[sid] }}]</a></sup>{% endfor %}</p>{% endfor %}
 </section>
 {% endmacro %}
-{% macro block(it, pfx="bs") %}
+{% macro summary(it, pfx="bs") %}{% set nums = bs_numbers(it) %}<p class="bs-summary"><strong>What the bill did.</strong> {{ it.summary }}{% for sid in it.summary_src %} <sup><a href="#{{ pfx }}-{{ it.id }}-s{{ nums[sid] }}" aria-label="Source {{ nums[sid] }}">[{{ nums[sid] }}]</a></sup>{% endfor %}</p>{% endmacro %}
+{% macro block(it, pfx="bs", with_summary=True) %}
 {% set nums = bs_numbers(it) %}
 <div class="bs">
-  <p class="bs-summary"><strong>What the bill did.</strong> {{ it.summary }}{% for sid in it.summary_src %} <sup><a href="#{{ pfx }}-{{ it.id }}-s{{ nums[sid] }}" aria-label="Source {{ nums[sid] }}">[{{ nums[sid] }}]</a></sup>{% endfor %}</p>
+  {% if with_summary %}{{ summary(it, pfx) }}{% endif %}
   <div class="bs-cols">
     {{ side(it, "for", "Strongest case for", nums, pfx) }}
     {{ side(it, "against", "Strongest case against", nums, pfx) }}
