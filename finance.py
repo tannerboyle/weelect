@@ -3,7 +3,8 @@
 Data lives in data/measure_finance.json, built by scripts/build_measure_finance.py from each measure's Ballotpedia
 campaign-finance section (Ballotpedia compiles state filings; every figure is copied as reported, never estimated).
 Entries with source.kind == "official" are built straight from state filings by scripts/build_official_finance.py
-(Washington PDC open data, California CAL-ACCESS via Power Search) and are never overwritten by the Ballotpedia build.
+(Washington PDC open data, California CAL-ACCESS via Power Search, Massachusetts OCPF reports, Arizona See the Money
+reports) and are never overwritten by the Ballotpedia build.
 Per side ("yes" = committees supporting, "no" = committees opposing) the file holds the side total Ballotpedia reports,
 the registered committees, Ballotpedia's top-donor list, and any independent expenditures it lists.
 

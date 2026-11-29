@@ -1,6 +1,6 @@
 """Replace selected measures in data/measure_finance.json with figures built straight from official filings.
 
-  python scripts/build_official_finance.py --wa-cache DIR [--fetch] --ca-dir DIR
+  python scripts/build_official_finance.py --wa-cache DIR [--fetch] --ca-dir DIR [--ma-cache DIR] [--az-cache DIR]
 
 Washington: itemized contributions from the Public Disclosure Commission open data set on data.wa.gov
   (kv7h-kjye, "Contributions to Candidates and Political Committees"), 2025 and 2026 election years, for the committees
@@ -9,6 +9,11 @@ Washington: itemized contributions from the Public Disclosure Commission open da
 California: CAL-ACCESS contributions exported from the Secretary of State's Power Search (advanced search, ballot
   measure + position, "exclude contributions between allied committees"), one CSV per measure and side,
   named ps_<prop>_<S|O>.csv in --ca-dir.
+Massachusetts (Question 3): every Form CPF 102 BQ report the committees filed with OCPF, read from OCPF's public API
+  (api.ocpf.us). Side total = contributions (cash receipts other than 'Non-Contribution' receipts, plus in-kind).
+Arizona (Proposition 144): the committees' reports for the 2026 cycle from See the Money (PDFs). Committee total = the
+  latest report's 'Total Income, Total to Date'; donors = itemized contributions summed over the cycle. Independent
+  spending already listed for the measure is kept as it was; it is not part of any total.
 
 Donors are summed per contributor. Two filings are combined only when the contributor name matches and the address is
 the same after normalising abbreviations (ST/STREET, STE/SUITE, #/UNIT ...) or, for California, the CAL-ACCESS
@@ -273,12 +278,237 @@ def build_ca(ca_dir):
     return items
 
 
+# ---------------------------------------------------------------- Massachusetts
+OCPF_API = "https://api.ocpf.us"
+OCPF_FILER = "https://www.ocpf.us/Filers?q={}"
+MA_COMM = {  # OCPF CPF ID: display name (as registered)
+    95538: "Coalition for Healthy Democracy 2026",
+    95547: "Voter Rights MA",
+    95549: "Democratic Socialists Against Reactionary Rollbacks",
+}
+MA_ALSO = {95538: ["massachusetts-question-1"], 95549: ["massachusetts-question-5", "massachusetts-question-8"]}
+MA_MEASURES = {"massachusetts-question-3": {"yes": [95538], "no": [95547, 95549]}}
+
+
+def _get_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (weelect.org data build)"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.load(r)
+
+
+def _money(s):
+    s = (s or "").strip()
+    if not s:
+        return 0.0
+    neg = s.startswith("(") or s.startswith("-")
+    v = float(re.sub(r"[^0-9.]", "", s) or 0)
+    return -v if neg else v
+
+
+def ma_reports(cache, fetch):
+    """Every Form 102 BQ report each committee filed, from OCPF's public API, cached as JSON (one file per report)."""
+    os.makedirs(cache, exist_ok=True)
+    out = {}
+    for cpf, name in MA_COMM.items():
+        lp = os.path.join(cache, f"log_{cpf}.json")
+        if fetch or not os.path.exists(lp):
+            log = [r for r in _get_json(f"{OCPF_API}/reports/log?" + urllib.parse.urlencode({"name": name, "pageSize": 500}))
+                   if r.get("cpfId") == cpf]
+            with open(lp, "w") as fh:
+                json.dump(log, fh)
+        with open(lp) as fh:
+            log = json.load(fh)
+        reps = []
+        for r in log:
+            rp = os.path.join(cache, f"r{r['reportId']}.json")
+            if fetch or not os.path.exists(rp):
+                with open(rp, "w") as fh:
+                    json.dump(_get_json(f"{OCPF_API}/report/{r['reportId']}"), fh)
+            with open(rp) as fh:
+                reps.append(json.load(fh))
+        out[cpf] = reps
+    return out
+
+
+def build_ma(cache, fetch):
+    """Side total = contributions (cash receipts other than OCPF 'Non-Contribution' receipts, plus in-kind contributions)
+    on every periodic report; late-contribution reports repeat items the next periodic report carries, and superseded
+    (amended) versions are skipped."""
+    reps = ma_reports(cache, fetch)
+    items, asof = {}, ""
+    for slug, sides in MA_MEASURES.items():
+        it = {"source": {"org": "Massachusetts Office of Campaign and Political Finance (OCPF)", "kind": "official",
+                         "title": "Ballot question committee reports (Form CPF 102 BQ)",
+                         "url": "https://www.ocpf.us/Reports/ActiveBallotQuestionReports", "accessed": TODAY},
+              "filings": {"org": "Massachusetts Office of Campaign and Political Finance (OCPF)",
+                          "url": "https://www.ocpf.us/Reports/ActiveBallotQuestionReports"}}
+        for side, ids in sides.items():
+            comms, entries = [], []
+            for cpf in ids:
+                total = 0.0
+                for d in reps[cpf]:
+                    if d.get("isLateContributionReport") or d.get("isAmended") or d.get("isDraft"):
+                        continue
+                    asof = max(asof, datetime.datetime.strptime(d["endDate"], "%m/%d/%Y").date().isoformat())
+                    for r in (d.get("receipts") or []) + (d.get("inkindContributions") or []):
+                        if r.get("recordTypeDescription") == "Non-Contribution":
+                            continue
+                        amt = _money(r["amount"])
+                        total += amt
+                        nm = " ".join((r.get("fullNameReverse") or r.get("name") or "").split())
+                        is_org = r.get("recordTypeDescription") != "Individual" or not r.get("firstName")
+                        entries.append((ma_key(r, nm, is_org), re.sub(r"(?i)\s+c/o\b.*$", "", r.get("streetAddress") or ""),
+                                        ca_person(nm) if not is_org else nm, amt, is_org))
+                c = {"name": MA_COMM[cpf], "total": round(total, 2), "url": OCPF_FILER.format(cpf)}
+                if MA_ALSO.get(cpf):
+                    c["also"] = MA_ALSO[cpf]
+                comms.append(c)
+            comms.sort(key=lambda c: -c["total"])
+            it[side] = {"committees": comms, "donors": trim(merge_donors(longest_display(entries))),
+                        "total": round(sum(c["total"] for c in comms), 2), "ie": []}
+        items[slug] = it
+    for it in items.values():
+        it["as_of"] = asof
+    return items
+
+
+# Filer spelling slips for one person at one address, read off the reports (same street address on every entry).
+MA_ALIAS = {"PELLER DAVID": "PEELER DAVID"}
+
+
+def ma_key(r, nm, is_org):
+    """Individuals: last name + first given name, so 'Peeler, David R' and 'Peeler, David Randolph' at the same address
+    are one donor; organisations: the full name."""
+    if is_org:
+        return norm_name(nm)
+    first = (r.get("firstName") or "").split()
+    k = norm_name(f"{r.get('name', '')} {first[0] if first else ''}")
+    return MA_ALIAS.get(k, k)
+
+
+def longest_display(entries):
+    """Show the fullest filed form of a name when entries with the same name key spell it differently (entries at
+    different addresses still stay separate rows; they then carry the same name, so the page flags them)."""
+    best = {}
+    for nk, addr, disp, amt, is_org in entries:
+        k = nk
+        score = lambda d: (nk.split()[0] in norm_name(d).split(), len(d))   # prefer the spelling the key uses
+        if k not in best or score(disp) > score(best[k]):
+            best[k] = disp
+    return [(nk, addr, best[nk], amt, is_org) for nk, addr, disp, amt, is_org in entries]
+
+
+# ---------------------------------------------------------------- Arizona
+STM = "https://seethemoney.az.gov"
+AZ_COMM = {  # SeeTheMoney committee ID: display name
+    101202: "Will of the People",
+    102111: "Protect the Vote Arizona",
+}
+AZ_ALSO = {101202: ["arizona-proposition-142", "arizona-proposition-318", "arizona-proposition-320"]}
+AZ_MEASURES = {"arizona-proposition-144": {"no": [101202, 102111]}}
+AZ_CYCLE = "2026"          # Arizona's 2026 election cycle covers reports for 2025 and 2026
+
+
+def az_committee_url(cid):
+    return (f"{STM}/Reporting/Explore#JurisdictionId=0|Page=11|startYear=2025|endYear=2026|IsLessActive=false"
+            f"|ShowOfficeHolder=false|View=Detail|Name=2~{cid}|TablePage=1|TableLength=10")
+
+
+def az_reports(cache, fetch):
+    """The committee's filed reports for the cycle (latest version of each), as text from the SeeTheMoney PDFs."""
+    import http.cookiejar, subprocess
+    os.makedirs(cache, exist_ok=True)
+    cj = http.cookiejar.CookieJar()
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+    op.addheaders = [("User-Agent", "Mozilla/5.0 (weelect.org data build)"), ("X-Requested-With", "XMLHttpRequest")]
+    out = {}
+    for cid in AZ_COMM:
+        lp = os.path.join(cache, f"reports_{cid}.json")
+        if fetch or not os.path.exists(lp):
+            op.open(f"{STM}/Reporting/Explore", timeout=60).read()
+            q = (f"Page=11&startYear=2025&endYear=2026&JurisdictionId=0&TablePage=1&TableLength=10&Name=2~{cid}"
+                 f"&IsLessActive=false&ChartName=11&ShowAllYears=false")
+            with open(lp, "wb") as fh:
+                fh.write(op.open(f"{STM}/Reporting/GetTableData?{q}", timeout=60).read())
+        with open(lp) as fh:
+            log = [r for r in json.load(fh) if str(r.get("CycleYear")) == AZ_CYCLE]
+        texts = []
+        for r in log:
+            tp = os.path.join(cache, f"{cid}_{r['CommitteeReportID']}.txt")
+            if fetch or not os.path.exists(tp):
+                pp = tp[:-4] + ".pdf"
+                with open(pp, "wb") as fh:
+                    fh.write(op.open(r["ReportFileURL"], timeout=120).read())
+                subprocess.run(["pdftotext", "-layout", pp, tp], check=True)
+            with open(tp) as fh:
+                texts.append(fh.read())
+        out[cid] = texts
+    return out
+
+
+AZ_ROW = re.compile(r"^\s*Name:\s+(.+?)\s{2,}(\d\d/\d\d/\d{4})\s+(\(?\$[\d,.]+\)?)\s+(\(?\$[\d,.]+\)?)")
+
+
+def build_az(cache, fetch):
+    """Committee total = 'Total Income, Total to Date' on the committee's latest report of the cycle (all of it is
+    contributions for these committees; other receipts are checked to be $0). Donors = itemized contributions
+    (schedules C1-C4) summed over the cycle's reports; small unitemized contributions (C5) are in the total only."""
+    reps = az_reports(cache, fetch)
+    items, asof = {}, ""
+    for slug, sides in AZ_MEASURES.items():
+        it = {"source": {"org": "Arizona Secretary of State, See the Money", "kind": "official",
+                         "title": "Committee campaign finance reports, 2026 election cycle",
+                         "url": f"{STM}/Reporting/Explore", "accessed": TODAY},
+              "filings": {"org": "Arizona Secretary of State, See the Money", "url": f"{STM}/"}}
+        for side, ids in sides.items():
+            comms, entries = [], []
+            for cid in ids:
+                latest, latest_end = None, ""
+                for t in reps[cid]:
+                    m = re.search(r"Reporting Period:\s+(\w+ \d+, \d{4})-(\w+ \d+, \d{4})", t)
+                    end = datetime.datetime.strptime(m.group(2), "%B %d, %Y").date().isoformat()
+                    if end > latest_end:
+                        latest, latest_end = t, end
+                    sched = None
+                    lines = t.split("\n")
+                    for i, line in enumerate(lines):
+                        sm = re.match(r"^\s*Schedule (\S+)", line)
+                        if sm:
+                            sched = sm.group(1)
+                            continue
+                        rm = AZ_ROW.match(line)
+                        if rm and sched and re.match(r"C[1-4]", sched):
+                            nm = re.sub(r"^\d+ - ", "", rm.group(1)).strip()
+                            addr = lines[i + 1].replace("Address:", "").strip() if i + 1 < len(lines) else ""
+                            is_org = not sched.startswith("C2") and not sched.startswith("C1")
+                            entries.append((norm_name(nm), re.split(r"\s{2,}", addr)[0],
+                                            " ".join(nm.split()) if is_org else ca_person(nm), _money(rm.group(3)), is_org))
+                other = re.search(r"Other Receipts, including Interest and Dividends\s+R1\s+.*\s(\$[\d,.]+)\s*$", latest, re.M)
+                if other and _money(other.group(1)):
+                    raise SystemExit(f"AZ {cid}: non-contribution receipts reported; total needs review")
+                tm = re.search(r"^\s*Total Income\s+.*\s(\(?\$[\d,.]+\)?)\s*$", latest, re.M)
+                asof = max(asof, latest_end)
+                c = {"name": AZ_COMM[cid], "total": round(_money(tm.group(1)), 2), "url": az_committee_url(cid)}
+                if AZ_ALSO.get(cid):
+                    c["also"] = AZ_ALSO[cid]
+                comms.append(c)
+            comms.sort(key=lambda c: -c["total"])
+            it[side] = {"committees": comms, "donors": trim(merge_donors(entries)),
+                        "total": round(sum(c["total"] for c in comms), 2), "ie": []}
+        items[slug] = it
+    for it in items.values():
+        it["as_of"] = asof
+    return items
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--wa-cache")
     ap.add_argument("--fetch", action="store_true")
     ap.add_argument("--ca-dir")
     ap.add_argument("--ca-as-of", help="'Contributions data is current as of' date shown by Power Search (YYYY-MM-DD)")
+    ap.add_argument("--ma-cache", help="cache dir for OCPF reports (Massachusetts Question 3)")
+    ap.add_argument("--az-cache", help="cache dir for See the Money reports (Arizona Proposition 144)")
     a = ap.parse_args()
     with open(PATH) as fh:
         doc = json.load(fh)
@@ -292,6 +522,17 @@ def main():
                 it["as_of"] = a.ca_as_of
             doc["items"][slug] = it
             print(slug, it["as_of"], it["yes"]["total"], it["no"]["total"])
+    for flag, build in ((a.ma_cache, build_ma), (a.az_cache, build_az)):
+        if flag:
+            for slug, it in build(flag, a.fetch).items():
+                old = doc["items"].get(slug, {})
+                for side in ("yes", "no"):
+                    if side not in it:          # no committee on this side: keep the existing (empty) side as is
+                        it[side] = old.get(side, {"committees": [], "donors": [], "total": None, "ie": []})
+                    # Independent spending is listed from the existing entry; it is not part of the committee totals.
+                    it[side]["ie"] = old.get(side, {}).get("ie", [])
+                doc["items"][slug] = it
+                print(slug, it["as_of"], it["yes"]["total"], it["no"]["total"])
     with open(PATH, "w") as fh:
         json.dump(doc, fh, indent=1, ensure_ascii=False)
 

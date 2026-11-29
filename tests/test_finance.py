@@ -22,7 +22,7 @@ class Data(unittest.TestCase):
     def test_shape_and_sources(self):
         for slug, it in DOC["items"].items():
             if it["source"].get("kind") == "official":
-                self.assertRegex(it["source"]["url"], r"^https://(data\.wa\.gov|powersearch\.sos\.ca\.gov)/", slug)
+                self.assertRegex(it["source"]["url"], r"^https://(data\.wa\.gov|powersearch\.sos\.ca\.gov|www\.ocpf\.us|seethemoney\.az\.gov)/", slug)
             else:
                 self.assertTrue(it["source"]["url"].startswith("https://ballotpedia.org/"), slug)
             self.assertTrue(it["filings"]["url"].startswith("https://"), slug)
@@ -58,13 +58,13 @@ class Official(unittest.TestCase):
         i645 = DOC["items"]["washington-initiative-645"]
         self.assertEqual(i645["source"]["kind"], "official")
         self.assertIn("data.wa.gov", i645["source"]["url"])
-        self.assertEqual(i645["as_of"], "2026-10-30")
-        self.assertEqual(i645["yes"]["total"], 12124100.77)
-        # 13,950,001.92 across the four committees less the 207,000 No on 645 gave Defend Washington.
-        self.assertEqual(i645["no"]["total"], 13743001.92)
-        self.assertIn("$207,000", i645["no"]["total_note"])
+        self.assertEqual(i645["as_of"], "2026-11-04")
+        self.assertEqual(i645["yes"]["total"], 12169813.76)
+        # 14,027,356.92 across the four committees less the 212,000 No on 645 gave Defend Washington.
+        self.assertEqual(i645["no"]["total"], 13815356.92)
+        self.assertIn("$212,000", i645["no"]["total_note"])
         i1 = DOC["items"]["washington-initiative-1"]
-        self.assertEqual((i1["yes"]["total"], i1["no"]["total"]), (8258315.77, 5289999.77))
+        self.assertEqual((i1["yes"]["total"], i1["no"]["total"]), (8283228.76, 5576673.77))
         i638 = DOC["items"]["washington-initiative-638"]
         self.assertEqual((i638["no"]["total"], i638["no"]["donors"]), (i1["no"]["total"], i1["no"]["donors"]))
 
@@ -94,6 +94,31 @@ class Official(unittest.TestCase):
         # Building a Better California gives to committees; it is not itself a Prop 40-42 committee in CAL-ACCESS.
         self.assertNotIn("Building a Better California", [c["name"] for c in DOC["items"]["california-proposition-40"]["no"]["committees"]])
 
+    def test_massachusetts_q3_and_arizona_144_from_state_filings(self):
+        """MA Question 3 from OCPF Form 102 BQ reports through Nov. 15, 2026; AZ Proposition 144 from See the Money
+        reports through Oct. 17, 2026 (read 2026-11-29). Ballotpedia's figures for both did not match the filings."""
+        q3 = DOC["items"]["massachusetts-question-3"]
+        self.assertEqual((q3["source"]["kind"], q3["as_of"]), ("official", "2026-11-15"))
+        self.assertIn("ocpf.us", q3["source"]["url"])
+        self.assertEqual(q3["yes"]["total"], 8284963.07)
+        self.assertEqual(q3["no"]["total"], 337710.15)
+        self.assertEqual([c["total"] for c in q3["no"]["committees"]], [332005.2, 5704.95])
+        self.assertEqual(q3["yes"]["donors"][0], {"name": "David Randolph Peeler", "amount": 1050000.0, "rows": 5})
+        p144 = DOC["items"]["arizona-proposition-144"]
+        self.assertEqual((p144["source"]["kind"], p144["as_of"]), ("official", "2026-10-17"))
+        self.assertIn("seethemoney.az.gov", p144["source"]["url"])
+        self.assertEqual([(c["name"], c["total"]) for c in p144["no"]["committees"]],
+                         [("Will of the People", 871000.0), ("Protect the Vote Arizona", 352945.49)])
+        self.assertEqual(p144["no"]["total"], 1223945.49)
+        self.assertIsNone(p144["yes"]["total"])
+        self.assertEqual(len(p144["yes"]["ie"]) + len(p144["no"]["ie"]), 8)   # independent spending kept as listed
+        for it in (q3, p144):
+            for side in ("yes", "no"):
+                s = it[side]
+                if s["committees"]:
+                    self.assertAlmostEqual(sum(c["total"] for c in s["committees"]), s["total"], 2)
+                    self.assertFalse(ft.get(it is q3 and "massachusetts-question-3" or "arizona-proposition-144")[side]["sum_differs"])
+
     def test_donor_list_never_exceeds_total_without_shared_note(self):
         raw = {"committees": [{"name": "C", "total": 100.0}], "total": 100.0, "donors": [d("x", 90_000), d("y", 80_000), d("z", 70_000)]}
         s = ft._side(raw, "x", {})
@@ -109,9 +134,11 @@ class Official(unittest.TestCase):
 
     def test_official_pages(self):
         c = app_mod.app.test_client()
-        for slug, needles in {"washington-initiative-645": ["Washington Public Disclosure Commission", "through Oct. 30, 2026", "$207,000", "$12,124,101"],
+        for slug, needles in {"washington-initiative-645": ["Washington Public Disclosure Commission", "through Nov. 4, 2026", "$212,000", "$12,169,814"],
                               "california-proposition-41": ["CAL-ACCESS", "through Nov. 1, 2026", "Building a Better California", "$58,376,446",
-                                                            "Linked donors file their own reports"]}.items():
+                                                            "Linked donors file their own reports"],
+                              "massachusetts-question-3": ["Massachusetts Office of Campaign and Political Finance", "through Nov. 15, 2026", "$8,284,963", "$337,710"],
+                              "arizona-proposition-144": ["See the Money", "through Oct. 17, 2026", "$1,223,945", "$352,945"]}.items():
             h = c.get(f"/measures/{slug}").get_data(as_text=True)
             for n in needles:
                 self.assertIn(n, h.replace("&#39;", "'"), (slug, n))
