@@ -275,36 +275,43 @@
   }
  },
  "certified": {
-  "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them.",
+  "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them. 'source_says_certified' is true only when the official source itself says the results are certified; when it is false we show the results as official but not confirmed certified, with the note.",
   "checked": "2026-11-29",
   "states": {
    "AZ": {
     "certified_date": "2026-11-23",
     "certified_by": "Arizona statewide canvass",
-    "source_url": "https://azsos.gov/elections/election-information/2026-election-info"
+    "source_url": "https://azsos.gov/elections/election-information/2026-election-info",
+    "source_says_certified": true
    },
    "CO": {
     "certified_date": "2026-11-27",
     "certified_by": "Colorado Secretary of State",
-    "source_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html"
+    "source_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html",
+    "source_says_certified": true
    },
    "FL": {
     "certified_date": "2026-11-17",
     "certified_by": "Florida Elections Canvassing Commission",
     "source_url": "https://floridaelectionwatch.gov/Timeline",
-    "note": "The Division of Elections timeline sets the commission's certification meeting for Nov. 17; News Service of Florida reported the certification that day. The state's results page does not carry a 'certified' label."
+    "note": "The Division of Elections timeline set the Elections Canvassing Commission’s certification meeting for Nov. 17, 2026, and News Service of Florida reported the certification that day. The state’s results page does not say the results are certified, so we do not call them certified.",
+    "source_says_certified": false,
+    "results_url": "https://floridaelectionwatch.gov/Amendments",
+    "results_label": "Florida Election Watch (Division of Elections) results"
    },
    "MI": {
     "certified_date": "2026-11-23",
     "certified_by": "Michigan Board of State Canvassers",
     "source_url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
-    "note": "Certified, but the official results site (mielections.us) could not be reached on Nov. 29, so Proposals 1 and 2 are not filled in yet."
+    "note": "Certified, but the official results site (mielections.us) could not be reached on Nov. 29, so Proposals 1 and 2 are not filled in yet.",
+    "source_says_certified": true
    },
    "NC": {
     "certified_date": "2026-11-24",
     "certified_by": "North Carolina State Board of Elections",
     "source_url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
-    "note": "Certified all contests except N.C. House District 62 and District Attorney District 21, which were under recount."
+    "note": "Certified all contests except N.C. House District 62 and District Attorney District 21, which were under recount.",
+    "source_says_certified": true
    }
   },
   "not_yet": {
