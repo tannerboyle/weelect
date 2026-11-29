@@ -107,7 +107,7 @@ if '--fetch' in sys.argv:
     os.makedirs(CACHE,exist_ok=True)
     for it in items:
         subprocess.run(['curl','-sL','-A','Mozilla/5.0','-o',os.path.join(CACHE,it['id']+'.html'),it['ballotpedia_url']]); time.sleep(1)
-out={'meta':{'source_note':'Figures are reported contributions to registered ballot measure committees, as compiled by Ballotpedia from state campaign-finance filings, except entries whose source kind is \'official\', which are built directly from state filings (Washington PDC, California CAL-ACCESS). They change as new reports are filed.','threshold':100000,'min_shown':3,'fallback_top':5,'built':'2026-11-01'},'items':{}}
+out={'meta':{'source_note':'Figures are reported contributions to registered ballot measure committees, as compiled by Ballotpedia from state campaign-finance filings, except entries whose source kind is \'official\', which are built directly from state filings (Washington PDC, California CAL-ACCESS, Massachusetts OCPF, Arizona See the Money). They change as new reports are filed.','threshold':100000,'min_shown':3,'fallback_top':5,'built':'2026-11-01'},'items':{}}
 for it in items:
     asof,sides,text=parse(it)
     st=it['state']
