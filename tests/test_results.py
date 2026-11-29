@@ -204,6 +204,40 @@ class Pages(unittest.TestCase):
         self.assertIn('aria-label="Certified result: Passed"', html)
         self.assertIn("Yes 58.7% &middot; No 41.3%", html)
 
+    def test_unconfirmed_state_is_not_called_certified(self):
+        """Florida: official results, but no official source says 'certified'. Only say 'certified' where the source does."""
+        self.assertIsNone(rs.certified_state("FL"))
+        self.assertIsNotNone(rs.official_state("FL"))
+        for st in ("AZ", "CO", "MI", "NC"):
+            self.assertIsNotNone(rs.certified_state(st), st)
+        _, html = self.get("/measures/florida-amendment-3", AFTER)
+        self.assertNotIn("Florida certified", html)
+        self.assertNotIn("Certified Nov.", html)
+        self.assertIn("Florida\u2019s official results are posted. We could not confirm from an official source that they have been certified.", html)
+        self.assertIn("does not say the results are certified", html)            # the JSON caveat is shown
+        self.assertIn('href="https://floridaelectionwatch.gov/Amendments"', html)  # not the myflorida frameset
+        self.assertIn('href="https://floridaelectionwatch.gov/Timeline"', html)
+        self.assertNotIn("results.elections.myflorida.com", html)
+        self.assertIn("Official result; certification not confirmed", html)
+        self.assertIn('aria-label="Official result, certification not confirmed: Passed"', html)
+        r, recap = self.get("/results", AFTER)
+        self.assertNotIn("Florida", recap)   # the /results recap lists certified results only
+        self.assertIn("9 passed · 4 failed", recap)
+
+    def test_stamp_sits_with_summary_and_past_labels(self):
+        _, html = self.get("/measures/arizona-proposition-318", AFTER)
+        self.assertIn("What it proposed.", html)
+        self.assertNotIn("What it does.", html)
+        self.assertLess(html.index('class="bs-summary"'), html.index('class="ms-stamp'))
+        self.assertLess(html.index('class="ms-stamp'), html.index('class="offres"'))
+        _, before = self.get("/measures/arizona-proposition-318", BEFORE)
+        self.assertIn("What it does.", before)
+
+    def test_elections_panel_measure_links_past_tense(self):
+        tpl = _read(os.path.join(ROOT, "templates", "_elections.html"))
+        self.assertIn("What yes and no {% if E.past %}meant{% else %}do{% endif %}, and both sides", tpl)
+        self.assertIn("Ballotpedia {% if E.past %}listed{% else %}lists{% endif %} no statewide measures", tpl)
+
     def _hidden_until_data(self):
         r, _ = self.get("/results", AFTER)
         self.assertEqual(r.status_code, 404)
@@ -243,6 +277,7 @@ class OfficialsElect(unittest.TestCase):
             st = fed[e["id"]]["terms"][-1]["state"]
             self.assertIn(st, states, e["seat"])
             self.assertEqual(e["certified_date"], states[st]["certified_date"], e["seat"])
+            self.assertIs(states[st].get("source_says_certified"), True, e["seat"])
             self.assertTrue(e["source_url"].startswith("https://"), e["seat"])
         with mock.patch("results.today", return_value=AFTER):
             n = rs.elect_note("fed", "S001183", "David Schweikert")

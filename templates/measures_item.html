@@ -7,8 +7,8 @@
 <h1 class="bs-title ms-h1{% if it.ballot_title|length > 140 %} ms-h1-long{% endif %}">{{ it.ballot_title }}</h1>
 <p class="ms-brief"><strong>In brief:</strong> {{ it.title }}</p>
 <p class="meta">{{ it.mtype }} · {% if election_past %}Was on the Nov. 3, 2026 ballot{% else %}On the ballot Nov. 3, 2026{% endif %} · <a href="{{ it.official_url }}" target="_blank" rel="noopener">Official state page</a> · <a href="{{ it.ballotpedia_url }}" target="_blank" rel="noopener">Ballotpedia</a></p>
-{% set oc = rs_outcome(it) %}{% if oc %}{{ R.stamp(oc) }}{% endif %}
-{% set offres %}{{ R.box(rs_box(it.state)) }}{% endset %}
+{% set oc = rs_outcome(it) %}
+{% set offres %}{% if oc %}{{ R.stamp(oc) }}{% endif %}{{ R.box(rs_box(it.state)) }}{% endset %}
 {{ B.block(it, ft_get(it.id), after_summary=offres, show_ballot=False) }}
 {% set rec %}<strong>See who represents you:</strong> <a href="/">look up your state legislators and members of Congress</a> by address.{% endset %}
 {% set con %}<strong>Contact them:</strong> each official&rsquo;s page lists how to reach their office.{% endset %}

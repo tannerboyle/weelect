@@ -104,6 +104,12 @@ class Official(unittest.TestCase):
         self.assertEqual(q3["no"]["total"], 337710.15)
         self.assertEqual([c["total"] for c in q3["no"]["committees"]], [332005.2, 5704.95])
         self.assertEqual(q3["yes"]["donors"][0], {"name": "David Randolph Peeler", "amount": 1050000.0, "rows": 5})
+        q1 = DOC["items"]["massachusetts-question-1"]      # shares the Coalition committee with Question 3
+        self.assertEqual((q1["source"]["kind"], q1["as_of"]), ("official", "2026-11-15"))
+        self.assertEqual([c["total"] for c in q1["yes"]["committees"]], [8284963.07, 381133.0, 5704.95])
+        self.assertEqual(q1["yes"]["total"], 8671801.02)
+        self.assertEqual(q1["yes"]["donors"][:10], q3["yes"]["donors"][:10])
+        self.assertIsNone(q1["no"]["total"])
         p144 = DOC["items"]["arizona-proposition-144"]
         self.assertEqual((p144["source"]["kind"], p144["as_of"]), ("official", "2026-10-17"))
         self.assertIn("seethemoney.az.gov", p144["source"]["url"])

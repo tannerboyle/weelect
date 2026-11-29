@@ -2,18 +2,19 @@
 {% macro box(b) %}{% if b %}
 <aside class="offres" aria-labelledby="offres-{{ b.state|lower }}">
   <div class="kicker" id="offres-{{ b.state|lower }}">Official results</div>
-  <p class="offres-text">{{ b.text }}{% if b.phase != "before" and not b.certified %} {{ b.unofficial }}{% endif %}</p>
-  <p class="offres-link"><a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.agency }} results page<span class="sr-only"> (opens in a new tab)</span> &rarr;</a></p>
+  <p class="offres-text">{{ b.text }}{% if b.phase != "before" and not b.certified and not b.pending %} {{ b.unofficial }}{% endif %}</p>
+  {% if b.note %}<p class="fine left">{{ b.note }}{% if b.note_url %} <a href="{{ b.note_url }}" target="_blank" rel="noopener">Source</a>{% endif %}</p>{% endif %}
+  <p class="offres-link"><a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.link_label }}<span class="sr-only"> (opens in a new tab)</span> &rarr;</a></p>
   {% if b.phase == "before" %}<p class="fine left">{{ b.unofficial }} We link to official sources and do not report counts ourselves.</p>
-  {% elif b.certified %}<p class="fine left">We do not report counts ourselves. Outcomes we cover are shown with their sources.</p>
+  {% elif b.certified or b.pending %}<p class="fine left">We do not report counts ourselves. Outcomes we cover are shown with their sources.</p>
   {% else %}<p class="fine left">We do not report counts ourselves. After the state certifies results, we add the outcomes we cover, with sources.</p>{% endif %}
 </aside>
 {% endif %}{% endmacro %}
 
 {% macro stamp(o, compact=False) %}{% if o %}
-<div class="ms-stamp{% if compact %} compact{% endif %}" role="note" aria-label="Certified result: {{ o.label }}">
+<div class="ms-stamp{% if compact %} compact{% endif %}" role="note" aria-label="{% if o.confirmed %}Certified result{% else %}Official result, certification not confirmed{% endif %}: {{ o.label }}">
   <span class="ms-stamp-word">{{ o.label }}</span>
-  {% if not compact %}<span class="ms-stamp-detail">{% if o.yes_pct is not none and o.no_pct is not none %}Yes {{ "%.1f"|format(o.yes_pct) }}% &middot; No {{ "%.1f"|format(o.no_pct) }}%<br>{% endif %}Certified {{ o.certified_label }} &middot; <a href="{{ o.source_url }}" target="_blank" rel="noopener">Source</a></span>{% endif %}
+  {% if not compact %}<span class="ms-stamp-detail">{% if o.yes_pct is not none and o.no_pct is not none %}Yes {{ "%.1f"|format(o.yes_pct) }}% &middot; No {{ "%.1f"|format(o.no_pct) }}%<br>{% endif %}{% if o.confirmed %}Certified {{ o.certified_label }}{% else %}Official result; certification not confirmed{% endif %} &middot; <a href="{{ o.source_url }}" target="_blank" rel="noopener">Source</a></span>{% endif %}
 </div>
 {% endif %}{% endmacro %}
 
