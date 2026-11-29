@@ -273,5 +273,208 @@
    "url": "https://sos.wyo.gov/elections/electionresults.aspx",
    "status": "verified"
   }
+ },
+ "certified": {
+  "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them. 'source_says_certified' is true only when the official source itself says the results are certified. A state listed with it false is held: the site shows nothing for it (no outcome, stamp or Official results box) until the flag is set to true.",
+  "checked": "2026-11-29",
+  "states": {
+   "AZ": {
+    "certified_date": "2026-11-23",
+    "certified_by": "Arizona statewide canvass",
+    "source_url": "https://azsos.gov/elections/election-information/2026-election-info",
+    "source_says_certified": true
+   },
+   "CO": {
+    "certified_date": "2026-11-27",
+    "certified_by": "Colorado Secretary of State",
+    "source_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html",
+    "source_says_certified": true
+   },
+   "FL": {
+    "certified_date": "2026-11-17",
+    "certified_by": "Florida Elections Canvassing Commission",
+    "source_url": "https://floridaelectionwatch.gov/Timeline",
+    "note": "HELD (Bob, Nov. 29, 2026): hold Florida until its page says certified. The Division of Elections timeline set the Elections Canvassing Commission’s certification meeting for Nov. 17, 2026, but no official Florida source we found says the results are certified. While source_says_certified is false, Florida shows no outcome, stamp or Official results box. Set it to true (and check certified_date) once an official source says certified.",
+    "source_says_certified": false,
+    "results_url": "https://floridaelectionwatch.gov/Amendments",
+    "results_label": "Florida Election Watch (Division of Elections) results"
+   },
+   "MI": {
+    "certified_date": "2026-11-23",
+    "certified_by": "Michigan Board of State Canvassers",
+    "source_url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "note": "Certified, but the official results site (mielections.us) could not be reached on Nov. 29, so Proposals 1 and 2 are not filled in yet.",
+    "source_says_certified": true
+   },
+   "NC": {
+    "certified_date": "2026-11-24",
+    "certified_by": "North Carolina State Board of Elections",
+    "source_url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
+    "note": "Certified all contests except N.C. House District 62 and District Attorney District 21, which were under recount.",
+    "source_says_certified": true
+   }
+  },
+  "not_yet": {
+   "CA": "Secretary of State certifies the Statement of Vote on Dec. 11, 2026.",
+   "MA": "Governor's Council certification scheduled for Dec. 1, 2026.",
+   "MO": "Not certified as of Nov. 29, 2026 (no state certification found).",
+   "NV": "Supreme Court canvass was scheduled for Nov. 24, 2026, but no official certified results page could be confirmed on Nov. 29; the state results site still read 'unofficial'.",
+   "OH": "Secretary of State certification expected Dec. 4, 2026.",
+   "VA": "State Board of Elections certifies on Dec. 7, 2026; results site still reads 'unofficial'.",
+   "WA": "Secretary of State certifies by Dec. 3, 2026."
+  },
+  "measures": {
+   "arizona-proposition-141": {
+    "outcome": "passed",
+    "yes_votes": 1245550,
+    "no_votes": 1197059,
+    "yes_pct": 50.99,
+    "no_pct": 49.01,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-c77a-08df11bc03d0"
+   },
+   "arizona-proposition-142": {
+    "outcome": "failed",
+    "yes_votes": 983216,
+    "no_votes": 1470755,
+    "yes_pct": 40.07,
+    "no_pct": 59.93,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-cba8-08df11bc03d0"
+   },
+   "arizona-proposition-144": {
+    "outcome": "failed",
+    "yes_votes": 1162297,
+    "no_votes": 1327018,
+    "yes_pct": 46.69,
+    "no_pct": 53.31,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-cf93-08df11bc03d0"
+   },
+   "arizona-proposition-316": {
+    "outcome": "passed",
+    "yes_votes": 1533417,
+    "no_votes": 936582,
+    "yes_pct": 62.08,
+    "no_pct": 37.92,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-d38f-08df11bc03d0"
+   },
+   "arizona-proposition-317": {
+    "outcome": "passed",
+    "yes_votes": 1404174,
+    "no_votes": 1073964,
+    "yes_pct": 56.66,
+    "no_pct": 43.34,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-d77d-08df11bc03d0"
+   },
+   "arizona-proposition-318": {
+    "outcome": "passed",
+    "yes_votes": 1459944,
+    "no_votes": 1025836,
+    "yes_pct": 58.73,
+    "no_pct": 41.27,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-db59-08df11bc03d0"
+   },
+   "arizona-proposition-319": {
+    "outcome": "passed",
+    "yes_votes": 1543597,
+    "no_votes": 928371,
+    "yes_pct": 62.44,
+    "no_pct": 37.56,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-df39-08df11bc03d0"
+   },
+   "arizona-proposition-320": {
+    "outcome": "failed",
+    "yes_votes": 1169808,
+    "no_votes": 1262089,
+    "yes_pct": 48.1,
+    "no_pct": 51.9,
+    "certified_date": "2026-11-23",
+    "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-e33e-08df11bc03d0"
+   },
+   "colorado-amendment-87": {
+    "outcome": "passed",
+    "yes_votes": 1372882,
+    "no_votes": 1281592,
+    "yes_pct": 51.72,
+    "no_pct": 48.28,
+    "certified_date": "2026-11-27",
+    "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+    "note": "The certified abstract lists Amendment 87 as PASSED (page 46)."
+   },
+   "colorado-proposition-136": {
+    "outcome": "failed",
+    "yes_votes": 1230966,
+    "no_votes": 1379271,
+    "yes_pct": 47.16,
+    "no_pct": 52.84,
+    "certified_date": "2026-11-27",
+    "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+   },
+   "florida-amendment-1": {
+    "outcome": "failed",
+    "yes_votes": 3174295,
+    "no_votes": 4586161,
+    "yes_pct": 40.9,
+    "no_pct": 59.1,
+    "certified_date": "2026-11-17",
+    "source_url": "https://floridaelectionwatch.gov/Amendments",
+    "note": "Florida amendments need 60% yes to pass."
+   },
+   "florida-amendment-2": {
+    "outcome": "failed",
+    "yes_votes": 4547646,
+    "no_votes": 3264960,
+    "yes_pct": 58.21,
+    "no_pct": 41.79,
+    "certified_date": "2026-11-17",
+    "source_url": "https://floridaelectionwatch.gov/Amendments",
+    "note": "Florida amendments need 60% yes to pass; 58.21% yes."
+   },
+   "florida-amendment-3": {
+    "outcome": "passed",
+    "yes_votes": 4922977,
+    "no_votes": 3020085,
+    "yes_pct": 61.98,
+    "no_pct": 38.02,
+    "certified_date": "2026-11-17",
+    "source_url": "https://floridaelectionwatch.gov/Amendments",
+    "note": "Florida amendments need 60% yes to pass."
+   },
+   "north-carolina-photo-id-amendment": {
+    "outcome": "passed",
+    "yes_votes": 2474601,
+    "no_votes": 1676595,
+    "yes_pct": 59.61,
+    "no_pct": 40.39,
+    "certified_date": "2026-11-24",
+    "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+    "note": "Listed as 'Constitutional Amendment - Require Photo ID for Voting' (For/Against)."
+   },
+   "north-carolina-income-tax-cap-amendment": {
+    "outcome": "passed",
+    "yes_votes": 2571379,
+    "no_votes": 1580816,
+    "yes_pct": 61.93,
+    "no_pct": 38.07,
+    "certified_date": "2026-11-24",
+    "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+    "note": "Listed as 'Constitutional Amendment - Maximum Income Tax Rate of 3.5%' (For/Against)."
+   },
+   "north-carolina-property-tax-levy-limit-amendment": {
+    "outcome": "passed",
+    "yes_votes": 2503666,
+    "no_votes": 1640183,
+    "yes_pct": 60.42,
+    "no_pct": 39.58,
+    "certified_date": "2026-11-24",
+    "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+    "note": "Listed as 'Constitutional Amendment - Property Tax Levy Limit' (For/Against)."
+   }
+  }
  }
 }

@@ -107,7 +107,8 @@ def _status(dates, today, kind="deadline"):
 
 
 # ---------------- federal: derived from term end dates ----------------
-def _fed_up(raw, st, today):
+def _fed_up(raw, st, today, past=False):
+    """Federal seats on the 2026 ballot. past=True (after Election Day) words them in the past tense."""
     out = []
     iso = today.isoformat()
     for l in raw:
@@ -118,14 +119,17 @@ def _fed_up(raw, st, today):
         if t["type"] == "rep" and HOUSE_END >= t["end"] >= iso:
             seat = (f'{st} at large' if t["district"] == 0 else f'{st}-{t["district"]}')
             if st in ("DC", "GU", "VI", "AS", "MP"):
-                title, detail = "U.S. House — Delegate", f"All House and delegate seats are on the ballot every two years. Seat now held by {who}."
+                title, detail = "U.S. House — Delegate", (f"All House and delegate seats were on the Nov. 3, 2026 ballot. Seat now held by {who}." if past else
+                                                     f"All House and delegate seats are on the ballot every two years. Seat now held by {who}.")
             else:
-                title, detail = f"U.S. House — {seat}", f"All 435 House seats are on the ballot every two years. Seat now held by {who}."
+                title, detail = f"U.S. House — {seat}", (f"All 435 House seats were on the Nov. 3, 2026 ballot. Seat now held by {who}." if past else
+                                                       f"All 435 House seats are on the ballot every two years. Seat now held by {who}.")
             race = f'https://www.fec.gov/data/elections/house/{st}/{t["district"]:02d}/2026/'
             out.append({"level": "Federal", "title": title, "detail": detail, "link": race, "link_label": "Race filings on FEC.gov"})
         if t["type"] == "sen" and t["end"] <= HOUSE_END and t["end"] >= iso:
             special = t["end"] < HOUSE_END
-            detail = (f"Special election to finish a Senate term; seat now held by {who}, who was appointed." if special
+            detail = (f"Special election held to finish a Senate term; seat now held by {who}, who was appointed." if special and past
+                      else f"Special election to finish a Senate term; seat now held by {who}, who was appointed." if special
                       else f"Regular six-year term (Class II). Seat now held by {who}.")
             out.append({"level": "Federal", "title": "U.S. Senate" + (" — special election" if special else ""),
                         "detail": detail, "link": f"https://www.fec.gov/data/elections/senate/{st}/2026/",
@@ -385,20 +389,22 @@ def build_panel(geo, fed_raw, address):
     panel["rows"] = rows
 
     # offices
-    offices = _fed_up(fed_raw, st, today)
+    past = days < 0
+    offices = _fed_up(fed_raw, st, today, past)
     senators = [l for l in fed_raw if l["terms"][-1]["type"] == "sen"]
     if st not in ("DC",) and senators and not any(o["title"].startswith("U.S. Senate") for o in offices):
-        offices.append({"level": "Federal", "title": "U.S. Senate — no election this year", "detail": f"Neither of {S['name']}'s Senate seats is on the November 2026 ballot.", "link": None})
+        offices.append({"level": "Federal", "title": "U.S. Senate — no election this year", "detail": f"Neither of {S['name']}'s Senate seats {'was' if past else 'is'} on the November 2026 ballot.", "link": None})
     if st == "DC":
         offices.append({"level": "Federal", "title": "U.S. Senate — none", "detail": "The District of Columbia has no U.S. senators.", "link": None})
     if S["governor"]:
-        offices.append({"level": "State", "title": "Governor", "detail": f"{S['name']} elects its governor on Nov. 3, 2026.",
+        offices.append({"level": "State", "title": "Governor", "detail": f"{S['name']} {'elected' if past else 'elects'} its governor on Nov. 3, 2026.",
                         "link": D["meta"]["sources"]["wikipedia_governors"], "link_label": "Source: Wikipedia"})
     elif st == "DC":
-        offices.append({"level": "Local", "title": "Mayor of the District of Columbia", "detail": "The D.C. mayoral election is on Nov. 3, 2026; the D.C. Council also has seats on the ballot.",
+        offices.append({"level": "Local", "title": "Mayor of the District of Columbia", "detail": ("The D.C. mayoral election was on Nov. 3, 2026; D.C. Council seats were also on the ballot." if past else
+                                   "The D.C. mayoral election is on Nov. 3, 2026; the D.C. Council also has seats on the ballot."),
                         "link": D["meta"]["sources"]["wikipedia_governors"], "link_label": "Source: Wikipedia"})
     else:
-        offices.append({"level": "State", "title": "Governor — no election this year", "detail": f"{S['name']} does not elect a governor in 2026.", "link": None})
+        offices.append({"level": "State", "title": "Governor — no election this year", "detail": f"{S['name']} {'did' if past else 'does'} not elect a governor in 2026.", "link": None})
     leg = S.get("legislature")
     if leg:
         wl = D["meta"]["sources"]["wikipedia_legislatures"]
@@ -409,12 +415,12 @@ def build_panel(geo, fed_raw, address):
             dlabel = (f"District {dist}" if str(dist).isdigit() else f"{dist} district") if dist else ""
             where = f" {dlabel}" if dlabel else ""
             if b["up"] == 0:
-                t, d = f"{label} — no election this year", f"No {label.lower()} seats are up in {S['name']} in 2026."
+                t, d = f"{label} — no election this year", f"No {label.lower()} seats {'were' if past else 'are'} up in {S['name']} in 2026."
             elif b["up"] == b["total"]:
-                t, d = f"{label} —{where or ' your district'}", f"All {b['total']} seats are up, including yours{(' (' + dlabel + ')') if dist else ''}."
+                t, d = f"{label} —{where or ' your district'}", f"All {b['total']} seats {'were' if past else 'are'} up, including yours{(' (' + dlabel + ')') if dist else ''}."
             else:
                 t = f"{label} —{where or ' your district'}"
-                d = (f"{b['up']} of {b['total']} seats are up statewide (staggered terms). Whether{where or ' your district'} is one of them depends on the district; "
+                d = (f"{b['up']} of {b['total']} seats {'were' if past else 'are'} up statewide (staggered terms). Whether{where or ' your district'} {'was' if past else 'is'} one of them depends on the district; "
                      f"see the Ballotpedia page for {S['name']}.")
             offices.append({"level": "State", "title": t, "detail": d, "link": wl, "link_label": "Source: Wikipedia"})
     panel["offices"] = offices

@@ -6,32 +6,7 @@
   {% if s.start or s.end %}<div class="meta">{{ s.start }}{% if s.end %} – {{ s.end }}{% endif %}</div>{% endif %}
   {% if s.notes %}<div class="meta">{{ s.notes }}</div>{% endif %}</li>{% endmacro %}
 {% set E = elections %}{% set C = E.civic %}{% import "_results.html" as R %}
-<div class="sechead" id="elections"><span class="star">★</span><h2>Elections &amp; voting</h2><small>{{ E.name }}</small></div>
-
-<section class="electionbar" aria-label="Next election">
-  <div>
-    <div class="kicker">Next election</div>
-    <h3>General Election</h3>
-    <div class="edate">{{ E.date }}</div>
-  </div>
-  <div class="countdown{% if E.past %} done{% endif %}"><b>{{ E.when }}</b>{{ src("2 U.S.C. §7 (federal Election Day)", "https://www.law.cornell.edu/uscode/text/2/7") }}</div>
-</section>
-{{ R.box(rs_box(geo.state)) }}
-
-<div class="elgrid">
-  <section class="elcard" aria-label="Key dates">
-    <h3>Key dates in {{ E.name }}</h3>
-    <dl class="dates">
-      {% for r in E.rows %}
-      <div class="drow"><dt>{{ r.label }}</dt>
-        <dd>{{ r.value }}{% if r.status %} <span class="pill {{ r.status[0] }}">{{ r.status[1] }}</span>{% endif %}
-          {% if r.note %}<div class="meta">{{ r.note }}</div>{% endif %}
-          {{ src(r.source_label, r.source) }}</dd></div>
-      {% endfor %}
-    </dl>
-    <p class="fine left">Dates are statewide; your county may add days or hours. Confirm with your local election office.</p>
-  </section>
-
+{% macro where_card() %}
   <section class="elcard" aria-label="Where to vote">
     <h3>Where &amp; when to vote</h3>
     {% if C and C.status == "ok" and (C.polling or C.early or C.dropoff) %}
@@ -69,9 +44,37 @@
     {{ src("official state voter lookup; hours from Ballotpedia", E.polling.lookup) }}
     {% if C and C.status == "error" %}<p class="fine left">Address-level polling data is temporarily unavailable.</p>{% endif %}
   </section>
+{% endmacro %}
+<div class="sechead" id="elections"><span class="star">★</span><h2>Elections &amp; voting</h2><small>{{ E.name }}</small></div>
+
+<section class="electionbar" aria-label="Next election">
+  <div>
+    <div class="kicker">{% if E.past %}Nov. 3, 2026 election{% else %}Next election{% endif %}</div>
+    <h3>General Election</h3>
+    <div class="edate">{{ E.date }}</div>
+  </div>
+  <div class="countdown{% if E.past %} done{% endif %}"><b>{{ E.when }}</b>{{ src("2 U.S.C. §7 (federal Election Day)", "https://www.law.cornell.edu/uscode/text/2/7") }}</div>
+</section>
+{{ R.box(rs_box(geo.state)) }}
+
+<div class="elgrid{% if E.past %} solo{% endif %}">
+  <section class="elcard" aria-label="Key dates">
+    <h3>Key dates in {{ E.name }}</h3>
+    <dl class="dates">
+      {% for r in E.rows %}
+      <div class="drow"><dt>{{ r.label }}</dt>
+        <dd>{{ r.value }}{% if r.status %} <span class="pill {{ r.status[0] }}">{{ r.status[1] }}</span>{% endif %}
+          {% if r.note %}<div class="meta">{{ r.note }}</div>{% endif %}
+          {{ src(r.source_label, r.source) }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p class="fine left">Dates are statewide; your county may add days or hours. Confirm with your local election office.</p>
+  </section>
+
+  {% if not E.past %}{{ where_card() }}{% endif %}
 </div>
 
-<h3 class="sub">What’s up for election at your address</h3>
+<h3 class="sub">{% if E.past %}What was on the ballot at your address{% else %}What’s up for election at your address{% endif %}</h3>
 <ul class="offices">
   {% for o in E.offices %}
   <li><span class="lvl {{ o.level|lower }}">{{ o.level }}</span>
@@ -89,13 +92,13 @@
   <li><span class="mtype" title="{{ m.type_label }}">{{ m.type }}</span>
     <div><strong>{% if m.url %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }}</a>{% else %}{{ m.title }}{% endif %}</strong>
     <div class="meta">{{ m.summary }}</div>
-    {% set ms = ms_match(m.url) %}{% if ms %}{{ R.stamp(rs_outcome(ms), compact=True) }}<a class="ms-link" href="/measures/{{ ms.id }}">What yes and no do, and both sides &rarr;</a>{% endif %}</div></li>
+    {% set ms = ms_match(m.url) %}{% if ms %}{{ R.stamp(rs_outcome(ms), compact=True) }}<a class="ms-link" href="/measures/{{ ms.id }}">What yes and no {% if E.past %}meant{% else %}do{% endif %}, and both sides &rarr;</a>{% endif %}</div></li>
   {% endfor %}
 </ul>
 {% set ns = namespace(n=0, st="") %}{% for m in E.measures %}{% set x = ms_match(m.url) %}{% if x %}{% set ns.n = ns.n + 1 %}{% set ns.st = x.state|lower %}{% endif %}{% endfor %}{% if ns.n %}<p class="fine left">We have plain-language, two-sided summaries for {{ ns.n }} of these. <a href="/measures#{{ ns.st }}">See {{ "it" if ns.n == 1 else "them" }}</a>.</p>{% endif %}
 {{ src("Ballotpedia, 2026 statewide ballot measures (checked " ~ E.retrieved ~ ")", "https://ballotpedia.org/2026_ballot_measures") }}
 {% else %}
-<p>Ballotpedia lists no statewide measures for {{ E.name }} on the Nov. 3, 2026 ballot. {{ src("Ballotpedia", "https://ballotpedia.org/2026_ballot_measures") }}</p>
+<p>Ballotpedia {% if E.past %}listed{% else %}lists{% endif %} no statewide measures for {{ E.name }} on the Nov. 3, 2026 ballot. {{ src("Ballotpedia", "https://ballotpedia.org/2026_ballot_measures") }}</p>
 {% endif %}
 {% if C and C.status == "ok" and C.measures %}
 <h4>Local and other measures on your ballot</h4>
@@ -104,3 +107,5 @@
 {% else %}
 <p class="fine left">County, city and school-district measures are not shown here; see your state’s lookup for your full ballot. <a href="{{ E.bp }}" target="_blank" rel="noopener">{{ E.name }} elections on Ballotpedia</a>.</p>
 {% endif %}
+{% if E.past %}<div class="elgrid solo">
+{{ where_card() }}</div>{% endif %}

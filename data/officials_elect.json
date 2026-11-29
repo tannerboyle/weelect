@@ -1,7 +1,306 @@
 {
  "meta": {
   "description": "Optional post-election notes for officials shown on address results. Empty until results are certified. Each entry needs: kind ('fed' or 'st'), id (bioguide or Open States id of the CURRENT officeholder shown on the card), seat, elected_name, takes_office (YYYY-MM-DD), certified_date (YYYY-MM-DD) and source_url (the state's certified results). An entry missing any of these is ignored.",
-  "election_date": "2026-11-03"
+  "election_date": "2026-11-03",
+  "filled": "2026-11-29: U.S. House and Senate seats in Arizona, Colorado and North Carolina, from each state's certified results. For an incumbent who won, elected_name is the name shown on their card, so the note reads 'Re-elected'. State legislative seats and other states are not filled in yet."
  },
- "entries": []
+ "entries": [
+  {
+   "kind": "fed",
+   "id": "S001183",
+   "seat": "U.S. House, Arizona District 1",
+   "elected_name": "Amish Shah",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-fbf5-08df11bc03ba"
+  },
+  {
+   "kind": "fed",
+   "id": "C001132",
+   "seat": "U.S. House, Arizona District 2",
+   "elected_name": "Elijah Crane",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-0306-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "A000381",
+   "seat": "U.S. House, Arizona District 3",
+   "elected_name": "Yassamin Ansari",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-1287-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "S001211",
+   "seat": "U.S. House, Arizona District 4",
+   "elected_name": "Greg Stanton",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-19ef-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "B001302",
+   "seat": "U.S. House, Arizona District 5",
+   "elected_name": "Mark Lamb",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-2065-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "C001133",
+   "seat": "U.S. House, Arizona District 6",
+   "elected_name": "JoAnna Mendoza",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-2536-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "G000606",
+   "seat": "U.S. House, Arizona District 7",
+   "elected_name": "Adelita S. Grijalva",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-2dec-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "H001098",
+   "seat": "U.S. House, Arizona District 8",
+   "elected_name": "Abraham J. Hamadeh",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-325f-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "G000565",
+   "seat": "U.S. House, Arizona District 9",
+   "elected_name": "Paul A. Gosar",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-23",
+   "source_url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-36a6-08df11bc03cf"
+  },
+  {
+   "kind": "fed",
+   "id": "D000197",
+   "seat": "U.S. House, Colorado District 1",
+   "elected_name": "Melat Kiros",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "N000191",
+   "seat": "U.S. House, Colorado District 2",
+   "elected_name": "Joe Neguse",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "H001100",
+   "seat": "U.S. House, Colorado District 3",
+   "elected_name": "Jeff Hurd",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "B000825",
+   "seat": "U.S. House, Colorado District 4",
+   "elected_name": "Eileen Laubacher",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "C001137",
+   "seat": "U.S. House, Colorado District 5",
+   "elected_name": "Jessica Killin",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "C001121",
+   "seat": "U.S. House, Colorado District 6",
+   "elected_name": "Jason Crow",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "P000620",
+   "seat": "U.S. House, Colorado District 7",
+   "elected_name": "Brittany Pettersen",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "E000300",
+   "seat": "U.S. House, Colorado District 8",
+   "elected_name": "Manny Rutinel",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "D000230",
+   "seat": "U.S. House, North Carolina District 1",
+   "elected_name": "Donald G. Davis",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "R000305",
+   "seat": "U.S. House, North Carolina District 2",
+   "elected_name": "Deborah K. Ross",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "M001210",
+   "seat": "U.S. House, North Carolina District 3",
+   "elected_name": "Raymond Smith",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "F000477",
+   "seat": "U.S. House, North Carolina District 4",
+   "elected_name": "Valerie P. Foushee",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "F000450",
+   "seat": "U.S. House, North Carolina District 5",
+   "elected_name": "Chuck Hubbard",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "M001240",
+   "seat": "U.S. House, North Carolina District 6",
+   "elected_name": "Cyril Jefferson",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "R000603",
+   "seat": "U.S. House, North Carolina District 7",
+   "elected_name": "David Rouzer",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "H001102",
+   "seat": "U.S. House, North Carolina District 8",
+   "elected_name": "Mark Harris",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "H001067",
+   "seat": "U.S. House, North Carolina District 9",
+   "elected_name": "Richard N. Ojeda II",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "H001101",
+   "seat": "U.S. House, North Carolina District 10",
+   "elected_name": "Pat Harrigan",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "E000246",
+   "seat": "U.S. House, North Carolina District 11",
+   "elected_name": "Jamie Ager",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "A000370",
+   "seat": "U.S. House, North Carolina District 12",
+   "elected_name": "Alma S. Adams",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "K000405",
+   "seat": "U.S. House, North Carolina District 13",
+   "elected_name": "Paul Barringer",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "M001236",
+   "seat": "U.S. House, North Carolina District 14",
+   "elected_name": "Lakesha Womack",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "H000273",
+   "seat": "U.S. Senate, Colorado",
+   "elected_name": "John W. Hickenlooper",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-27",
+   "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "T000476",
+   "seat": "U.S. Senate, North Carolina",
+   "elected_name": "Roy Cooper",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  }
+ ]
 }

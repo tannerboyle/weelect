@@ -415,3 +415,4 @@ button.support-btn{font-family:var(--text);cursor:pointer}
 .gift-sum{font-weight:600;margin:10px 0 4px}
 .gift-legal{text-align:left;margin-left:0;max-width:620px}
 .gift-receipt{background:var(--card);border:1px solid var(--ink);border-top:3px double var(--ink);padding:12px 16px;max-width:520px;margin:14px 0}
+.elgrid.solo{grid-template-columns:1fr}

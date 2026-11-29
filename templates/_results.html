@@ -2,9 +2,10 @@
 {% macro box(b) %}{% if b %}
 <aside class="offres" aria-labelledby="offres-{{ b.state|lower }}">
   <div class="kicker" id="offres-{{ b.state|lower }}">Official results</div>
-  <p class="offres-text">{{ b.text }}{% if b.phase != "before" %} {{ b.unofficial }}{% endif %}</p>
-  <p class="offres-link"><a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.agency }} results page<span class="sr-only"> (opens in a new tab)</span> &rarr;</a></p>
+  <p class="offres-text">{{ b.text }}{% if b.phase != "before" and not b.certified %} {{ b.unofficial }}{% endif %}</p>
+  <p class="offres-link"><a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.link_label }}<span class="sr-only"> (opens in a new tab)</span> &rarr;</a></p>
   {% if b.phase == "before" %}<p class="fine left">{{ b.unofficial }} We link to official sources and do not report counts ourselves.</p>
+  {% elif b.certified %}<p class="fine left">We do not report counts ourselves. Outcomes we cover are shown with their sources.</p>
   {% else %}<p class="fine left">We do not report counts ourselves. After the state certifies results, we add the outcomes we cover, with sources.</p>{% endif %}
 </aside>
 {% endif %}{% endmacro %}
