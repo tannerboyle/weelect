@@ -98,7 +98,10 @@ class CertifiedMeasures(unittest.TestCase):
             need = 60 if it["state"] == "FL" else 50   # Florida amendments need 60%
             self.assertEqual(m["outcome"], "passed" if m["yes_pct"] > need else "failed", mid)
             o = rs.outcome(it)
-            self.assertEqual(o["outcome"], m["outcome"], mid)
+            if rs.held_state(it["state"]):
+                self.assertIsNone(o, mid)   # held states show nothing until the flag is switched on
+            else:
+                self.assertEqual(o["outcome"], m["outcome"], mid)
         for st in c["not_yet"]:
             self.assertNotIn(st, c["states"])
             self.assertFalse([mid for mid in c["measures"] if ms_mod.get(mid)["state"] == st], st)
@@ -204,25 +207,31 @@ class Pages(unittest.TestCase):
         self.assertIn('aria-label="Certified result: Passed"', html)
         self.assertIn("Yes 58.7% &middot; No 41.3%", html)
 
-    def test_unconfirmed_state_is_not_called_certified(self):
-        """Florida: official results, but no official source says 'certified'. Only say 'certified' where the source does."""
+    def test_held_state_shows_nothing(self):
+        """Florida is held until its official page says certified (Bob, Nov. 29): no outcome, stamp or Official results box."""
         self.assertIsNone(rs.certified_state("FL"))
-        self.assertIsNotNone(rs.official_state("FL"))
+        self.assertIsNotNone(rs.held_state("FL"))
+        self.assertIsNone(rs.box("FL", AFTER))
         for st in ("AZ", "CO", "MI", "NC"):
             self.assertIsNotNone(rs.certified_state(st), st)
+            self.assertIsNone(rs.held_state(st), st)
         _, html = self.get("/measures/florida-amendment-3", AFTER)
-        self.assertNotIn("Florida certified", html)
-        self.assertNotIn("Certified Nov.", html)
-        self.assertIn("Florida\u2019s official results are posted. We could not confirm from an official source that they have been certified.", html)
-        self.assertIn("does not say the results are certified", html)            # the JSON caveat is shown
-        self.assertIn('href="https://floridaelectionwatch.gov/Amendments"', html)  # not the myflorida frameset
-        self.assertIn('href="https://floridaelectionwatch.gov/Timeline"', html)
-        self.assertNotIn("results.elections.myflorida.com", html)
-        self.assertIn("Official result; certification not confirmed", html)
-        self.assertIn('aria-label="Official result, certification not confirmed: Passed"', html)
-        r, recap = self.get("/results", AFTER)
-        self.assertNotIn("Florida", recap)   # the /results recap lists certified results only
+        for frag in ('class="ms-stamp', 'class="offres"', "Certified", "not confirmed", "certification", "Official results"):
+            self.assertNotIn(frag, html)
+        self.assertIn("What it proposed.", html)
+        _, recap = self.get("/results", AFTER)
+        self.assertNotIn("Florida", recap)
         self.assertIn("9 passed · 4 failed", recap)
+
+    def test_held_state_switches_on_with_one_flag(self):
+        doc = json.loads(_read(rs.LINKS_PATH))
+        doc["certified"]["states"]["FL"]["source_says_certified"] = True
+        with mock.patch("results._load", side_effect=lambda p: doc if p == rs.LINKS_PATH else json.loads(_read(p))):
+            self.assertIsNotNone(rs.certified_state("FL"))
+            self.assertEqual(rs.outcome(ms_mod.get("florida-amendment-3"))["outcome"], "passed")
+            b = rs.box("FL", AFTER)
+            self.assertEqual(b["text"], "Florida certified its results on Nov. 17, 2026.")
+            self.assertEqual(b["url"], "https://floridaelectionwatch.gov/Amendments")   # not the myflorida frameset
 
     def test_stamp_sits_with_summary_and_past_labels(self):
         _, html = self.get("/measures/arizona-proposition-318", AFTER)

@@ -57,29 +57,25 @@ def box(state, day=None):
     s = links()["states"].get((state or "").upper())
     if not s:
         return None
+    ph = phase(day)
+    if ph == "after" and held_state(state):   # held until its official source says "certified": no box at all
+        return None
     name = STATE_NAMES.get(state.upper(), state)
     owner = _possessive(name)
-    ph = phase(day)
     if ph == "before":
         text = f"Results will appear on {owner} official site after polls close on Nov. 3."
     elif ph == "election_day":
         text = f"Results will appear on {owner} official site as polls close and counties report tonight."
     else:
         text = f"Results are posted on {owner} official site as counties report them."
-    url, link_label, note, note_url = s["url"], f"{s['agency']} results page", None, None
+    url, link_label = s["url"], f"{s['agency']} results page"
     cert = certified_state(state) if ph == "after" else None
-    pending = official_state(state) if ph == "after" and not cert else None
     if cert:
         text = f"{name[0].upper() + name[1:]} certified its results on {cert['certified_label']}."
-    elif pending:   # official results are posted, but no official source we found says "certified"
-        text = (f"{owner[0].upper() + owner[1:]} official results are posted. We could not confirm from an official source "
-                "that they have been certified.")
-        note, note_url = pending.get("note"), pending.get("source_url")
-    src = cert or pending
-    if src and src.get("results_url", "").startswith("https://"):
-        url, link_label = src["results_url"], src.get("results_label") or link_label
+        if cert.get("results_url", "").startswith("https://"):   # optional better link once certified
+            url, link_label = cert["results_url"], cert.get("results_label") or link_label
     return {"state": state.upper(), "state_name": name, "agency": s["agency"], "url": url, "link_label": link_label, "phase": ph,
-            "text": text, "certified": bool(cert), "pending": bool(pending), "note": note, "note_url": note_url,
+            "text": text, "certified": bool(cert),
             "unofficial": "Counts are unofficial until the state certifies them.", "checked": links()["meta"]["checked"]}
 
 
@@ -102,8 +98,10 @@ def certified_state(state):
     return c if c and c.get("source_says_certified") is True else None
 
 
-def official_state(state):
-    """The state's entry when official results are posted but no official source we found says 'certified' (e.g. Florida), else None."""
+def held_state(state):
+    """The state's entry when it is held: listed in 'certified.states' but its official source does not yet say 'certified'
+    (Florida, Nov. 29, 2026). A held state shows no outcome, stamp or Official results box after Election Day.
+    Setting 'source_says_certified' to true is the one switch that turns it on."""
     c = _state_entry(state)
     return c if c and c.get("source_says_certified") is not True else None
 
@@ -147,9 +145,10 @@ def outcome(item):
     if o not in ("passed", "failed") or not cert or not src.startswith("https://"):
         return None
     yes, no = _pct(item.get("yes_pct")), _pct(item.get("no_pct"))
-    confirmed = official_state(state) is None   # demote only where the state's source does not say "certified"
+    if held_state(state):   # held until the state's official source says "certified"
+        return None
     return {"outcome": o, "label": "Passed" if o == "passed" else "Failed", "yes_pct": yes, "no_pct": no,
-            "certified": cert, "certified_label": ap_date(cert), "source_url": src, "confirmed": confirmed}
+            "certified": cert, "certified_label": ap_date(cert), "source_url": src}
 
 
 # ---------- officials elect ----------
@@ -185,7 +184,7 @@ def recap(measure_items, name_for=None):
     by_state = {}
     for it in measure_items:
         o = outcome(it)
-        if o and o["confirmed"]:   # the recap is titled "Certified results": only states whose source says certified
+        if o:
             by_state.setdefault(it["state_name"], []).append((it, o))
     seats = []
     for e in elect_entries():
