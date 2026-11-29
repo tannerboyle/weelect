@@ -24,12 +24,10 @@
     <div id="gift-status" class="note" role="status" aria-live="polite" hidden></div>
     <div id="gift-pay" hidden><p class="gift-sum" id="gift-sum"></p><div id="gift-buttons" class="pp-slot"></div></div>
   </form>
-  <noscript><p class="note">Giving online needs JavaScript. You can also support We Elect by <a href="https://ko-fi.com/weelect" target="_blank" rel="noopener">giving through Ko-fi</a>.</p></noscript>
+  <noscript><p class="note">Giving online needs JavaScript. To give, turn on JavaScript for this page and reload it.</p></noscript>
   <p class="fine gift-legal"><strong>Please note:</strong> gifts are paid to {{ seller }}, the company that publishes weelect.org. {{ seller }} is not a charity or a 501(c)(3) organization, so a gift is <strong>not a tax-deductible charitable contribution</strong>. PayPal handles the payment; we never see your card details. Gifts never buy influence, coverage or changes to what we publish.</p>
   {% else %}
-  <p>Gifts of any size go through Ko-fi, a service that handles the payment. We Elect never sees or stores your card details.</p>
-  <p class="sup-actions"><a class="support-btn" href="{{ kofi_page }}" target="_blank" rel="noopener">Give through Ko-fi</a></p>
-  <p class="fine">Gifts to We Elect, which is published by {{ seller }}, are voluntary. {{ seller }} is not a charity, and gifts are not tax-deductible.</p>
+  <p class="note" id="gift-unavailable">Online giving is temporarily unavailable. The rest of the site works as usual.</p>
   {% endif %}
 </section>
 

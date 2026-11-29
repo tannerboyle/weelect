@@ -712,7 +712,7 @@ class UnconfiguredTests(unittest.TestCase):
         t = r.get_data(as_text=True)
         self.assertIn("Coming soon", t)
         self.assertIn("free for everyone and supported by readers", t)
-        self.assertIn("https://ko-fi.com/weelect", t)
+        self.assertNotIn("ko-fi", t.lower())
         self.assertNotIn("cart-checkout", t)
         self.assertNotIn("we_csrf", r.headers.get("Set-Cookie", ""))
         self.assertIn("not a charity", t.lower())
@@ -751,11 +751,15 @@ class PageTests(ShopBase):
         self.assertNotIn("Stripe", t)
         csp = r.headers["Content-Security-Policy"]
         for frag in ("script-src 'self' 'unsafe-inline' https://*.paypal.com https://*.paypalobjects.com https://gc.zgo.at",
-                     "frame-src https://*.paypal.com https://*.paypalobjects.com https://ko-fi.com",
+                     "frame-src https://*.paypal.com https://*.paypalobjects.com;",
                      "connect-src 'self' https://*.paypal.com https://*.paypalobjects.com https://weelect.goatcounter.com",
                      "form-action 'self'", "frame-ancestors 'none'", "object-src 'none'"):
             self.assertIn(frag, csp)
         self.assertNotIn("stripe", csp)
+        self.assertNotIn("ko-fi", csp)
+        self.assertNotIn("ko-fi", r.headers["Permissions-Policy"])
+        self.assertNotIn("ko-fi", t.lower())
+        self.assertIn("Giving online needs JavaScript. To give, turn on JavaScript for this page and reload it.", t)
         self.assertIn('payment=(self "https://www.paypal.com"', r.headers["Permissions-Policy"])
         self.assertEqual(r.headers["X-Frame-Options"], "DENY")
         ck = r.headers.get("Set-Cookie", "")
@@ -994,7 +998,7 @@ class ShopClosedWebhookTests(ShopBase):
 
 
 class GiftsClosedTests(unittest.TestCase):
-    def test_without_paypal_page_falls_back_to_kofi_and_endpoint_closed(self):
+    def test_without_paypal_page_shows_neutral_note_and_endpoint_closed(self):
         env = dict(TEST_ENV, PAYPAL_CLIENT_ID="", PAYPAL_CLIENT_SECRET="", PAYPAL_WEBHOOK_ID="")
         with mock.patch.dict(os.environ, env):
             import app as appmod, printful_store
@@ -1002,7 +1006,8 @@ class GiftsClosedTests(unittest.TestCase):
             appmod._HITS.clear()
             c = appmod.app.test_client()
             t = c.get("/support").get_data(as_text=True)
-            self.assertIn("Give through Ko-fi", t)
+            self.assertIn("Online giving is temporarily unavailable. The rest of the site works as usual.", t)
+            self.assertNotIn("ko-fi", t.lower())
             self.assertNotIn('id="gift-form"', t)
             self.assertEqual(c.post("/shop/paypal/donation", json={"amount": "5"}).status_code, 503)
 

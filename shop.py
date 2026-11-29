@@ -5,7 +5,8 @@ checkout page (card details are typed into PayPal's iframe, never into this serv
 order from the catalog (Orders API v2, itemized: item_total + shipping + tax_total), captures it, and only after PayPal
 reports a COMPLETED capture does it create the Printful order. A verified PayPal webhook is the backstop for anything
 the browser did not finish. Gifts (Value for Value) and the store are switched on separately: gifts need only the PayPal
-credentials; the store also needs SHOP_OPEN=1 and PAYPAL_WEBHOOK_ID. Without PayPal, gifts fall back to a Ko-fi link.
+credentials; the store also needs SHOP_OPEN=1 and PAYPAL_WEBHOOK_ID. Without PayPal, the gift form is replaced by a short
+'temporarily unavailable' note.
 See docs/SHOP_SETUP.md.
 
 Env vars (all optional; nothing is required for the rest of the site to work):
@@ -49,8 +50,6 @@ DONATION_RE = re.compile(r"^\$?\s*(\d{1,3}(,\d{3})+|\d{1,6})(\.\d{1,2})?$")
 CSRF_TTL = 4 * 3600
 HTTP_TIMEOUT = 15
 ORDER_ID_RE = re.compile(r"^[A-Z0-9]{10,30}$")     # PayPal order ids are 17 upper-case alphanumerics today
-KOFI_PAGE = "https://ko-fi.com/weelect"
-KOFI_EMBED = "https://ko-fi.com/weelect/?hidefeed=true&widget=true&embed=true&preview=true"
 US_STATES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
     "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii",
@@ -116,7 +115,7 @@ def shop_switched_on():
 
 def donations_open():
     """On-site PayPal gifts need only the PayPal client id and secret: no Printful, no catalog, no SHOP_OPEN. The browser
-    captures each gift; the webhook (if PAYPAL_WEBHOOK_ID is set) only backs that up. Without PayPal the page links to Ko-fi."""
+    captures each gift; the webhook (if PAYPAL_WEBHOOK_ID is set) only backs that up. Without PayPal the page shows a 'temporarily unavailable' note."""
     return paypal_ready()
 
 
@@ -552,10 +551,10 @@ def shop_csp():
         f"script-src 'self' 'unsafe-inline' {PAYPAL_SRC} https://gc.zgo.at",
         f"style-src 'self' 'unsafe-inline' {PAYPAL_SRC}",
         f"font-src 'self' {PAYPAL_SRC}",
-        f"img-src 'self' data: {PAYPAL_SRC} https://files.cdn.printful.com https://ko-fi.com https://storage.ko-fi.com {GOAT}",
+        f"img-src 'self' data: {PAYPAL_SRC} https://files.cdn.printful.com {GOAT}",
         f"connect-src 'self' {PAYPAL_SRC} {GOAT}",
-        f"frame-src {PAYPAL_SRC} https://ko-fi.com",
-        f"child-src {PAYPAL_SRC} https://ko-fi.com",
+        f"frame-src {PAYPAL_SRC}",
+        f"child-src {PAYPAL_SRC}",
         "frame-ancestors 'none'", "base-uri 'self'", "object-src 'none'",
         # The buttons talk to our server with fetch and to PayPal inside PayPal's own frames/popup; no form posts leave the site.
         "form-action 'self'",
@@ -565,9 +564,9 @@ def shop_csp():
 def shop_headers(resp, payment=True):
     name = "Content-Security-Policy-Report-Only" if env("SHOP_CSP_REPORT_ONLY") == "1" else "Content-Security-Policy"
     resp.headers[name] = shop_csp()
-    if payment:   # the site-wide default is payment=(); shop pages allow PayPal's and Ko-fi's frames to use it
+    if payment:   # the site-wide default is payment=(); shop pages allow PayPal's frames to use it
         resp.headers["Permissions-Policy"] = ('geolocation=(), camera=(), microphone=(), '
-                                              'payment=(self "https://www.paypal.com" "https://www.sandbox.paypal.com" "https://ko-fi.com")')
+                                              'payment=(self "https://www.paypal.com" "https://www.sandbox.paypal.com")')
     resp.headers["Cache-Control"] = "no-store"
     return resp
 
@@ -927,7 +926,7 @@ def _page_context():
     kinds = [p["kind"] if p.get("kind") not in (None, "item") else p["name"] for p in pub]
     phrase = kinds[0] if len(kinds) == 1 else ", ".join(kinds[:-1]) + " and " + kinds[-1] if kinds else "shop items"
     return {"products": pub, "products_phrase": phrase, "shop_open": shop_open(), "donations_open": donations_open(),
-            "donation_suggestions": DONATION_SUGGESTIONS, "kofi_page": KOFI_PAGE, "kofi_embed": KOFI_EMBED,
+            "donation_suggestions": DONATION_SUGGESTIONS,
             "seller": seller_name(), "tax_mode": tax_mode(), "tax_states": [TAX_STATE], "shipping_label": SHIP_LABEL,
             "shop_json": {"products": [{k: p[k] for k in ("id", "name", "price_cents", "colors", "ok", "prices")} for p in pub],
                           "limits": catalog().get("limits", {})}}
