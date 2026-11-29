@@ -58,7 +58,7 @@ class LinksData(unittest.TestCase):
 class Stamp(unittest.TestCase):
     def test_outcome_requires_certified_sourced_data(self):
         it = first_measure()
-        self.assertIsNone(rs.outcome(it))  # real data is empty until certification
+        self.assertIsNone(rs.outcome(it))  # California has not certified (Dec. 11)
         self.assertIsNone(rs.outcome(dict(it, outcome="passed")))
         self.assertIsNone(rs.outcome(dict(it, outcome="passed", certified_date="2026-12-05")))
         self.assertIsNone(rs.outcome(dict(it, **dict(FAKE, outcome="won"))))
@@ -74,6 +74,49 @@ class Stamp(unittest.TestCase):
         self.assertEqual(rs.ap_date(datetime.date(2027, 1, 3)), "Jan. 3, 2027")
         self.assertEqual(rs.ap_date(datetime.date(2027, 3, 2)), "March 2, 2027")
         self.assertEqual(rs.ap_date(datetime.date(2026, 9, 9)), "Sept. 9, 2026")
+
+
+class CertifiedMeasures(unittest.TestCase):
+    """data/official_results.json 'certified': real outcomes copied from state certified results."""
+    def test_entries_are_sourced_and_consistent(self):
+        c = rs.links()["certified"]
+        self.assertTrue(c["measures"])
+        for mid, m in c["measures"].items():
+            it = ms_mod.get(mid)
+            self.assertIsNotNone(it, mid)
+            self.assertIn(it["state"], c["states"], mid)
+            self.assertEqual(m["certified_date"], c["states"][it["state"]]["certified_date"], mid)
+            self.assertTrue(m["source_url"].startswith("https://"), mid)
+            y, n = m["yes_votes"], m["no_votes"]
+            self.assertAlmostEqual(m["yes_pct"], round(100 * y / (y + n), 2), places=2, msg=mid)
+            self.assertAlmostEqual(m["yes_pct"] + m["no_pct"], 100, delta=0.02, msg=mid)
+            need = 60 if it["state"] == "FL" else 50   # Florida amendments need 60%
+            self.assertEqual(m["outcome"], "passed" if m["yes_pct"] > need else "failed", mid)
+            o = rs.outcome(it)
+            self.assertEqual(o["outcome"], m["outcome"], mid)
+        for st in c["not_yet"]:
+            self.assertNotIn(st, c["states"])
+            self.assertFalse([mid for mid in c["measures"] if ms_mod.get(mid)["state"] == st], st)
+
+
+class PastTense(unittest.TestCase):
+    LEG = [{"name": {"official_full": "Test Rep", "first": "Test", "last": "Rep"}, "id": {"bioguide": "X1"},
+            "terms": [{"type": "rep", "state": "AZ", "district": 1, "end": "2027-01-03", "party": "Democrat"}]}]
+
+    def test_federal_office_strings(self):
+        import elections
+        before = elections._fed_up(self.LEG, "AZ", BEFORE)[0]["detail"]
+        after = elections._fed_up(self.LEG, "AZ", AFTER, past=True)[0]["detail"]
+        self.assertEqual(before, "All 435 House seats are on the ballot every two years. Seat now held by Test Rep (D).")
+        self.assertEqual(after, "All 435 House seats were on the Nov. 3, 2026 ballot. Seat now held by Test Rep (D).")
+
+    def test_results_template_order(self):
+        src = open(os.path.join(ROOT, "templates", "results.html")).read()
+        self.assertLess(src.index("<h2>Federal</h2>"), src.index('{% include "_elections.html" %}'))
+        self.assertLess(src.index("<h2>Local</h2>"), src.index('{% include "_elections.html" %}'))
+        el = open(os.path.join(ROOT, "templates", "_elections.html")).read()
+        self.assertIn("Nov. 3, 2026 election", el)
+        self.assertIn("What was on the ballot at your address", el)
 
 
 class Pages(unittest.TestCase):
@@ -109,7 +152,53 @@ class Pages(unittest.TestCase):
         self.assertIn("Certified Dec. 5, 2026", html)
         self.assertIn(FAKE["source_url"], html)
 
+    def no_certified_data(self):
+        """Hide the real certified data (official_results.json 'certified', officials_elect.json) to test the empty state."""
+        def load(p):
+            d = json.load(open(p))
+            if p == rs.ELECT_PATH:
+                return {"entries": []}
+            if p == rs.LINKS_PATH:
+                d.pop("certified", None)
+            return d
+        return mock.patch("results._load", side_effect=load)
+
     def test_results_route_hidden_until_data(self):
+        with self.no_certified_data():
+            self._hidden_until_data()
+
+    def test_results_route_publishes_with_real_certified_data(self):
+        r, html = self.get("/results", AFTER)
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("Arizona", html)
+        self.assertIn("Certified result: Passed", html)
+        self.assertIn("/results</loc>", self.c.get("/sitemap.xml").get_data(as_text=True))
+        _, idx = self.get("/measures", AFTER)
+        self.assertIn('href="/results"', idx)
+
+    def test_measure_pages_past_tense_after_election(self):
+        it = first_measure()
+        _, before = self.get(f"/measures/{it['id']}", BEFORE)
+        self.assertIn("On the ballot Nov. 3, 2026", before)
+        self.assertIn("If you vote yes", before)
+        _, after = self.get(f"/measures/{it['id']}", AFTER)
+        self.assertIn("Was on the Nov. 3, 2026 ballot", after)
+        self.assertIn("A yes vote meant", after)
+        self.assertIn("A no vote meant", after)
+        self.assertNotIn("If you vote yes", after)
+        # the Official results box now sits below "What it does"
+        self.assertLess(after.index('class="bs-summary"'), after.index('class="offres"'))
+        _, idx = self.get("/measures", AFTER)
+        self.assertIn("that were on the Nov. 3, 2026 ballot", idx)
+
+    def test_certified_state_box_wording(self):
+        _, html = self.get("/measures/arizona-proposition-318", AFTER)
+        self.assertIn("Arizona certified its results on Nov. 23, 2026.", html)
+        self.assertNotIn("Counts are unofficial until the state certifies them.", html)
+        self.assertIn('aria-label="Certified result: Passed"', html)
+        self.assertIn("Yes 58.7% &middot; No 41.3%", html)
+
+    def _hidden_until_data(self):
         r, _ = self.get("/results", AFTER)
         self.assertEqual(r.status_code, 404)
         self.assertNotIn("/results<", self.c.get("/sitemap.xml").get_data(as_text=True))
@@ -133,9 +222,26 @@ class OfficialsElect(unittest.TestCase):
     def entries(self, *es):
         return mock.patch("results._load", side_effect=lambda p: {"entries": list(es)} if p == rs.ELECT_PATH else json.load(open(p)))
 
-    def test_empty_by_default(self):
-        self.assertEqual(rs.elect_entries(), [])
+    def test_unknown_official_has_no_note(self):
         self.assertIsNone(rs.elect_note("fed", "X000001"))
+
+    def test_real_entries_are_complete_and_match_certified_states(self):
+        raw = json.load(open(rs.ELECT_PATH))["entries"]
+        valid = rs.elect_entries()
+        self.assertEqual(len(valid), len(raw))  # nothing silently dropped
+        fed = {l["id"]["bioguide"]: l for l in json.load(open(os.path.join(ROOT, "data", "legislators-current.json")))}
+        states = rs.links()["certified"]["states"]
+        for e in valid:
+            self.assertEqual(e["kind"], "fed")
+            self.assertIn(e["id"], fed, e["seat"])
+            st = fed[e["id"]]["terms"][-1]["state"]
+            self.assertIn(st, states, e["seat"])
+            self.assertEqual(e["certified_date"], states[st]["certified_date"], e["seat"])
+            self.assertTrue(e["source_url"].startswith("https://"), e["seat"])
+        with mock.patch("results.today", return_value=AFTER):
+            n = rs.elect_note("fed", "S001183", "David Schweikert")
+            self.assertEqual(n["text"], "Amish Shah was elected to this seat on Nov. 3, 2026 and takes office Jan. 3, 2027.")
+            self.assertTrue(rs.elect_note("fed", "G000565", "Paul A. Gosar")["reelected"])
 
     def test_note_wording_and_expiry(self):
         with self.entries(self.ENTRY), mock.patch("results.today", return_value=AFTER):

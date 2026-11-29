@@ -145,6 +145,7 @@ def _bothsides_helpers():
             "ms_numbers": ms_mod.source_numbers, "ms_sourcelist": ms_mod.sources, "ms_match": ms_mod.match,
             "ms_meta": ms_mod.meta(), "ms_for_state": ms_mod.for_state,
             "rs_box": rs_mod.box, "rs_outcome": rs_mod.outcome, "rs_elect_note": rs_mod.elect_note,
+            "election_past": rs_mod.phase() == "after",
             "ft_get": _ft_get, "ft_money": ft_mod.money, "ft_date": ft_mod.as_of_label}
 
 

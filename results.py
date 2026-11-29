@@ -2,7 +2,7 @@
 
 We are not a newsroom: nothing here fetches or shows live counts. Phase 1 links each state's official results page
 (data/official_results.json; every URL fetched on meta.checked). Outcome stamps and officials-elect notes render only
-from certified data that carries a source URL; until that data is filled in, nothing is shown and /results is a 404.
+from certified data that carries a source URL (official_results.json 'certified', officials_elect.json); with none, /results is a 404.
 """
 import datetime, json, os
 import elections as elections_mod
@@ -66,8 +66,24 @@ def box(state, day=None):
         text = f"Results will appear on {owner} official site as polls close and counties report tonight."
     else:
         text = f"Results are posted on {owner} official site as counties report them."
+    cert = certified_state(state) if ph == "after" else None
+    if cert:
+        text = f"{name[0].upper() + name[1:]} certified its results on {cert['certified_label']}."
     return {"state": state.upper(), "state_name": name, "agency": s["agency"], "url": s["url"], "phase": ph, "text": text,
-            "unofficial": "Counts are unofficial until the state certifies them.", "checked": links()["meta"]["checked"]}
+            "certified": bool(cert), "unofficial": "Counts are unofficial until the state certifies them.", "checked": links()["meta"]["checked"]}
+
+
+def _certified():
+    return links().get("certified") or {}
+
+
+def certified_state(state):
+    """{'certified_date', 'certified_label', 'source_url', ...} once an official state page confirmed certification, else None."""
+    c = (_certified().get("states") or {}).get((state or "").upper())
+    d = _date((c or {}).get("certified_date"))
+    if not c or not d or not str(c.get("source_url", "")).startswith("https://"):
+        return None
+    return dict(c, certified_label=ap_date(d))
 
 
 _AP_MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
@@ -99,6 +115,8 @@ def outcome(item):
     yes_pct / no_pct are shown when present and valid. Anything incomplete renders nothing (accuracy over coverage)."""
     if not item:
         return None
+    if not item.get("outcome"):   # certified outcomes live in data/official_results.json, keyed by measure id
+        item = (_certified().get("measures") or {}).get(item.get("id")) or item
     o = (item.get("outcome") or "").strip().lower()
     cert = _date(item.get("certified_date"))
     src = (item.get("source_url") or "").strip()

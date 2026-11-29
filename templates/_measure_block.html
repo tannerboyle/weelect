@@ -6,14 +6,15 @@
   {% for pt in it[key] %}<p>{{ pt.text }}{{ cite(it, pt.src, nums) }}</p>{% endfor %}
 </section>
 {% endmacro %}
-{% macro block(it, fin=None) %}{% import "_finance.html" as F with context %}
+{% macro block(it, fin=None, after_summary=None) %}{% import "_finance.html" as F with context %}
 {% set nums = ms_numbers(it) %}
 <div class="bs ms">
   <p class="bs-summary"><strong>What it does.</strong> {{ it.summary }}{{ cite(it, it.summary_src, nums) }}</p>
+  {% if after_summary %}{{ after_summary }}{% endif %}
   <p class="ms-ballot"><strong>Official ballot question.</strong> {{ it.ballot_title }}{{ cite(it, it.official_src, nums) }}</p>
   <div class="ms-yn" role="group" aria-label="What a yes vote and a no vote do">
-    <section aria-labelledby="ms-{{ it.id }}-yes"><h4 id="ms-{{ it.id }}-yes">If you vote yes</h4><p>{{ it.yes }}{{ cite(it, it.official_src, nums) }}</p></section>
-    <section aria-labelledby="ms-{{ it.id }}-no"><h4 id="ms-{{ it.id }}-no">If you vote no</h4><p>{{ it.no }}{{ cite(it, it.official_src, nums) }}</p></section>
+    <section aria-labelledby="ms-{{ it.id }}-yes"><h4 id="ms-{{ it.id }}-yes">{% if election_past %}A yes vote meant{% else %}If you vote yes{% endif %}</h4><p>{{ it.yes }}{{ cite(it, it.official_src, nums) }}</p></section>
+    <section aria-labelledby="ms-{{ it.id }}-no"><h4 id="ms-{{ it.id }}-no">{% if election_past %}A no vote meant{% else %}If you vote no{% endif %}</h4><p>{{ it.no }}{{ cite(it, it.official_src, nums) }}</p></section>
   </div>
   {% if it.fiscal %}<section class="ms-fact" aria-labelledby="ms-{{ it.id }}-fiscal"><h4 id="ms-{{ it.id }}-fiscal">What it would cost</h4><p>{{ it.fiscal.text }}{{ cite(it, it.fiscal.src, nums) }}</p></section>{% endif %}
   <div class="sechead ms-sechead"><span class="star">★</span><h2>Both sides</h2></div>
