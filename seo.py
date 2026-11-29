@@ -148,7 +148,7 @@ def state_person_jsonld(site_url, person, summary):
     url = f"{site_url}/official/st/{person['id']}"
     title = summary["office"]
     leg = LEGISLATURES.get(person.get("state"))
-    if role["type"] == "legislature":   # unicameral bodies: say exactly what they are members of
+    if role["type"] == "legislature" and title == "legislature":   # unknown unicameral body: say what they belong to
         title = f"Member of the {leg}" if leg else None
     p = {"@context": "https://schema.org", "@type": "Person", "@id": url + "#person", "name": person["name"], "url": url}
     if title: p["jobTitle"] = title

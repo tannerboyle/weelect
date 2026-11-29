@@ -366,8 +366,14 @@ def _https(u):
     return ("https://" + u[7:]) if isinstance(u, str) and u.startswith("http://") else u
 
 
+# Nebraska's one-house Legislature: members are senators. D.C.: members of the Council of the District of Columbia.
+UNICAMERAL_TITLES = {"NE": "State Senator", "DC": "Councilmember"}
+
+
 def state_summary(p, role):
     chamber = {"upper": "State Senator", "lower": "State Representative", "mayor": "Mayor"}.get(role["type"], role["type"])
+    if role["type"] == "legislature":   # unicameral bodies Open States labels just "legislature"
+        chamber = UNICAMERAL_TITLES.get(p.get("state"), chamber)
     return {"id": p["id"], "kind": "st", "name": p["name"], "initials": initials(p["name"]), "party": party_label(p["party"]),
             "pclass": party_class(p["party"]), "office": chamber,
             "where": (f'{p["state"]} district {role["district"]}' if role["district"] else (role["place"] or "").replace("_", " ").title()),

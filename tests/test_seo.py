@@ -164,6 +164,27 @@ class IndexNow(unittest.TestCase):
         self.assertTrue(all(ping.ENDPOINT not in str(c) for c in f.call_args_list))
 
 
+class UnicameralOfficeTitles(unittest.TestCase):
+    def test_nebraska_and_dc_titles(self):
+        ne = [p for p in app_mod.STATE_BY_ID.values() if p["state"] == "NE" and p["roles"][0]["type"] == "legislature"]
+        dc = [p for p in app_mod.STATE_BY_ID.values() if p["state"] == "DC" and p["roles"][0]["type"] == "legislature"]
+        self.assertTrue(ne and dc)
+        for p in ne:
+            self.assertEqual(app_mod.state_summary(p, p["roles"][0])["office"], "State Senator")
+        for p in dc:
+            self.assertEqual(app_mod.state_summary(p, p["roles"][0])["office"], "Councilmember")
+        for p in app_mod.STATE_BY_ID.values():
+            self.assertNotEqual(app_mod.state_summary(p, p["roles"][0])["office"], "legislature")
+
+    def test_profile_pages_show_titles(self):
+        for state, title in (("NE", "State Senator"), ("DC", "Councilmember")):
+            p = next(p for p in app_mod.STATE_BY_ID.values() if p["state"] == state and p["roles"][0]["type"] == "legislature")
+            html = client().get(f"/official/st/{p['id']}").get_data(as_text=True)
+            self.assertIn(f"<p>{title} &middot;", html)
+            self.assertNotIn("<p>legislature &middot;", html)
+            self.assertEqual(jsonld(html)[0]["jobTitle"], title)
+
+
 class JsonLd(unittest.TestCase):
     def check_common(self, obj):
         self.assertEqual(obj["@context"], "https://schema.org")
