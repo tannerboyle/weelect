@@ -86,7 +86,8 @@ def seller_name():
 
 
 def site_url():
-    return env("SITE_URL", "https://weelect.org").rstrip("/")
+    from seo import normalize_site_url   # lowercase scheme/host, so the Secure cookie flag and Origin checks work
+    return normalize_site_url(env("SITE_URL", "https://weelect.org"))
 
 
 def paypal_env():
