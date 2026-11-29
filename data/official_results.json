@@ -275,7 +275,7 @@
   }
  },
  "certified": {
-  "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them. 'source_says_certified' is true only when the official source itself says the results are certified; when it is false we show the results as official but not confirmed certified, with the note.",
+  "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them. 'source_says_certified' is true only when the official source itself says the results are certified. A state listed with it false is held: the site shows nothing for it (no outcome, stamp or Official results box) until the flag is set to true.",
   "checked": "2026-11-29",
   "states": {
    "AZ": {
@@ -294,7 +294,7 @@
     "certified_date": "2026-11-17",
     "certified_by": "Florida Elections Canvassing Commission",
     "source_url": "https://floridaelectionwatch.gov/Timeline",
-    "note": "The Division of Elections timeline set the Elections Canvassing Commission’s certification meeting for Nov. 17, 2026, and News Service of Florida reported the certification that day. The state’s results page does not say the results are certified, so we do not call them certified.",
+    "note": "HELD (Bob, Nov. 29, 2026): hold Florida until its page says certified. The Division of Elections timeline set the Elections Canvassing Commission’s certification meeting for Nov. 17, 2026, but no official Florida source we found says the results are certified. While source_says_certified is false, Florida shows no outcome, stamp or Official results box. Set it to true (and check certified_date) once an official source says certified.",
     "source_says_certified": false,
     "results_url": "https://floridaelectionwatch.gov/Amendments",
     "results_label": "Florida Election Watch (Division of Elections) results"
