@@ -3802,12 +3802,12 @@
    }
   },
   "massachusetts-question-1": {
-   "as_of": "2026-10-20",
    "source": {
-    "org": "Ballotpedia",
-    "title": "Massachusetts Question 1 (2026): Campaign finance",
-    "url": "https://ballotpedia.org/Massachusetts_Question_1,_Public_Records_Requirements_for_Legislature_and_Governor%E2%80%99s_Office_Initiative_(2026)#Campaign_finance",
-    "accessed": "2026-11-01"
+    "org": "Massachusetts Office of Campaign and Political Finance (OCPF)",
+    "kind": "official",
+    "title": "Ballot question committee reports (Form CPF 102 BQ)",
+    "url": "https://www.ocpf.us/Reports/ActiveBallotQuestionReports",
+    "accessed": "2026-11-29"
    },
    "filings": {
     "org": "Massachusetts Office of Campaign and Political Finance (OCPF)",
@@ -3817,18 +3817,21 @@
     "committees": [
      {
       "name": "Coalition for Healthy Democracy 2026",
-      "total": 7164297.62,
+      "total": 8284963.07,
+      "url": "https://www.ocpf.us/Filers?q=95538",
       "also": [
        "massachusetts-question-3"
       ]
      },
      {
       "name": "Committee for Transparency and Democracy",
-      "total": 374937.0
+      "total": 381133.0,
+      "url": "https://www.ocpf.us/Filers?q=95535"
      },
      {
       "name": "Democratic Socialists for a Fair Massachusetts",
       "total": 5704.95,
+      "url": "https://www.ocpf.us/Filers?q=95550",
       "also": [
        "massachusetts-question-2",
        "massachusetts-question-4",
@@ -3840,32 +3843,126 @@
     "donors": [
      {
       "name": "David Randolph Peeler",
-      "amount": 1050000.0
+      "amount": 1050000.0,
+      "rows": 5
      },
      {
       "name": "Andrew Balson",
-      "amount": 750000.0
+      "amount": 790000.0,
+      "rows": 4
      },
      {
       "name": "Joshua Bekenstein",
-      "amount": 500000.0
+      "amount": 600000.0,
+      "rows": 2
      },
      {
-      "name": "Mark Nunnelly",
-      "amount": 375000.0
+      "name": "Mark E Nunnelly",
+      "amount": 535000.0,
+      "rows": 4,
+      "separate_address": true
      },
      {
-      "name": "Brian Conway",
-      "amount": 300000.0
+      "name": "Brian J. Conway",
+      "amount": 300000.0,
+      "rows": 2
      },
      {
       "name": "Dwight Poler",
-      "amount": 300000.0
+      "amount": 300000.0,
+      "rows": 3
+     },
+     {
+      "name": "John Connaughton",
+      "amount": 250000.0,
+      "rows": 2
+     },
+     {
+      "name": "Jason Carroll",
+      "amount": 240000.0
+     },
+     {
+      "name": "Robert Waldron",
+      "amount": 220000.0,
+      "rows": 3
+     },
+     {
+      "name": "Christopher Gaffney",
+      "amount": 200000.0,
+      "rows": 2
+     },
+     {
+      "name": "Roger Greene",
+      "amount": 200000.0
+     },
+     {
+      "name": "David Gross",
+      "amount": 150000.0,
+      "rows": 2
+     },
+     {
+      "name": "Jennifer Waldron",
+      "amount": 150000.0,
+      "rows": 2
+     },
+     {
+      "name": "Committee to Elect Diana Dizoglio",
+      "amount": 150000.0
+     },
+     {
+      "name": "Mark E Nunnelly",
+      "amount": 125000.0,
+      "separate_address": true
+     },
+     {
+      "name": "Michael Eisenson",
+      "amount": 110543.28,
+      "rows": 3
+     },
+     {
+      "name": "Frank Laukien",
+      "amount": 110000.0,
+      "rows": 2
+     },
+     {
+      "name": "Partners in Democracy",
+      "amount": 108989.0,
+      "rows": 8
+     },
+     {
+      "name": "Liesel Pritzker Simmons",
+      "amount": 105000.0,
+      "rows": 2
+     },
+     {
+      "name": "American Opportunity Action",
+      "amount": 100000.01
+     },
+     {
+      "name": "Travis Rhodes",
+      "amount": 100000.0
+     },
+     {
+      "name": "Adam Koppel",
+      "amount": 100000.0
+     },
+     {
+      "name": "Paul Sagan",
+      "amount": 100000.0
+     },
+     {
+      "name": "Paul Edgerley",
+      "amount": 100000.0
+     },
+     {
+      "name": "Jonathon Jacobson",
+      "amount": 100000.0
      }
     ],
-    "total": 7544939.57,
+    "total": 8671801.02,
     "ie": []
    },
+   "as_of": "2026-11-15",
    "no": {
     "committees": [],
     "donors": [],
