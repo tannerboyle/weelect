@@ -14,6 +14,11 @@ FAKE = {"outcome": "passed", "yes_pct": 54.2, "no_pct": 45.8, "certified_date": 
         "source_url": "https://example.gov/TEST-DATA-NOT-REAL"}
 
 
+def _read(path):
+    with open(path) as f:
+        return f.read()
+
+
 def first_measure():
     return ms_mod.items()[0]
 
@@ -111,10 +116,10 @@ class PastTense(unittest.TestCase):
         self.assertEqual(after, "All 435 House seats were on the Nov. 3, 2026 ballot. Seat now held by Test Rep (D).")
 
     def test_results_template_order(self):
-        src = open(os.path.join(ROOT, "templates", "results.html")).read()
+        src = _read(os.path.join(ROOT, "templates", "results.html"))
         self.assertLess(src.index("<h2>Federal</h2>"), src.index('{% include "_elections.html" %}'))
         self.assertLess(src.index("<h2>Local</h2>"), src.index('{% include "_elections.html" %}'))
-        el = open(os.path.join(ROOT, "templates", "_elections.html")).read()
+        el = _read(os.path.join(ROOT, "templates", "_elections.html"))
         self.assertIn("Nov. 3, 2026 election", el)
         self.assertIn("What was on the ballot at your address", el)
 
@@ -155,7 +160,8 @@ class Pages(unittest.TestCase):
     def no_certified_data(self):
         """Hide the real certified data (official_results.json 'certified', officials_elect.json) to test the empty state."""
         def load(p):
-            d = json.load(open(p))
+            with open(p) as f:
+                d = json.load(f)
             if p == rs.ELECT_PATH:
                 return {"entries": []}
             if p == rs.LINKS_PATH:
@@ -226,10 +232,10 @@ class OfficialsElect(unittest.TestCase):
         self.assertIsNone(rs.elect_note("fed", "X000001"))
 
     def test_real_entries_are_complete_and_match_certified_states(self):
-        raw = json.load(open(rs.ELECT_PATH))["entries"]
+        raw = json.loads(_read(rs.ELECT_PATH))["entries"]
         valid = rs.elect_entries()
         self.assertEqual(len(valid), len(raw))  # nothing silently dropped
-        fed = {l["id"]["bioguide"]: l for l in json.load(open(os.path.join(ROOT, "data", "legislators-current.json")))}
+        fed = {l["id"]["bioguide"]: l for l in json.loads(_read(os.path.join(ROOT, "data", "legislators-current.json")))}
         states = rs.links()["certified"]["states"]
         for e in valid:
             self.assertEqual(e["kind"], "fed")
