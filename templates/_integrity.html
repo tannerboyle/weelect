@@ -28,7 +28,7 @@
 
 {% macro footer_links(e) %}
 <p class="cr-fine"><a href="/consistency-guide">How to read a Consistency Record</a> &middot; <a href="/credits#integrity">How we compile Consistency Records</a> &middot; {% if cr_mailto %}<a href="{{ cr_mailto }}">Submit a correction or candidate explanation</a>{% elif corrections_email %}<a href="mailto:{{ corrections_email }}">Submit a correction or candidate explanation</a>{% else %}<a href="/credits#who">Submit a correction or candidate explanation</a> (see About &amp; credits for how to reach us){% endif %}{% if e.last_verified %} &middot; Last verified {{ e.last_verified }}{% endif %}</p>
-<script src="{{ url_for('static', filename='integrity.js') }}?v=1" defer><\/script>
+<script src="{{ url_for('static', filename='integrity.js') }}?v=2" defer></script>
 {% endmacro %}
 
 {% macro record(e, cr) %}

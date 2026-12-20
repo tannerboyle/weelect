@@ -522,5 +522,25 @@ class GuideAndQuoteFix(Base):
         self.assertIn("being used. ... My vote reflects", israel[0])
 
 
+class ScriptTagClosed(Base):
+    """Regression: the integrity.js tag must be closed with a real <\/script>, otherwise the browser never runs it
+    and the count boxes, Show all and #cr- anchors do nothing."""
+
+    def test_script_tag_properly_closed(self):
+        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+            h = self.c.get(u).get_data(as_text=True)
+            self.assertNotIn("<" + chr(92) + "/script>", h, u)
+            m = re.search(r'<script src="/static/integrity[.]js[?]v=[0-9]+" defer><\/script>', h)
+            self.assertIsNotNone(m, u)
+            # the script element must end before the page footer, i.e. it does not swallow the rest of the page
+            self.assertLess(m.end(), h.index("<footer>"), u)
+
+    def test_template_source_has_no_escaped_closing_tag(self):
+        import glob
+        for f in glob.glob(os.path.join(ROOT, "templates", "*.html")):
+            with open(f) as fh:
+                self.assertNotIn("<" + chr(92) + "/", fh.read(), f)
+
+
 if __name__ == "__main__":
     unittest.main()
