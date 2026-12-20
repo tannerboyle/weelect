@@ -100,7 +100,7 @@ class DataFile(Base):
             d = json.load(f)
         self.assertEqual(d["meta"]["schema_version"], 1)
         self.assertEqual(d["meta"]["right_of_reply_business_days"], 5)
-        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "pilot_wa06_preview"))
+        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "wa_federal_live"))
 
     def test_loader_custom_path_and_missing(self):
         self.assertEqual(cr.load(os.path.join(ROOT, "data", "does-not-exist.json")), {"meta": {}, "people": []})
@@ -551,6 +551,88 @@ class ScriptTagClosed(Base):
         for f in glob.glob(os.path.join(ROOT, "templates", "*.html")):
             with open(f) as fh:
                 self.assertNotIn("<" + chr(92) + "/", fh.read(), f)
+
+
+WA_FEDERAL = {
+    "M001111": "/official/wa/patty-murray",
+    "C000127": "/official/wa/maria-cantwell",
+    "D000617": "/official/wa/suzan-k-delbene",
+    "L000560": "/official/wa/rick-larsen",
+    "G000600": "/official/wa/marie-gluesenkamp-perez",
+    "R000621": "/official/wa/emily-randall",
+    "N000189": "/official/wa/dan-newhouse",
+    "B001322": "/official/wa/michael-baumgartner",
+    "J000298": "/official/wa/pramila-jayapal",
+    "S001216": "/official/wa/kim-schrier",
+    "S000510": "/official/wa/adam-smith",
+    "S001159": "/official/wa/marilyn-strickland",
+}
+
+
+class WaDelegationBatch(Base):
+    """Live Washington federal delegation batch: 12 WA federal incumbents + the WA-06 challenger."""
+
+    def test_thirteen_people_unique_ids_and_slugs(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        people = d["people"]
+        self.assertEqual(len(people), 13)
+        ids = [p["id"] for p in people]
+        slugs_ = [p["slug"] for p in people]
+        self.assertEqual(len(set(ids)), 13)
+        self.assertEqual(len(set(slugs_)), 13)
+        self.assertEqual(set(ids), set(WA_FEDERAL) | {"teresa-fox-wa06"})
+        cids = [c["id"] for p in people for c in p["commitments"]]
+        self.assertEqual(len(cids), len(set(cids)))
+        self.assertEqual(d["meta"]["status"], "wa_federal_live")
+        for p in people:
+            self.assertTrue(cr.summarize(p, doc=d)["items"], p["id"])
+
+    def test_all_twelve_wa_federal_incumbents_render(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        for bid, path in WA_FEDERAL.items():
+            with self.subTest(bid):
+                self.assertEqual(FP(bid), path)
+                r = self.c.get(path)
+                self.assertEqual(r.status_code, 200)
+                h = r.get_data(as_text=True)
+                self.assertIn('<link rel="canonical" href="https://weelect.org%s">' % path, h)
+                self.assertIn('id="consistency-record"', h)
+                s = cr.summarize(by_id[bid], doc=d)
+                items = re.findall(r'<details class="bs-details cr-receipt" id="(cr-[^"]+)" data-cr-category="([^"]+)"', h)
+                self.assertEqual(len(items), len(s["items"]))
+                anchors = {a for a, _ in items}
+                self.assertEqual(len(anchors), len(items))
+                perma = re.findall(r'class="cr-permalink" href="#([^"]+)"', h)
+                self.assertTrue(perma)
+                self.assertTrue(set(perma) <= anchors, (path, set(perma) - anchors))
+                for k, n in s["counts"].items():
+                    if n > 0:
+                        self.assertIn('class="cr-count-btn" data-cr-filter="%s"' % k, h)
+                text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
+                for bad in ('""', "““", "””", '“"', '"”', "“”"):
+                    self.assertNotIn(bad, text, (path, bad))
+                for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
+                    q = html_mod.unescape(q).strip()
+                    self.assertFalse(q[1] in '"“' or q[-2] in '"”', (path, q))
+
+    def test_reclassified_counts_and_wa06_entries_intact(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        self.assertEqual([p["id"] for p in d["people"][:2]], ["R000621", "teresa-fox-wa06"])
+        expected = {
+            "D000617": (4, 0, 1, 0),  # DelBene SD-4 -> explained_change
+            "B001322": (4, 1, 0, 0),  # Baumgartner MB-5 -> in_progress_partial
+            "S000510": (2, 0, 3, 0),  # Smith AS-3 -> explained_change
+            "S001159": (3, 0, 2, 0),  # Strickland MS-5, MS-1 -> explained_change
+            "M001111": (4, 0, 1, 0),
+            "R000621": (3, 3, 1, 0),
+        }
+        order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
+        for bid, want in expected.items():
+            with self.subTest(bid):
+                counts = cr.summarize(by_id[bid], doc=d)["counts"]
+                self.assertEqual(tuple(counts[k] for k in order), want)
 
 
 if __name__ == "__main__":
