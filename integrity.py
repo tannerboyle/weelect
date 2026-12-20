@@ -4,6 +4,7 @@ Data lives in data/integrity.json. It ships as an empty skeleton (people: []) un
 The record shows four factual counts with primary-source receipts. It never produces a numeric score or letter grade.
 """
 import datetime, json, os, re, threading
+import slugs
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -86,9 +87,9 @@ def by_slug(slug, doc=None):
 def profile_url(entry, state_ids=None):
     """Incumbent profile URL for an entry that links to one, or None."""
     if entry.get("id_type") == "bioguide" and entry.get("id"):
-        return "/official/fed/" + quote(str(entry["id"]), safe="")
+        return slugs.path_for("fed", entry["id"]) or "/official/fed/" + quote(str(entry["id"]), safe="")
     if entry.get("id_type") == "ocd_person" and state_ids is not None and entry.get("id") in state_ids:
-        return "/official/st/" + quote(str(entry["id"]), safe="")
+        return slugs.path_for("st", entry["id"]) or "/official/st/" + quote(str(entry["id"]), safe="")
     return None
 
 

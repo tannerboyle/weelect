@@ -1,6 +1,17 @@
 """Technical SEO: canonical base URL, robots.txt, sitemap.xml (+ lastmod), Search Console tag, IndexNow key, JSON-LD.
 Run: python -m unittest discover -s tests"""
 import datetime, json, re, unittest
+
+import slugs as _slugs
+
+
+def FP(b):
+    return _slugs.path_for("fed", b)
+
+
+def SP(i):
+    return _slugs.path_for("st", i)
+
 from unittest import mock
 from xml.etree import ElementTree as ET
 
@@ -179,7 +190,7 @@ class UnicameralOfficeTitles(unittest.TestCase):
     def test_profile_pages_show_titles(self):
         for state, title in (("NE", "State Senator"), ("DC", "Councilmember")):
             p = next(p for p in app_mod.STATE_BY_ID.values() if p["state"] == state and p["roles"][0]["type"] == "legislature")
-            html = client().get(f"/official/st/{p['id']}").get_data(as_text=True)
+            html = client().get(SP(p["id"])).get_data(as_text=True)
             self.assertIn(f"<p>{title} &middot;", html)
             self.assertNotIn("<p>legislature &middot;", html)
             self.assertEqual(jsonld(html)[0]["jobTitle"], title)
@@ -209,14 +220,14 @@ class JsonLd(unittest.TestCase):
     def test_federal_person(self):
         bio = "C000127"   # Maria Cantwell
         leg = app_mod.FED_BY_ID[bio]
-        blocks = jsonld(client().get(f"/official/fed/{bio}").get_data(as_text=True))
+        blocks = jsonld(client().get(FP(bio)).get_data(as_text=True))
         self.assertEqual(len(blocks), 1)
         p = blocks[0]
         self.check_common(p)
         self.assertEqual(p["@type"], "Person")
         self.assertEqual(p["name"], leg["name"]["official_full"])
         self.assertEqual(p["jobTitle"], "U.S. Senator")
-        self.assertEqual(p["url"], f"https://weelect.org/official/fed/{bio}")
+        self.assertEqual(p["url"], f"https://weelect.org{FP(bio)}")
         self.assertEqual(p["memberOf"]["@type"], "GovernmentOrganization")
         self.assertEqual(p["memberOf"]["name"], "United States Senate")
         self.assertIn(leg["terms"][-1]["url"], p["sameAs"])
@@ -244,7 +255,7 @@ class JsonLd(unittest.TestCase):
 
     def test_state_person_page(self):
         pid = next(pid for pid, p in app_mod.STATE_BY_ID.items() if p["state"] == "WA" and p["roles"][0]["type"] == "upper")
-        blocks = jsonld(client().get(f"/official/st/{pid}").get_data(as_text=True))
+        blocks = jsonld(client().get(SP(pid)).get_data(as_text=True))
         self.assertEqual(blocks[0]["memberOf"]["name"], "Washington State Legislature")
         self.assertEqual(blocks[0]["jobTitle"], "State Senator")
 

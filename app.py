@@ -14,13 +14,14 @@ import results as rs_mod
 import finance as ft_mod
 import newsletter as nl_mod
 import localdata
+import slugs
 import integrity as cr_mod
 import seo
 from functools import lru_cache
 import requests
 import datetime
 from markupsafe import Markup
-from flask import Flask, render_template, request, abort, Response, url_for
+from flask import Flask, render_template, request, abort, Response, url_for, redirect
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -556,7 +557,20 @@ def _chamber_path(t):
             "HCONRES": "house-concurrent-resolution", "SCONRES": "senate-concurrent-resolution"}.get(t, "house-bill")
 
 
+def _legacy_redirect(kind, pid):
+    """301 to the readable /official/<state>/<slug> URL, keeping any query string."""
+    target = slugs.path_for(kind, pid)
+    if not target:
+        abort(404)
+    qs = request.query_string.decode("latin-1")
+    return redirect(target + ("?" + qs if qs else ""), code=301)
+
+
 @app.route("/official/fed/<bioguide>")
+def fed_profile_legacy(bioguide):
+    return _legacy_redirect("fed", bioguide)
+
+
 def fed_profile(bioguide):
     l = FED_BY_ID.get(bioguide)
     if not l:
@@ -594,6 +608,10 @@ def fed_profile(bioguide):
 
 
 @app.route("/official/st/<pid>")
+def st_profile_legacy(pid):
+    return _legacy_redirect("st", pid)
+
+
 def st_profile(pid):
     p = STATE_BY_ID.get(pid)
     if not p:
@@ -638,6 +656,24 @@ def candidate(slug):
 def consistency_guide():
     """How to read a Consistency Record (one-page reader guide)."""
     return render_template("consistency_guide.html")
+
+
+@app.route("/official/<state>/<slug>")
+def official_profile(state, slug):
+    """Readable profile URL. Uppercase state codes 301 to lowercase; unknown state/slug 404."""
+    if state != state.lower() or slug != slug.lower():
+        qs = request.query_string.decode("latin-1")
+        return redirect(f"/official/{state.lower()}/{slug.lower()}" + ("?" + qs if qs else ""), code=301)
+    hit = slugs.lookup(state, slug)
+    if not hit:
+        abort(404)
+    kind, pid = hit
+    return fed_profile(pid) if kind == "fed" else st_profile(pid)
+
+
+@app.context_processor
+def _slug_helpers():
+    return {"official_path": lambda kind, pid: slugs.path_for(kind, pid) or f"/official/{kind}/{pid}"}
 
 
 @app.route("/BingSiteAuth.xml")
@@ -701,10 +737,10 @@ def sitemap_urls():
     urls += vote_rows + meas_rows
     prof_t = fd("templates/profile.html")
     fed_f = fd("data/legislators-current.json", "data/legislators-social-media.json")
-    urls += [(f"/official/fed/{b}", new(idate("fed", b) or fed_f, prof_t)) for b in sorted(FED_BY_ID)]
+    urls += [(slugs.path_for("fed", b), new(idate("fed", b) or fed_f, prof_t)) for b in sorted(FED_BY_ID)]
     if SITEMAP_INCLUDE_STATE:   # ~7,700 thinner pages; off by default (see PR notes)
         st_f = fd("data/state_people.json")
-        urls += [(f"/official/st/{pid}", new(idate("st", pid) or st_f, prof_t)) for pid in sorted(STATE_BY_ID)]
+        urls += [(slugs.path_for("st", pid), new(idate("st", pid) or st_f, prof_t)) for pid in sorted(STATE_BY_ID)]
     return urls
 
 

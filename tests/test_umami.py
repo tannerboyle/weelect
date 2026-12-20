@@ -1,6 +1,17 @@
 """Self-hosted Umami analytics tag on every page, and CSP headers that allow it.
 Run: python -m pytest -q"""
 import os, unittest
+
+import slugs as _slugs
+
+
+def FP(b):
+    return _slugs.path_for("fed", b)
+
+
+def SP(i):
+    return _slugs.path_for("st", i)
+
 from unittest import mock
 
 import app as app_mod
@@ -33,14 +44,14 @@ class Umami(unittest.TestCase):
 
     def test_tag_in_head_on_all_pages(self):
         for path in ("/", "/credits", "/votes", "/measures", "/support", "/consistency-guide",
-                     "/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+                     FP("R000621"), "/candidate/teresa-fox-wa06"):
             h = self.c.get(path).get_data(as_text=True)
             self.assertIn(TAG, h, path)
             self.assertLess(h.index(TAG), h.index("</head>"), path)
             self.assertEqual(h.count("umami.brunnercreative.synology.me"), 1, path)
 
     def test_default_csp_does_not_restrict_scripts(self):
-        for path in ("/", "/credits", "/official/fed/R000621", "/consistency-guide"):
+        for path in ("/", "/credits", FP("R000621"), "/consistency-guide"):
             csp = self.c.get(path).headers.get("Content-Security-Policy", "")
             self.assertTrue(allows(csp, "script-src"), (path, csp))
             self.assertTrue(allows(csp, "connect-src"), (path, csp))
@@ -59,7 +70,7 @@ class Umami(unittest.TestCase):
 
     def test_goatcounter_removed_everywhere(self):
         for path in ("/", "/credits", "/votes", "/measures", "/support", "/consistency-guide",
-                     "/official/fed/R000621", "/candidate/teresa-fox-wa06", "/shop/success"):
+                     FP("R000621"), "/candidate/teresa-fox-wa06", "/shop/success"):
             r = self.c.get(path)
             h = r.get_data(as_text=True).lower()
             hdrs = " ".join(v for _, v in r.headers).lower()

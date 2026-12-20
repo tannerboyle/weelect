@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 from urllib.parse import urlsplit, urlunsplit
+import slugs
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -120,7 +121,7 @@ def fed_person_jsonld(site_url, leg, summary, social):
     """Person for a member of Congress, from unitedstates/congress-legislators (+ its social-media file)."""
     t = leg["terms"][-1]
     ids = leg.get("id", {})
-    url = f"{site_url}/official/fed/{ids['bioguide']}"
+    url = site_url + (slugs.path_for("fed", ids["bioguide"]) or f"/official/fed/{ids['bioguide']}")
     same = [t.get("url"), f"https://bioguide.congress.gov/search/bio/{ids['bioguide']}"]
     if ids.get("wikipedia"): same.append("https://en.wikipedia.org/wiki/" + ids["wikipedia"].replace(" ", "_"))
     if ids.get("wikidata"): same.append("https://www.wikidata.org/wiki/" + ids["wikidata"])
@@ -145,7 +146,7 @@ def fed_person_jsonld(site_url, leg, summary, social):
 def state_person_jsonld(site_url, person, summary):
     """Person for a state legislator, D.C. councilmember or mayor, from Open States / our verified local data."""
     role = person["roles"][0]
-    url = f"{site_url}/official/st/{person['id']}"
+    url = site_url + (slugs.path_for("st", person["id"]) or f"/official/st/{person['id']}")
     title = summary["office"]
     leg = LEGISLATURES.get(person.get("state"))
     if role["type"] == "legislature" and title == "legislature":   # unknown unicameral body: say what they belong to

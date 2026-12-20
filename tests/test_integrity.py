@@ -10,6 +10,17 @@ import app as app_mod
 import integrity as cr
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+import slugs as _slugs
+
+
+def FP(b):
+    return _slugs.path_for("fed", b)
+
+
+def SP(i):
+    return _slugs.path_for("st", i)
+
 AS_OF = datetime.date(2026, 12, 18)   # Friday
 FED = "A000055"
 SRC = "https://example.gov/TEST-DATA-NOT-REAL"
@@ -169,7 +180,7 @@ class Lookups(Base):
         self.assertIsNone(cr.for_profile("fed", "Z999999", d))
         self.assertEqual(cr.by_slug("test-challenger", d)["name"], "Chal Fixture")
         self.assertIsNone(cr.by_slug("../x", d))
-        self.assertEqual(cr.profile_url(incumbent()), "/official/fed/" + FED)
+        self.assertEqual(cr.profile_url(incumbent()), FP(FED))
 
     def test_mailto(self):
         u = cr.correction_mailto(incumbent(), "corrections@example.org")
@@ -185,17 +196,17 @@ class ProfileRendering(Base):
     def test_without_record_unchanged(self):
         cr.use_doc(doc())
         other = next(b for b in sorted(app_mod.FED_BY_ID) if b != "R000621")
-        self.assertEqual(self.c.get("/official/fed/" + other).status_code, 200)
-        self.assertNotIn("Consistency Record", self.c.get("/official/fed/" + other).get_data(as_text=True))
-        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
-        self.assertEqual(self.c.get("/official/fed/" + FED).status_code, 200)
+        self.assertEqual(self.c.get(FP(other)).status_code, 200)
+        self.assertNotIn("Consistency Record", self.c.get(FP(other)).get_data(as_text=True))
+        html = self.c.get(FP(FED)).get_data(as_text=True)
+        self.assertEqual(self.c.get(FP(FED)).status_code, 200)
         self.assertNotIn("Consistency Record", html)
         self.assertNotIn("consistency-record", html)
 
     def test_with_record(self):
         cr.use_doc(doc(incumbent()))
         with mock.patch.object(app_mod, "CORRECTIONS_EMAIL", "corrections@example.org"):
-            html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+            html = self.c.get(FP(FED)).get_data(as_text=True)
         block = html[html.index('id="consistency-record"'):]
         self.assertIn("<h2>Consistency Record</h2>", block)
         for label in ("Followed Through", "In Progress / Partial", "Explained Change", "Unexplained Reversal"):
@@ -221,7 +232,7 @@ class ProfileRendering(Base):
     def test_mailto_fallback_without_email(self):
         cr.use_doc(doc(incumbent()))
         with mock.patch.object(app_mod, "CORRECTIONS_EMAIL", ""):
-            html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+            html = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn('href="/credits#who">Submit a correction or candidate explanation</a>', html)
         self.assertNotIn("mailto:?subject", html)
 
@@ -229,7 +240,7 @@ class ProfileRendering(Base):
         e = challenger()
         e.update(id=FED, id_type="bioguide")
         cr.use_doc(doc(e))
-        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        html = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn(cr.CHALLENGER_LABEL, html)
         self.assertNotIn("cr-counts", html)
 
@@ -258,7 +269,7 @@ class CandidatePages(Base):
     def test_incumbent_by_slug_links_profile(self):
         cr.use_doc(doc(incumbent()))
         html = self.c.get("/candidate/test-incumbent").get_data(as_text=True)
-        self.assertIn('href="/official/fed/%s"' % FED, html)
+        self.assertIn('href="%s"' % FP(FED), html)
         self.assertIn("<dt>Followed Through</dt>", html)
 
     def test_unknown_404(self):
@@ -331,7 +342,7 @@ class HiddenHeldItems(Base):
 
     def test_incumbent_profile_hides_held(self):
         cr.use_doc(doc(held_incumbent()))
-        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        html = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn("Topic ok1", html)
         self.assertHidden(html)
 
@@ -344,7 +355,7 @@ class HiddenHeldItems(Base):
         e.update(id=FED, id_type="bioguide", slug="chal-profile")
         e["commitments"][1]["position_changes"][0]["new_position"] = "secretshift"
         cr.use_doc(doc(e))
-        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        html = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn(cr.CHALLENGER_LABEL, html)
         for hidden in ("secretshift", "Unexplained shift", "Held", "held"):
             self.assertNotIn(hidden, html[html.index('id="consistency-record"'):])
@@ -361,7 +372,7 @@ class HiddenHeldItems(Base):
 
     def test_published_after_gate_for_incumbent(self):
         cr.use_doc(doc(held_incumbent(DONE)))
-        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        html = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn("Topic secretA: Unexplained Reversal", html)
         self.assertNotIn("Topic secretB", html)   # derived reversal, no outreach documented: still held
 
@@ -406,7 +417,7 @@ class ChallengerReplyParity(Base):
 
 class PilotData(Base):
     def test_wa06_pages_render(self):
-        r = self.c.get("/official/fed/R000621")
+        r = self.c.get(FP("R000621"))
         self.assertEqual(r.status_code, 200)
         html = r.get_data(as_text=True)
         self.assertIn('id="consistency-record"', html)
@@ -419,7 +430,7 @@ class PilotData(Base):
 
 class InteractiveAndAnchors(Base):
     def incumbent(self):
-        return self.c.get("/official/fed/R000621").get_data(as_text=True)
+        return self.c.get(FP("R000621")).get_data(as_text=True)
 
     def test_count_boxes_interactive_only_when_positive(self):
         html = self.incumbent()
@@ -436,13 +447,13 @@ class InteractiveAndAnchors(Base):
     def test_zero_and_positive_with_fixture(self):
         e = incumbent()
         cr.use_doc(doc(e))
-        block = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        block = self.c.get(FP(FED)).get_data(as_text=True)
         # fixture has unexplained_reversal 1 and the other three > 0
         for k in cr.OUTCOMES:
             self.assertIn('data-cr-filter="%s"' % k, block)
         e["commitments"] = [commit("a", outcome="followed_through")]
         cr.use_doc(doc(e))
-        block = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        block = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn('data-cr-filter="followed_through"', block)
         for k in ("in_progress_partial", "explained_change", "unexplained_reversal"):
             self.assertNotIn('data-cr-filter="%s"' % k, block)
@@ -470,16 +481,16 @@ class InteractiveAndAnchors(Base):
         e["commitments"] = [commit("x", changes=[change("explained", "Because.")])]
         e["commitments"][0]["position_changes"][0]["explanation_archive_url"] = SRC + "/expl-archive"
         cr.use_doc(doc(e))
-        h = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        h = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn('Explanation source</a> (<a href="%s/expl-archive"' % SRC, h)
         del e["commitments"][0]["position_changes"][0]["explanation_archive_url"]
         cr.use_doc(doc(e))
-        h = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        h = self.c.get(FP(FED)).get_data(as_text=True)
         self.assertIn("Explanation source</a>", h)
         self.assertNotIn("expl-archive", h)
 
     def test_no_doubled_quotes_in_pilot_html(self):
-        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+        for u in (FP("R000621"), "/candidate/teresa-fox-wa06"):
             h = self.c.get(u).get_data(as_text=True)
             text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
             for bad in ('""', "\u201c\u201c", "\u201d\u201d", '\u201c"', '"\u201d', "\u201c\u201d"):
@@ -504,7 +515,7 @@ class GuideAndQuoteFix(Base):
         self.assertIn("/consistency-guide", self.c.get("/sitemap.xml").get_data(as_text=True))
 
     def test_guide_link_in_record_footer(self):
-        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+        for u in (FP("R000621"), "/candidate/teresa-fox-wa06"):
             h = self.c.get(u).get_data(as_text=True)
             foot = h[h.index('class="cr-fine"'):]
             self.assertIn('<a href="/consistency-guide">How to read a Consistency Record</a>', foot)
@@ -514,7 +525,7 @@ class GuideAndQuoteFix(Base):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
         q = d["people"][0]["commitments"][3]["position_changes"][0]["explanation_quote"]
         self.assertEqual(q.count('"'), 0)
-        h = self.c.get("/official/fed/R000621").get_data(as_text=True)
+        h = self.c.get(FP("R000621")).get_data(as_text=True)
         bq = [html_mod.unescape(x).strip() for x in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S)]
         israel = [x for x in bq if "My neighbors have been clear" in x]
         self.assertEqual(len(israel), 1)
@@ -527,7 +538,7 @@ class ScriptTagClosed(Base):
     and the count boxes, Show all and #cr- anchors do nothing."""
 
     def test_script_tag_properly_closed(self):
-        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+        for u in (FP("R000621"), "/candidate/teresa-fox-wa06"):
             h = self.c.get(u).get_data(as_text=True)
             self.assertNotIn("<" + chr(92) + "/script>", h, u)
             m = re.search(r'<script src="/static/integrity[.]js[?]v=[0-9]+" defer><\/script>', h)
