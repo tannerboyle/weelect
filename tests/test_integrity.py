@@ -84,17 +84,16 @@ class Base(unittest.TestCase):
 
 
 class DataFile(Base):
-    def test_skeleton_is_empty(self):
+    def test_pilot_file_schema(self):
         with open(os.path.join(ROOT, "data", "integrity.json")) as f:
             d = json.load(f)
-        self.assertEqual(d["people"], [])
         self.assertEqual(d["meta"]["schema_version"], 1)
         self.assertEqual(d["meta"]["right_of_reply_business_days"], 5)
-        self.assertEqual(d["meta"]["status"], "pilot_skeleton")
+        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "pilot_wa06_preview"))
 
     def test_loader_custom_path_and_missing(self):
         self.assertEqual(cr.load(os.path.join(ROOT, "data", "does-not-exist.json")), {"meta": {}, "people": []})
-        self.assertEqual(cr.load(os.path.join(ROOT, "data", "integrity.json"))["people"], [])
+        self.assertIsInstance(cr.load(os.path.join(ROOT, "data", "integrity.json"))["people"], list)
 
 
 class Counts(Base):
@@ -185,6 +184,9 @@ SCORE_RE = re.compile(r"(integrity score|consistency score|\bgrade\b|\b\d+\s*/\s
 class ProfileRendering(Base):
     def test_without_record_unchanged(self):
         cr.use_doc(doc())
+        other = next(b for b in sorted(app_mod.FED_BY_ID) if b != "R000621")
+        self.assertEqual(self.c.get("/official/fed/" + other).status_code, 200)
+        self.assertNotIn("Consistency Record", self.c.get("/official/fed/" + other).get_data(as_text=True))
         html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
         self.assertEqual(self.c.get("/official/fed/" + FED).status_code, 200)
         self.assertNotIn("Consistency Record", html)
@@ -205,7 +207,9 @@ class ProfileRendering(Base):
         self.assertIn("archived copy", block)
         self.assertIn("Circumstances changed.", block)
         self.assertIn("No public explanation found as of 2026-12-15", block)
-        self.assertIn("Held: right-of-reply period not complete", block)
+        # Held items are completely hidden from public HTML (no item, label, note or count).
+        for hidden in ("Held", "held", "right-of-reply period", "Topic ur2", "Topic held1"):
+            self.assertNotIn(hidden, block)
         self.assertIn('href="/credits#integrity"', block)
         self.assertIn("Submit a correction or candidate explanation", block)
         self.assertIn("mailto:corrections@example.org?subject=", block)
@@ -242,7 +246,7 @@ class CandidatePages(Base):
         self.assertIn("Quote p1", html)
         self.assertIn(SRC + "/p1", html)
         self.assertIn("Explained shift", html)
-        self.assertIn("Unexplained shift", html)
+        self.assertNotIn("Unexplained shift", html)   # p3 has no right-of-reply record, so it is held and hidden
         self.assertIn("New information.", html)
         self.assertNotIn("cr-counts", html)
         self.assertNotIn("<dt>Followed Through</dt>", html)
@@ -278,9 +282,139 @@ class Credits(Base):
         self.assertIn("5 business days", sec)
         self.assertIn("No legislative voting record yet — statements tracked only", sec)
         self.assertIn("Unexplained Reversal", sec)
-        self.assertIn("not yet tested", sec)
+        self.assertIn("Not yet tested", sec)
         with open(os.path.join(ROOT, "templates", "credits.html")) as f:
-            self.assertIn("DRAFT PLACEHOLDER COPY", f.read())
+            self.assertIn("DRAFT COPY for Bob Brunner to review and rewrite", f.read())
+
+
+NO_REPLY = None
+RECENT = {"sent_date": "2026-12-16", "response_received": False}      # 2 business days before AS_OF (Fri Dec 18)
+DONE = {"sent_date": "2026-12-11", "response_received": False}        # 5 business days before AS_OF
+RESPONDED = {"sent_date": "2026-12-17", "response_received": True, "response_summary": "Reply text."}
+
+
+def held_incumbent(ror_recent=RECENT):
+    e = incumbent()
+    e["commitments"] = [
+        commit("ok1", outcome="followed_through"),
+        commit("secretA", outcome="unexplained_reversal", ror=ror_recent,
+               changes=[change("unexplained")]),
+        dict(commit("secretB", actions=[action("inconsistent")]), topic="Topic secretB"),
+    ]
+    e["commitments"][1]["topic"] = "Topic secretA"
+    e["commitments"][1]["verbatim_quote"] = "Quote secretA"
+    e["commitments"][2]["verbatim_quote"] = "Quote secretB"
+    return e
+
+
+def shift_challenger(ror=None, status="unexplained"):
+    e = challenger()
+    c = commit("sh1", status="not_yet_tested", changes=[change(status)], ror=ror)
+    c["topic"] = "Shift topic"
+    e["commitments"] = [commit("p1", status="not_yet_tested"), c]
+    return e
+
+
+class HiddenHeldItems(Base):
+    """Fairness update 2: held items never appear in public HTML."""
+
+    def assertHidden(self, html):
+        block = html[html.index('id="consistency-record"'):]
+        for hidden in ("Held", "held", "secretA", "secretB", "right-of-reply period"):
+            self.assertNotIn(hidden, block)
+
+    def test_summary_drops_held_items(self):
+        s = cr.summarize(held_incumbent(), as_of=AS_OF)
+        self.assertEqual(s["held_right_of_reply"], 2)
+        self.assertEqual([c["id"] for c in s["items"]], ["ok1"])
+        self.assertEqual(s["tested_total"], 1)
+
+    def test_incumbent_profile_hides_held(self):
+        cr.use_doc(doc(held_incumbent()))
+        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn("Topic ok1", html)
+        self.assertHidden(html)
+
+    def test_incumbent_candidate_page_hides_held(self):
+        cr.use_doc(doc(held_incumbent()))
+        self.assertHidden(self.c.get("/candidate/test-incumbent").get_data(as_text=True))
+
+    def test_challenger_on_profile_hides_held_shift(self):
+        e = shift_challenger()
+        e.update(id=FED, id_type="bioguide", slug="chal-profile")
+        e["commitments"][1]["position_changes"][0]["new_position"] = "secretshift"
+        cr.use_doc(doc(e))
+        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn(cr.CHALLENGER_LABEL, html)
+        for hidden in ("secretshift", "Unexplained shift", "Held", "held"):
+            self.assertNotIn(hidden, html[html.index('id="consistency-record"'):])
+
+    def test_challenger_page_hides_held_shift(self):
+        e = shift_challenger(RECENT)
+        e["commitments"][1]["position_changes"][0]["new_position"] = "secretshift"
+        cr.use_doc(doc(e))
+        html = self.c.get("/candidate/test-challenger").get_data(as_text=True)
+        self.assertIn("Stated Positions", html)
+        self.assertIn("No campaign-trail shifts recorded.", html)
+        for hidden in ("secretshift", "Unexplained shift", "Held", "held", "right-of-reply"):
+            self.assertNotIn(hidden, html[html.index('id="consistency-record"'):])
+
+    def test_published_after_gate_for_incumbent(self):
+        cr.use_doc(doc(held_incumbent(DONE)))
+        html = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn("Topic secretA: Unexplained Reversal", html)
+        self.assertNotIn("Topic secretB", html)   # derived reversal, no outreach documented: still held
+
+
+class ChallengerReplyParity(Base):
+    """Fairness update 1: challenger unexplained shifts use the same 5-business-day gate."""
+
+    def labels(self, e, as_of=AS_OF):
+        return [s["shift_label"] for s in cr.challenger_view(e, as_of=as_of)["shifts"]]
+
+    def test_same_gate_as_incumbent(self):
+        for ror, expect_shown in ((None, False), (RECENT, False), (DONE, True), (RESPONDED, True),
+                                  ({"sent_date": "2026-12-11", "business_days_waited": 3}, False)):
+            inc = commit("x", outcome="unexplained_reversal", ror=ror)
+            inc_shown = cr.classify(inc, AS_OF) == "unexplained_reversal"
+            ch_shown = "Unexplained shift" in self.labels(shift_challenger(ror))
+            self.assertEqual(inc_shown, expect_shown, ror)
+            self.assertEqual(ch_shown, inc_shown, ror)
+
+    def test_day_boundary(self):
+        e = shift_challenger({"sent_date": "2026-12-11"})
+        self.assertEqual(self.labels(e, datetime.date(2026, 12, 17)), [])
+        self.assertEqual(self.labels(e, datetime.date(2026, 12, 18)), ["Unexplained shift"])
+
+    def test_missing_status_treated_as_unexplained_and_gated(self):
+        e = shift_challenger()
+        del e["commitments"][1]["position_changes"][0]["explanation_status"]
+        self.assertEqual(self.labels(e), [])
+        e["commitments"][1]["right_of_reply"] = DONE
+        self.assertEqual(self.labels(e), ["Unexplained shift"])
+
+    def test_explained_and_partial_not_gated(self):
+        self.assertEqual(self.labels(shift_challenger(None, "explained")), ["Explained shift"])
+        self.assertEqual(self.labels(shift_challenger(None, "partial")), ["Partly explained shift"])
+
+    def test_rendered_after_gate(self):
+        cr.use_doc(doc(shift_challenger(RESPONDED)))
+        html = self.c.get("/candidate/test-challenger").get_data(as_text=True)
+        self.assertIn("Unexplained shift", html)
+        self.assertNotIn("cr-counts", html)
+
+
+class PilotData(Base):
+    def test_wa06_pages_render(self):
+        r = self.c.get("/official/fed/R000621")
+        self.assertEqual(r.status_code, 200)
+        html = r.get_data(as_text=True)
+        self.assertIn('id="consistency-record"', html)
+        self.assertIn("<h2>Consistency Record</h2>", html)
+        self.assertNotIn("Held", html[html.index('id="consistency-record"'):])
+        r = self.c.get("/candidate/teresa-fox-wa06")
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("No legislative voting record yet — statements tracked only", r.get_data(as_text=True))
 
 
 if __name__ == "__main__":

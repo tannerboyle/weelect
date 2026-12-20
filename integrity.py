@@ -155,11 +155,14 @@ def business_days_after(start, end):
 
 
 def right_of_reply_met(commitment, as_of=None, required=DEFAULT_REPLY_DAYS):
-    """True only when outreach is documented (sent_date) and at least the required number of business days have
-    passed, and a recorded business_days_waited, if given, is also at least that number."""
+    """True when the person has responded (response_received is true), or when outreach is documented (sent_date)
+    and at least the required number of business days have passed, and a recorded business_days_waited, if given,
+    is also at least that number. With no documented outreach and no response, the gate stays closed."""
     ror = commitment.get("right_of_reply")
     if not isinstance(ror, dict):
         return False
+    if ror.get("response_received") is True:
+        return True
     sent = _date(ror.get("sent_date"))
     if not sent:
         return False
@@ -209,7 +212,10 @@ def is_challenger_no_votes(entry):
 
 
 def summarize(entry, as_of=None, doc=None):
-    """Deterministic factual counts. No score, no grade."""
+    """Deterministic factual counts. No score, no grade.
+
+    items holds only what may be shown publicly: items held by the right-of-reply gate are left out entirely,
+    so no template can render them. held_right_of_reply is an internal editor figure and is never rendered."""
     required = meta(doc).get("right_of_reply_business_days", DEFAULT_REPLY_DAYS)
     if not isinstance(required, int) or isinstance(required, bool) or required < DEFAULT_REPLY_DAYS:
         required = DEFAULT_REPLY_DAYS   # the policy floor cannot be lowered by data
@@ -226,7 +232,8 @@ def summarize(entry, as_of=None, doc=None):
             held += 1
         else:
             counts[k] += 1
-        items.append(dict(c, classification=k, classification_label=LABELS[k]))
+        if k != "held_right_of_reply":
+            items.append(dict(c, classification=k, classification_label=LABELS[k]))
     return {
         "counts": counts,
         "labels": {k: LABELS[k] for k in OUTCOMES},
@@ -239,16 +246,32 @@ def summarize(entry, as_of=None, doc=None):
     }
 
 
-def challenger_view(entry):
-    """Stated positions and campaign-trail shifts for a challenger (never the incumbent counts)."""
-    positions, shifts = [], []
+SHIFT_LABELS = {"explained": "Explained shift", "partial": "Partly explained shift", "unexplained": "Unexplained shift"}
+
+
+def challenger_view(entry, as_of=None, doc=None):
+    """Stated positions and campaign-trail shifts for a challenger (never the incumbent counts).
+
+    An unexplained shift (including a shift with no recorded explanation_status, which would read as unexplained)
+    gets the same right-of-reply gate as an incumbent's Unexplained Reversal, using the parent commitment's
+    right_of_reply. While held, the shift is left out entirely, with no label, note or count."""
+    required = summarize(entry, as_of, doc)["right_of_reply_business_days"]
+    positions, shifts, held = [], [], 0
     for c in entry.get("commitments") or []:
-        if isinstance(c, dict):
-            positions.append(c)
-            for s in c.get("position_changes") or []:
-                if isinstance(s, dict):
-                    shifts.append(dict(s, topic=c.get("topic")))
-    return {"positions": positions, "shifts": shifts, "label": CHALLENGER_LABEL}
+        if not isinstance(c, dict):
+            continue
+        positions.append(c)
+        for sh in c.get("position_changes") or []:
+            if not isinstance(sh, dict):
+                continue
+            st = sh.get("explanation_status")
+            if st not in ("explained", "partial"):
+                st = "unexplained"
+                if not right_of_reply_met(c, as_of, required):
+                    held += 1
+                    continue
+            shifts.append(dict(sh, topic=c.get("topic"), shift_status=st, shift_label=SHIFT_LABELS[st]))
+    return {"positions": positions, "shifts": shifts, "label": CHALLENGER_LABEL, "held_shifts": held}
 
 
 def correction_mailto(entry, email):

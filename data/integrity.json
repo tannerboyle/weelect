@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": 1,
-    "status": "pilot_skeleton",
+    "status": "pilot_wa06_preview",
     "right_of_reply_business_days": 5,
     "title": "Consistency Record",
-    "pilot": "Washington federal race (not yet populated)",
+    "pilot": "Washington U.S. House District 6 (WA-06), 2026: preview-only draft data for Bob Brunner's review; nothing published.",
     "documentation": {
       "purpose": "Skeleton for the preview-only Consistency Record pilot. No people are recorded yet; DeepResearcho/Editoro add reviewed entries to 'people'. Nothing here is a numeric score or letter grade.",
       "people_fields": {
@@ -48,5 +48,465 @@
       ]
     }
   },
-  "people": []
+  "people": [
+    {
+      "id": "R000621",
+      "id_type": "bioguide",
+      "slug": "emily-randall-wa06",
+      "name": "Rep. Emily Randall",
+      "party": "Democratic",
+      "office": "U.S. Representative",
+      "where": "WA-06",
+      "race": "2026 Washington U.S. House District 6",
+      "record_status": "incumbent",
+      "last_verified": "2026-12-19",
+      "links": [
+        {
+          "label": "Congress.gov profile",
+          "url": "https://www.congress.gov/member/emily-randall/R000621"
+        },
+        {
+          "label": "2026 WA-06 certified results (WA Secretary of State)",
+          "url": "https://results.votewa.gov/results/public/Washington/elections/20261103/ballot-items/54c40000-9064-bbec-84fb-08df15c0a82a"
+        }
+      ],
+      "contact": null,
+      "commitments": [
+        {
+          "id": "randall-i1-aca-medicaid",
+          "topic": "Affordable Care Act and Medicaid",
+          "statement_summary": "On her campaign issues page, live since at least 2024-08-08, Randall said that as a member of Congress she would work to protect and strengthen the ACA and increase flexibility of Medicaid dollars. In an October 20, 2026 newspaper Q&A she said she was fighting to protect Medicaid.",
+          "verbatim_quote": "As a member of Congress, I will work hard to protect and strengthen the ACA, increase the flexibility of Medicaid dollars so that states like Washington can continue expanding coverage, bring down the out of pocket cost on medication, and invest in staffing critical healthcare positions and infrastructure so people have more than just theoretical access to the care they need.",
+          "date": "2024-08-08",
+          "source_type": "campaign_site",
+          "source_url": "https://electemilyrandall.com/issues/enhancing-healthcare/",
+          "archive_url": "https://web.archive.org/web/20240808201007/https://electemilyrandall.com/issues/enhancing-healthcare/",
+          "status": "tested",
+          "outcome": "followed_through",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i1-a1",
+              "action_type": "roll_call_vote",
+              "date": "2025-05-22",
+              "bill_ref": "H.R. 1",
+              "summary": "Voted Nay on House passage of H.R. 1 (One Big Beautiful Bill Act), Roll Call 145, which passed 215–214. H.R. 1 was a budget-reconciliation package combining tax cuts, spending changes, and Medicaid reductions and work-reporting requirements.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll145.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i1-a2",
+              "action_type": "roll_call_vote",
+              "date": "2025-07-03",
+              "bill_ref": "H.R. 1",
+              "summary": "Voted No on the motion to concur in the Senate amendment to H.R. 1, Roll Call 190, which passed 218–214. This was the final House vote clearing the reconciliation package for enactment.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll190.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i1-a3",
+              "action_type": "roll_call_vote",
+              "date": "2026-01-08",
+              "bill_ref": "H.R. 1834",
+              "summary": "Voted Yea on passage of H.R. 1834 (Breaking the Gridlock Act), which extended the ACA enhanced premium tax credits for three years, Roll Call 11, which passed 230–196.",
+              "source_url": "https://clerk.house.gov/evs/2026/roll011.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i1-a4",
+              "action_type": "official_statement",
+              "date": "2026-01-09",
+              "bill_ref": "H.R. 1834",
+              "summary": "In an official press release after House passage of the ACA tax credit extension, Randall said: \"I want to make this clear --- Republican leadership let tax credits expire in order to pay for tax breaks for billionaires.\"",
+              "source_url": "https://randall.house.gov/media/press-releases/randall-applauds-house-passage-aca-tax-credit-extension-calls-senate-vote",
+              "archive_url": "https://web.archive.org/web/20260210093717/https://randall.house.gov/media/press-releases/randall-applauds-house-passage-aca-tax-credit-extension-calls-senate-vote",
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i1-a5",
+              "action_type": "documented_advocacy",
+              "date": "2026-12-07",
+              "bill_ref": "H.R. 1",
+              "summary": "Joined 109 House Democrats in a letter urging House leadership to repeal the H.R. 1 Medicaid work-reporting requirements in the December 2026 government funding bill before the January 1, 2027 deadline. The joint letter said: \"We urge you to repeal the so-called Medicaid work requirements from H.R. 1 in the Continuing Resolution to fund the government past December 11, 2026.\"",
+              "source_url": "https://randall.house.gov/media/press-releases/randall-joins-aoc-over-100-other-democrats-calling-reverse-medicaid-work",
+              "archive_url": "https://web.archive.org/web/20261211092805/https://randall.house.gov/media/press-releases/randall-joins-aoc-over-100-other-democrats-calling-reverse-medicaid-work",
+              "alignment": "consistent"
+            }
+          ],
+          "position_changes": []
+        },
+        {
+          "id": "randall-i2-corporate-pac",
+          "topic": "Corporate PAC contributions",
+          "statement_summary": "On her campaign issues page, live since at least 2024-09-20 and still live on 2026-12-19, Randall described a stand against taking corporate PAC money. Her campaign committee later reported corporate PAC contributions. In an August 3, 2026 news report she gave a reason for a change in fundraising approach, but the quoted explanation does not explicitly acknowledge the earlier stand or plainly state a new position on corporate PAC money. Under the three-part test this is recorded as partly explained.",
+          "verbatim_quote": "I am a part of the community I am running to represent–I see my constituents at the grocery store, and one thing that I consistently hear is that they appreciate the stand I’ve taken against taking corporate PAC money since I started running for office. They know where I stand, and it’s with them, not corporate special interests.",
+          "date": "2024-09-20",
+          "source_type": "campaign_site",
+          "source_url": "https://electemilyrandall.com/issues/defending-democracy/",
+          "archive_url": "https://web.archive.org/web/20240920174716/https://electemilyrandall.com/issues/defending-democracy/",
+          "status": "tested",
+          "outcome": "in_progress_partial",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i2-a1",
+              "action_type": "campaign_finance_filing",
+              "date": "2026-10-17",
+              "bill_ref": null,
+              "summary": "FEC Form 6 48-hour notice FEC-2031049, filed 2026-10-19 by Emily Randall for Congress (C00857094), reports contributions received 2026-10-17 from Altria Group, Inc. Political Action Committee (ALTRIAPAC), $2,000.00; Amazon.com Services LLC Separate Segregated Fund (Amazon PAC), $1,000.00; and The Boeing Company PAC, $2,000.00. Only this filing was verified line by line; no full-cycle corporate PAC total is stated here.",
+              "source_url": "https://docquery.fec.gov/csv/049/2031049.csv",
+              "archive_url": null,
+              "alignment": "inconsistent"
+            }
+          ],
+          "position_changes": [
+            {
+              "id": "randall-i2-pc1",
+              "prior_position": "Described a stand against taking corporate PAC money since she started running for office.",
+              "new_position": "Her campaign committee reported corporate PAC contributions, including three received on 2026-10-17 and reported in FEC Form 6 notice FEC-2031049.",
+              "changed_date": "2026-10-17",
+              "source_url": "https://docquery.fec.gov/csv/049/2031049.csv",
+              "archive_url": null,
+              "explanation_status": "partial",
+              "explanation_quote": "\"It was hard,\" Randall said. \"After the ’24 cycle, I was like, ‘Look, now I’m a safe seat member. My job is to raise as much money as possible to support frontline and Red to Blue members.’ I know what that was like as a member from a tough district in the Legislature, and I want to be a team player that helps make sure that my colleagues can keep their seats and that we can win the seats we have to win.\"",
+              "explanation_date": "2026-08-03",
+              "explanation_source_url": "https://www.washingtonsun.com/democrats/no-corporate-pac-money-democrat-struggle-elections-fundraising"
+            }
+          ]
+        },
+        {
+          "id": "randall-i3-voting-rights",
+          "topic": "Voting rights and ballot access",
+          "statement_summary": "On her campaign issues page, live since at least 2024-09-20, Randall said she would continue to fight to remove barriers to voting and to safeguard the right to vote.",
+          "verbatim_quote": "I will continue to fight to remove barriers to voting and ensure every citizen’s voice is heard.",
+          "date": "2024-09-20",
+          "source_type": "campaign_site",
+          "source_url": "https://electemilyrandall.com/issues/defending-democracy/",
+          "archive_url": "https://web.archive.org/web/20240920174716/https://electemilyrandall.com/issues/defending-democracy/",
+          "status": "tested",
+          "outcome": "followed_through",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i3-a1",
+              "action_type": "bill_cosponsorship",
+              "date": "2025-03-05",
+              "bill_ref": "H.R. 14",
+              "summary": "Original cosponsor of H.R. 14, the John R. Lewis Voting Rights Advancement Act of 2025, on the date of introduction.",
+              "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/14/cosponsors",
+              "archive_url": "https://web.archive.org/web/20260109225648/https://www.congress.gov/bill/119th-congress/house-bill/14/cosponsors",
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i3-a2",
+              "action_type": "roll_call_vote",
+              "date": "2025-04-10",
+              "bill_ref": "H.R. 22",
+              "summary": "Voted Nay on passage of H.R. 22, the SAVE Act, which would require documentary proof of citizenship for federal voter registration, Roll Call 102, which passed 220–208.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll102.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            }
+          ],
+          "position_changes": []
+        },
+        {
+          "id": "randall-i4-israel-military-support",
+          "topic": "U.S. military support for Israel",
+          "statement_summary": "In a June 24, 2024 interview, Randall said that in Congress she would support Israel's obligation of self-defense and U.S. support for that right. In July 2025 she voted against an amendment striking funding for Israeli Cooperative Programs. In July 2026 she voted for an amendment prohibiting funds in the FY2027 State-Foreign Operations bill for Israel.",
+          "verbatim_quote": "Israel has exercised its lawful right to defend itself against terrorist attacks, and has the unalienable right to do so against any future attacks from internal or external malign actors, such as Hamas or Iran. In Congress, I will support Israel’s obligation of self-defense and our country’s support for that right",
+          "date": "2024-06-24",
+          "source_type": "interview",
+          "source_url": "https://jewishinsider.com/2024/06/washington-congressional-candidate-emily-randall-campaign-manager-israel/",
+          "archive_url": null,
+          "status": "tested",
+          "outcome": "explained_change",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i4-a1",
+              "action_type": "roll_call_vote",
+              "date": "2025-07-18",
+              "bill_ref": "H.R. 4016, H.Amdt. 55",
+              "summary": "Voted No on Greene of Georgia Part A Amendment No. 114 (H.Amdt. 55) to H.R. 4016, the FY2026 Department of Defense Appropriations bill, which would have struck funding for Israeli Cooperative Programs, Roll Call 207. The amendment failed 6–422.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll207.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i4-a2",
+              "action_type": "roll_call_vote",
+              "date": "2026-07-15",
+              "bill_ref": "H.R. 8595, H.Amdt. 235",
+              "summary": "Voted Aye on Massie of Kentucky Part A Amendment No. 8 (H.Amdt. 235) to H.R. 8595, the FY2027 State-Foreign Operations Appropriations bill, which would have prohibited funds appropriated by the Act for Israel and reduced Foreign Military Financing by $3.3 billion, Roll Call 243. The amendment failed 104–314.",
+              "source_url": "https://clerk.house.gov/evs/2026/roll243.xml",
+              "archive_url": null,
+              "alignment": "inconsistent"
+            }
+          ],
+          "position_changes": [
+            {
+              "id": "randall-i4-pc1",
+              "prior_position": "Said in 2024 that in Congress she would support Israel's obligation of self-defense and U.S. support for that right; in July 2025 voted against an amendment striking funding for Israeli Cooperative Programs.",
+              "new_position": "Voted in July 2026 for an amendment prohibiting funds in the FY2027 State-Foreign Operations bill for Israel, and said she supports ending unconditional and unchecked military support.",
+              "changed_date": "2026-07-15",
+              "source_url": "https://clerk.house.gov/evs/2026/roll243.xml",
+              "archive_url": null,
+              "explanation_status": "explained",
+              "explanation_quote": "My neighbors have been clear – they don’t want to see more of their taxpayer dollars go towards subsidizing Netanyahu’s endless violence and destabilization of Gaza, the West Bank, Lebanon, and the region at large – especially not without any accountability or oversight for how American weapons are being used.\" ... \"My vote reflects the need for a fundamental change in our approach to the far-right Netanyahu government – one that is long overdue. That means no more additional funding for offensive weapons. I remain committed to protecting the flow of humanitarian aid while ending unconditional and unchecked military support.",
+              "explanation_date": "2026-07-16",
+              "explanation_source_url": "https://randall.house.gov/media/press-releases/randall-votes-103-house-democrats-end-military-aid-israel"
+            }
+          ]
+        },
+        {
+          "id": "randall-i5-digital-assets",
+          "topic": "Blockchain and digital asset regulation",
+          "statement_summary": "On her campaign issues page, live since at least 2024-07-21, Randall said blockchain technology and the digital asset industry could drive innovation and growth through comprehensive regulatory frameworks that encourage innovation while protecting consumers. On July 17, 2025 she voted Nay on two digital-asset regulatory bills. No public statement from her explaining either vote was found as of 2026-12-19. A Nay vote on a specific bill does not by itself show opposition to digital-asset regulation, so this is recorded as partial rather than as a reversal.",
+          "verbatim_quote": "I believe in the importance of driving technological innovation and economic growth, including through blockchain technology and the digital asset industry.\" ... \"We can create more jobs and grow our economy through comprehensive regulatory frameworks that encourage innovation while protecting consumers.",
+          "date": "2024-07-21",
+          "source_type": "campaign_site",
+          "source_url": "https://electemilyrandall.com/issues/lowering-costs-for-families/",
+          "archive_url": "https://web.archive.org/web/20240721031059/https://electemilyrandall.com/issues/lowering-costs-for-families/",
+          "status": "tested",
+          "outcome": "in_progress_partial",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i5-a1",
+              "action_type": "roll_call_vote",
+              "date": "2025-07-17",
+              "bill_ref": "H.R. 3633",
+              "summary": "Voted Nay on passage of H.R. 3633, the CLARITY Act of 2025, a digital asset market structure bill, Roll Call 199, which passed 294–134. No public explanation of this vote by Randall was found as of 2026-12-19.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll199.xml",
+              "archive_url": null,
+              "alignment": "partial"
+            },
+            {
+              "id": "randall-i5-a2",
+              "action_type": "roll_call_vote",
+              "date": "2025-07-17",
+              "bill_ref": "S. 1582",
+              "summary": "Voted Nay on passage of S. 1582, the GENIUS Act, a payment stablecoin regulatory framework, Roll Call 200, which passed 308–122. No public explanation of this vote by Randall was found as of 2026-12-19.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll200.xml",
+              "archive_url": null,
+              "alignment": "partial"
+            }
+          ],
+          "position_changes": []
+        },
+        {
+          "id": "randall-i6-clean-energy",
+          "topic": "Clean energy transition and greener transportation",
+          "statement_summary": "On her campaign issues page, live since at least 2024-06-24, Randall called for a just and fair transition away from fossil fuels and investment in clean energy jobs and infrastructure, and described herself as a leader in a just transition to a greener transportation system.",
+          "verbatim_quote": "We must make a just and fair transition away from fossil fuels and invest in clean energy jobs and infrastructure.\" ... \"This is why I have been a leader in ensuring a just transition to a greener transportation system and adapting our electrical grid to the needs of a greener economy.",
+          "date": "2024-06-24",
+          "source_type": "campaign_site",
+          "source_url": "https://electemilyrandall.com/issues/fighting-climate-change/",
+          "archive_url": "https://web.archive.org/web/20240624031115/https://electemilyrandall.com/issues/fighting-climate-change/",
+          "status": "tested",
+          "outcome": "followed_through",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i6-a1",
+              "action_type": "roll_call_vote",
+              "date": "2025-05-01",
+              "bill_ref": "H.J.Res. 88",
+              "summary": "Voted Nay on passage of H.J.Res. 88, a Congressional Review Act disapproval of California's Advanced Clean Cars II waiver on electric vehicles, Roll Call 114, which passed 246–164.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll114.xml",
+              "archive_url": null,
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i6-a2",
+              "action_type": "bill_sponsorship",
+              "date": "2026-03-03",
+              "bill_ref": "H.R. 7774",
+              "summary": "Lead sponsor of the bipartisan H.R. 7774 (FERRIES Act), introduced with Ferry Caucus co-chairs Reps. Begich, Garamendi and Malliotakis. In her press release she said: \"We need to significantly boost investments in ferry services across the country and the bipartisan FERRIES Act is an important step in that direction.\" The release describes ferry investment, not a clean-energy measure.",
+              "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7774",
+              "archive_url": null,
+              "alignment": "partial"
+            }
+          ],
+          "position_changes": []
+        },
+        {
+          "id": "randall-i7-military-families-ndaa",
+          "topic": "Military families and district defense installations",
+          "statement_summary": "In a September 11, 2025 official statement on the House-passed National Defense Authorization Act, Randall noted her district's military installations and said she would work with Senate colleagues to remove provisions she called harmful and pass a bill that strengthens national security while protecting all service members' rights. Her bipartisan military-families bill was later included in the enacted FY2026 NDAA. She voted Nay on final passage of the FY2026 NDAA and the FY2027 NDAA, both annual defense authorization packages.",
+          "verbatim_quote": "My district includes multiple critical military installations, including: the Puget Sound Naval Shipyard-Intermediate Maintenance Facility, Naval Base Kitsap, and Tacoma Army Reserve Center.\" ... \"I will work with my Senate colleagues to remove these harmful provisions and pass a bill that truly strengthens national security while protecting all service members' rights.",
+          "date": "2025-09-11",
+          "source_type": "official_statement",
+          "source_url": "https://randall.house.gov/media/press-releases/congresswoman-randall-releases-statement-national-defense-authorization-act",
+          "archive_url": "https://web.archive.org/web/20260210123256/https://randall.house.gov/media/press-releases/congresswoman-randall-releases-statement-national-defense-authorization-act",
+          "status": "tested",
+          "outcome": "in_progress_partial",
+          "right_of_reply": null,
+          "actions": [
+            {
+              "id": "randall-i7-a1",
+              "action_type": "bill_sponsorship",
+              "date": "2025-05-21",
+              "bill_ref": "H.R. 3566",
+              "summary": "Introduced H.R. 3566, the ANCHOR for Military Families Act, with Rep. Rob Wittman (R-VA-01). The bill was incorporated into the enacted FY2026 NDAA (S. 1071, P.L. 119-60).",
+              "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3566",
+              "archive_url": "https://web.archive.org/web/20251219092522/https://www.congress.gov/bill/119th-congress/house-bill/3566",
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i7-a2",
+              "action_type": "roll_call_vote",
+              "date": "2025-12-10",
+              "bill_ref": "S. 1071",
+              "summary": "Voted Nay on final passage of S. 1071, the FY2026 NDAA, Roll Call 320, which passed 312–112. The NDAA is the annual defense authorization package and included Randall's ANCHOR Act. A vote on a multi-provision package reflects the package as a whole. Her September 11, 2025 statement explained her opposition to the earlier House NDAA version, citing provisions affecting LGBTQ+ servicemembers. No separate public explanation of this final-passage vote was found as of 2026-12-19.",
+              "source_url": "https://clerk.house.gov/evs/2025/roll320.xml",
+              "archive_url": null,
+              "alignment": "partial"
+            },
+            {
+              "id": "randall-i7-a3",
+              "action_type": "official_statement",
+              "date": "2025-12-12",
+              "bill_ref": "H.R. 3566",
+              "summary": "In a press release on the ANCHOR Act passing in the NDAA, Randall said: \"The bipartisan ANCHOR for Military Families Act builds on that model, offering vital relocation support to states across the country to ensure military families have timely access to the tools they need for a smooth transition.\"",
+              "source_url": "https://randall.house.gov/media/press-releases/randall-wittman-pass-bipartisan-anchor-military-families-act-house-ndaa",
+              "archive_url": "https://web.archive.org/web/20260101014405/https://randall.house.gov/media/press-releases/randall-wittman-pass-bipartisan-anchor-military-families-act-house-ndaa",
+              "alignment": "consistent"
+            },
+            {
+              "id": "randall-i7-a4",
+              "action_type": "roll_call_vote",
+              "date": "2026-07-22",
+              "bill_ref": "H.R. 8800",
+              "summary": "Voted Nay on passage of H.R. 8800, the FY2027 NDAA, Roll Call 278, which passed 216–212. The NDAA is the annual defense authorization package. No public explanation of this vote was found as of 2026-12-19.",
+              "source_url": "https://clerk.house.gov/evs/2026/roll278.xml",
+              "archive_url": null,
+              "alignment": "partial"
+            }
+          ],
+          "position_changes": []
+        }
+      ],
+      "audit_log": [
+        {
+          "date": "2026-12-19",
+          "change": "Initial preview-only entry compiled from DeepResearcho primary-source dossier (wa-pilot-raw.md). Seven commitments recorded. No campaigns contacted; nothing published.",
+          "reason": "Consistency Record preview pilot, WA-06. Draft for Bob Brunner's review.",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "id": "teresa-fox-wa06",
+      "id_type": "candidate",
+      "slug": "teresa-fox-wa06",
+      "name": "Teresa Fox",
+      "party": "Republican",
+      "office": "U.S. Representative",
+      "where": "WA-06",
+      "race": "2026 Washington U.S. House District 6",
+      "record_status": "challenger_no_votes",
+      "last_verified": "2026-12-19",
+      "links": [
+        {
+          "label": "Campaign website",
+          "url": "https://foxforwa.com/"
+        },
+        {
+          "label": "2026 WA-06 certified results (WA Secretary of State)",
+          "url": "https://results.votewa.gov/results/public/Washington/elections/20261103/ballot-items/54c40000-9064-bbec-84fb-08df15c0a82a"
+        }
+      ],
+      "contact": null,
+      "commitments": [
+        {
+          "id": "fox-c1-term-limits",
+          "topic": "Congressional term limits",
+          "statement_summary": "Fox's campaign site describes signing the U.S. Term Limits Pledge. Key Peninsula News reported on October 12, 2026 that she said she signed the pledge and would work to build support for term-limits legislation. Her signature is confirmed through her campaign site and the interview, not through the pledge organization's signer list.",
+          "verbatim_quote": "Signing the U.S. Term Limits Pledge distinguishes real public servants from career politicians in the making.",
+          "date": "2026-08-14",
+          "source_type": "campaign_site",
+          "source_url": "https://foxforwa.com/mission",
+          "archive_url": "https://web.archive.org/web/20260814032534/https://foxforwa.com/mission",
+          "status": "not_yet_tested",
+          "outcome": null,
+          "right_of_reply": null,
+          "actions": [],
+          "position_changes": []
+        },
+        {
+          "id": "fox-c2-naval-readiness",
+          "topic": "Naval readiness and shipyard funding",
+          "statement_summary": "Fox's campaign site calls for moving money from D.C.-area offices to the dry docks in Bremerton and opposes federal mandates prioritizing what it calls unproven green maritime technologies over maintenance of the existing fleet.",
+          "verbatim_quote": "Move the money from the office buildings in Virginia to the dry docks in Bremerton.",
+          "date": "2026-08-14",
+          "source_type": "campaign_site",
+          "source_url": "https://foxforwa.com/mission",
+          "archive_url": "https://web.archive.org/web/20260814032534/https://foxforwa.com/mission",
+          "status": "not_yet_tested",
+          "outcome": null,
+          "right_of_reply": null,
+          "actions": [],
+          "position_changes": []
+        },
+        {
+          "id": "fox-c3-rural-police-staffing",
+          "topic": "Rural police staffing",
+          "statement_summary": "Fox's campaign site proposes a \"Federal Public Safety Floor\" of direct federal incentives for local agencies to hire and retain officers. She raised rural funding again in an October 12, 2026 interview.",
+          "verbatim_quote": "I'm advocating for a 'Federal Public Safety Floor'—direct federal incentives for local agencies to hire and retain officers.",
+          "date": "2026-08-14",
+          "source_type": "campaign_site",
+          "source_url": "https://foxforwa.com/mission",
+          "archive_url": "https://web.archive.org/web/20260814032534/https://foxforwa.com/mission",
+          "status": "not_yet_tested",
+          "outcome": null,
+          "right_of_reply": null,
+          "actions": [],
+          "position_changes": []
+        },
+        {
+          "id": "fox-c4-rural-healthcare",
+          "topic": "Rural healthcare access",
+          "statement_summary": "Fox's campaign site calls for telehealth expansion and federal incentives for doctors to practice in medical deserts. In an October 12, 2026 interview she emphasized that many decisions are made at the state level and framed the federal role mainly as convening state and local officials. This is a difference in emphasis, not a recorded change of position.",
+          "verbatim_quote": "Focus on telehealth expansion and federal incentives for doctors to practice in 'medical deserts.' This bypasses partisan debates by focusing on the physical presence of care where people actually live.",
+          "date": "2026-08-14",
+          "source_type": "campaign_site",
+          "source_url": "https://foxforwa.com/mission",
+          "archive_url": "https://web.archive.org/web/20260814032534/https://foxforwa.com/mission",
+          "status": "not_yet_tested",
+          "outcome": null,
+          "right_of_reply": null,
+          "actions": [],
+          "position_changes": []
+        },
+        {
+          "id": "fox-c5-immigration-spending",
+          "topic": "Immigration enforcement and federal spending restraint",
+          "statement_summary": "In an October 12, 2026 interview, Key Peninsula News reported that Fox supports federal legislation restricting sanctuary policies and ending Congress's reliance on continuing resolutions, and quoted her on limited government and limited spending. On October 30, 2026 her campaign issued a statement on immigration enforcement. The same interview reported that, asked which specific federal programs or regulations she would change or eliminate, Fox declined to identify any.",
+          "verbatim_quote": "We need to get back to the basic premise of a limited government with very limited spending",
+          "date": "2026-10-12",
+          "source_type": "interview",
+          "source_url": "https://keypennews.org/stories/teresa-fox-on-her-congressional-race-and-plans,10840",
+          "archive_url": "https://web.archive.org/web/20261015121142/https://keypennews.org/stories/teresa-fox-on-her-congressional-race-and-plans,10840",
+          "status": "not_yet_tested",
+          "outcome": null,
+          "right_of_reply": null,
+          "actions": [],
+          "position_changes": []
+        }
+      ],
+      "audit_log": [
+        {
+          "date": "2026-12-19",
+          "change": "Initial preview-only entry compiled from DeepResearcho primary-source dossier (wa-pilot-raw.md). Five stated positions recorded, all not yet tested; no campaign-trail position changes recorded. No campaigns contacted; nothing published.",
+          "reason": "Consistency Record preview pilot, WA-06. Challenger with no legislative voting record; statements tracked only. Draft for Bob Brunner's review.",
+          "source_url": null
+        }
+      ]
+    }
+  ]
 }
