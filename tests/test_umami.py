@@ -56,3 +56,31 @@ class Umami(unittest.TestCase):
         r = self.c.get("/support")
         csp = r.headers.get("Content-Security-Policy", "")
         self.assertIn(HOST, csp)
+
+    def test_goatcounter_removed_everywhere(self):
+        for path in ("/", "/credits", "/votes", "/measures", "/support", "/consistency-guide",
+                     "/official/fed/R000621", "/candidate/teresa-fox-wa06", "/shop/success"):
+            r = self.c.get(path)
+            h = r.get_data(as_text=True).lower()
+            hdrs = " ".join(v for _, v in r.headers).lower()
+            for bad in ("goatcounter", "zgo.at"):
+                self.assertNotIn(bad, h, (path, bad))
+                self.assertNotIn(bad, hdrs, (path, bad))
+
+    def test_goatcounter_removed_from_source(self):
+        import subprocess
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        hits = []
+        for dp, dns, fns in os.walk(root):
+            dns[:] = [d for d in dns if d not in (".git", "cache", "__pycache__", ".venv", "venv")]
+            for fn in fns:
+                fp = os.path.join(dp, fn)
+                try:
+                    txt = open(fp, encoding="utf-8").read().lower()
+                except (UnicodeDecodeError, OSError):
+                    continue
+                if fp.endswith(os.path.join("tests", "test_umami.py")) or fp.endswith(os.path.join("tests", "test_shop.py")):
+                    continue   # these tests name GoatCounter only to assert it is gone
+                if "goatcounter" in txt or "zgo.at" in txt:
+                    hits.append(os.path.relpath(fp, root))
+        self.assertEqual(hits, [])

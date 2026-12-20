@@ -750,9 +750,9 @@ class PageTests(ShopBase):
         self.assertIn("PayPal", t)
         self.assertNotIn("Stripe", t)
         csp = r.headers["Content-Security-Policy"]
-        for frag in ("script-src 'self' 'unsafe-inline' https://*.paypal.com https://*.paypalobjects.com https://gc.zgo.at",
+        for frag in ("script-src 'self' 'unsafe-inline' https://*.paypal.com https://*.paypalobjects.com ",
                      "frame-src https://*.paypal.com https://*.paypalobjects.com https://ko-fi.com",
-                     "connect-src 'self' https://*.paypal.com https://*.paypalobjects.com https://weelect.goatcounter.com",
+                     "connect-src 'self' https://*.paypal.com https://*.paypalobjects.com",
                      "form-action 'self'", "frame-ancestors 'none'", "object-src 'none'"):
             self.assertIn(frag, csp)
         self.assertNotIn("stripe", csp)
@@ -795,7 +795,7 @@ class PageTests(ShopBase):
         home = self.c.get("/").get_data(as_text=True)
         self.assertIn('<a href="/support">Support</a>', home)
         self.assertIn('href="/support">Support We Elect</a>', home)
-        self.assertIn("weelect.goatcounter.com", home)
+        self.assertNotIn("goatcounter", home)
         self.assertIn("/support", self.c.get("/sitemap.xml").get_data(as_text=True))
         cr = self.c.get("/credits").get_data(as_text=True)
         self.assertIn('id="donations"', cr)
