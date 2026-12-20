@@ -1,0 +1,55 @@
+{# Consistency Record (preview-only pilot). Receipts, not a score: four factual counts, never a numeric score or letter grade. #}
+{% macro src(url, archive, label="Source") %}<a href="{{ url }}" target="_blank" rel="noopener">{{ label }}</a>{% if archive %} (<a href="{{ archive }}" target="_blank" rel="noopener">archived copy</a>){% endif %}{% endmacro %}
+{% macro safe_link(url) %}{{ url if url and (url.startswith("https://") or url.startswith("http://")) else "" }}{% endmacro %}
+
+{% macro receipt(c, e) %}
+<details class="bs-details cr-receipt"><summary>{{ c.topic or "Commitment" }}: {{ c.classification_label }}</summary>
+<div class="cr-body">
+<h4>What {{ e.name }} said</h4>
+{% if c.verbatim_quote %}<blockquote class="cr-quote">&ldquo;{{ c.verbatim_quote }}&rdquo;</blockquote>{% endif %}
+{% if c.statement_summary %}<p>{{ c.statement_summary }}</p>{% endif %}
+<p class="meta">{% if c.date %}{{ c.date }}{% endif %}{% if c.source_type %} &middot; {{ c.source_type|replace("_", " ") }}{% endif %}{% set u = safe_link(c.source_url)|trim %}{% if u %} &middot; {{ src(u, safe_link(c.archive_url)|trim, "Primary source") }}{% endif %}</p>
+<h4>What {{ e.name }} did</h4>
+{% if c.actions %}<ul>{% for a in c.actions %}<li>{% if a.date %}<span class="meta">{{ a.date }}</span> {% endif %}{% if a.action_type %}<strong>{{ a.action_type|replace("_", " ")|capitalize }}</strong>{% if a.bill_ref %} ({{ a.bill_ref }}){% endif %}: {% endif %}{{ a.summary }}{% set u = safe_link(a.source_url)|trim %}{% if u %} &middot; {{ src(u, safe_link(a.archive_url)|trim) }}{% endif %}</li>{% endfor %}</ul>
+{% else %}<p class="meta">No recorded action listed.</p>{% endif %}
+{% if c.position_changes %}<h4>Position change</h4>
+<ul>{% for s in c.position_changes %}<li>{% if s.changed_date %}<span class="meta">{{ s.changed_date }}</span> {% endif %}From &ldquo;{{ s.prior_position }}&rdquo; to &ldquo;{{ s.new_position }}&rdquo;{% set u = safe_link(s.source_url)|trim %}{% if u %} &middot; {{ src(u, safe_link(s.archive_url)|trim) }}{% endif %}
+{% if s.explanation_quote %}<blockquote class="cr-quote">&ldquo;{{ s.explanation_quote }}&rdquo;</blockquote><p class="meta">{% if s.explanation_date %}{{ s.explanation_date }}{% endif %}{% set eu = safe_link(s.explanation_source_url)|trim %}{% if eu %} &middot; {{ src(eu, "", "Explanation source") }}{% endif %}</p>
+{% elif s.explanation_status == "unexplained" %}<p class="meta">No public explanation found as of {{ e.last_verified or "the last review" }}.</p>{% endif %}</li>{% endfor %}</ul>{% endif %}
+{% if c.classification == "held_right_of_reply" %}<p class="note">This item is held until the {{ cr.right_of_reply_business_days }}-business-day right-of-reply requirement is met. It is not counted.</p>{% endif %}
+{% if c.right_of_reply and c.right_of_reply.response_received and c.right_of_reply.response_summary %}<h4>Response</h4><p>{{ c.right_of_reply.response_summary }}{% set ru = safe_link(c.right_of_reply.response_url)|trim %}{% if ru %} {{ src(ru, "", "Response source") }}{% endif %}</p>{% endif %}
+</div></details>
+{% endmacro %}
+
+{% macro footer_links(e) %}
+<p class="cr-fine"><a href="/credits#integrity">How we compile Consistency Records</a> &middot; {% if cr_mailto %}<a href="{{ cr_mailto }}">Submit a correction or candidate explanation</a>{% elif corrections_email %}<a href="mailto:{{ corrections_email }}">Submit a correction or candidate explanation</a>{% else %}<a href="/credits#who">Submit a correction or candidate explanation</a> (see About &amp; credits for how to reach us){% endif %}{% if e.last_verified %} &middot; Last verified {{ e.last_verified }}{% endif %}</p>
+{% endmacro %}
+
+{% macro record(e, cr) %}
+<div class="sechead" id="consistency-record"><span class="star">★</span><h2>Consistency Record</h2></div>
+<div class="cr">
+{% if cr.is_challenger_no_votes %}{{ challenger(e, cr_view) }}
+{% else %}
+<p class="note cr-intro">Whether {{ e.name }} followed through on stated positions. This is not about whether a bill passed. Each tested item is counted in one of four categories, with the sources below. There is no numeric score or letter grade.</p>
+<dl class="cr-counts">
+{% for k in ["followed_through", "in_progress_partial", "explained_change", "unexplained_reversal"] %}<div><dt>{{ cr.labels[k] }}</dt><dd>{{ cr.counts[k] }}</dd></div>{% endfor %}
+</dl>
+<p class="meta">Tested items counted: {{ cr.tested_total }}.{% if cr.not_yet_tested %} {{ cr.not_yet_tested }} stated position{{ "s" if cr.not_yet_tested != 1 }} not yet tested; listed below but not counted.{% endif %}{% if cr.held_right_of_reply %} {{ cr.held_right_of_reply }} item{{ "s" if cr.held_right_of_reply != 1 }} held during the right-of-reply period; not counted.{% endif %}</p>
+<div class="cr-list">{% for c in cr["items"] %}{{ receipt(c, e) }}{% endfor %}</div>
+{% endif %}
+{{ footer_links(e) }}
+</div>
+{% endmacro %}
+
+{% macro challenger(e, view) %}
+<p class="note cr-challenger"><strong>{{ view.label }}</strong></p>
+<div class="sechead cr-sub"><h3>Stated Positions</h3></div>
+{% if view.positions %}<ul class="cr-positions">{% for c in view.positions %}<li>{% if c.topic %}<strong>{{ c.topic }}.</strong> {% endif %}{% if c.verbatim_quote %}&ldquo;{{ c.verbatim_quote }}&rdquo;{% else %}{{ c.statement_summary }}{% endif %}
+<span class="meta">{% if c.date %}{{ c.date }}{% endif %}{% set u = safe_link(c.source_url)|trim %}{% if u %} &middot; {{ src(u, safe_link(c.archive_url)|trim, "Primary source") }}{% endif %}</span></li>{% endfor %}</ul>
+{% else %}<p class="meta">No stated positions recorded yet.</p>{% endif %}
+<div class="sechead cr-sub"><h3>Campaign-Trail Shifts</h3></div>
+{% if view.shifts %}<ul class="cr-shifts">{% for s in view.shifts %}<li>{% if s.topic %}<strong>{{ s.topic }}.</strong> {% endif %}{% if s.changed_date %}<span class="meta">{{ s.changed_date }}</span> {% endif %}From &ldquo;{{ s.prior_position }}&rdquo; to &ldquo;{{ s.new_position }}&rdquo; &middot; <strong>{{ "Explained shift" if s.explanation_status == "explained" else ("Partly explained shift" if s.explanation_status == "partial" else "Unexplained shift") }}</strong>{% set u = safe_link(s.source_url)|trim %}{% if u %} &middot; {{ src(u, safe_link(s.archive_url)|trim) }}{% endif %}
+{% if s.explanation_quote %}<blockquote class="cr-quote">&ldquo;{{ s.explanation_quote }}&rdquo;</blockquote><p class="meta">{% if s.explanation_date %}{{ s.explanation_date }}{% endif %}{% set eu = safe_link(s.explanation_source_url)|trim %}{% if eu %} &middot; {{ src(eu, "", "Explanation source") }}{% endif %}</p>
+{% elif s.explanation_status != "explained" %}<p class="meta">No public explanation found as of {{ e.last_verified or "the last review" }}.</p>{% endif %}</li>{% endfor %}</ul>
+{% else %}<p class="meta">No campaign-trail shifts recorded.</p>{% endif %}
+{% endmacro %}

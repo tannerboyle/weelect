@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}{{ e.name }}{% if e.office %}, {{ e.office }}{% endif %} – We Elect{% endblock %}
+{% block meta_description %}Consistency Record for {{ e.name }}{% if e.office %}, {{ e.office }}{% endif %}: stated positions and sources. Nonpartisan civic information from We Elect.{% endblock %}
+{% block robots %}<meta name="robots" content="noindex,nofollow">{% endblock %}
+{% block body %}{% import "_integrity.html" as CR with context %}<p><a href="/">&larr; Find another address</a></p>
+<div class="profile p-N"><span class="avatar big"><span class="initials" role="img" aria-label="No photo available for {{ e.name }}">{{ cr_initials }}</span></span>
+<div><h1>{{ e.name }}</h1><p>{{ [e.office, e.where]|select|join(" · ") }}{% if e.party %} &middot; <span class="party">{{ e.party }}</span>{% endif %}</p>
+{% if e.race %}<p>{{ e.race }}</p>{% endif %}
+{% if cr_profile_url %}<p><a href="{{ cr_profile_url }}">See {{ e.name }}&rsquo;s official profile</a></p>{% endif %}</div></div>
+{% if e.links %}<div class="sechead"><span class="star">★</span><h2>Links</h2></div><ul>{% for l in e.links if l.url and (l.url.startswith("https://") or l.url.startswith("http://")) %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label or l.url }}</a></li>{% endfor %}</ul>{% endif %}
+{{ CR.record(e, cr) }}
+{% endblock %}

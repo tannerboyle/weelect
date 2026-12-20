@@ -415,3 +415,18 @@ button.support-btn{font-family:var(--text);cursor:pointer}
 .gift-sum{font-weight:600;margin:10px 0 4px}
 .gift-legal{text-align:left;margin-left:0;max-width:620px}
 .gift-receipt{background:var(--card);border:1px solid var(--ink);border-top:3px double var(--ink);padding:12px 16px;max-width:520px;margin:14px 0}
+
+/* Consistency Record (pilot): factual counts with receipts; no score, no party colours */
+.cr{background:var(--card);border:1px solid var(--hair);border-top:3px solid var(--ink);padding:14px 16px}
+.cr-counts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.cr-counts>div{border:1px solid var(--ink);border-top-width:3px;padding:8px 10px;background:#fffdf7;text-align:center}
+.cr-counts dt{font:600 .74rem var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.cr-counts dd{margin:4px 0 0;font-family:var(--display);font-size:1.6rem}
+.cr-list{display:grid;gap:8px;margin-top:10px}
+.cr-body{padding:8px 0 4px}.cr-body h4{font-family:var(--display);font-size:1.02rem;margin:10px 0 4px}
+.cr-quote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--hair);font-style:italic}
+.cr-challenger{font-size:1rem}
+.cr-sub{margin:18px 0 8px}.cr-sub h3{font-size:1.1rem}
+.cr-positions li,.cr-shifts li{margin:0 0 8px}
+.cr-fine{font-size:.8rem;color:var(--mute);margin:12px 0 0}
+@media (max-width:760px){.cr-counts{grid-template-columns:1fr 1fr}}

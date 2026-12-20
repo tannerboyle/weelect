@@ -31,4 +31,5 @@
 </article>{% endfor %}</div>
 {% elif kind == "fed" %}<p class="note">No recorded votes on our featured bills were found for this member. <a href="/votes">See the featured votes</a>.</p>
 {% else %}<p class="note">Both-sides summaries currently cover a few notable federal votes. <a href="/votes">See them here</a>.</p>{% endif %}
+{% if integrity_entry %}{% import "_integrity.html" as CR with context %}{{ CR.record(integrity_entry, cr) }}{% endif %}
 {% endblock %}

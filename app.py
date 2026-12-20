@@ -14,6 +14,7 @@ import results as rs_mod
 import finance as ft_mod
 import newsletter as nl_mod
 import localdata
+import integrity as cr_mod
 import seo
 from functools import lru_cache
 import requests
@@ -587,6 +588,7 @@ def fed_profile(bioguide):
         notable = []
     return render_template("profile.html", p=s, notable=notable, votes=vlist, votes_error=verr, votes_note=vnote, since=l["terms"][0]["start"][:4], term_end=t.get("end"),
                            contact=contact, links=links, bills=bills, bills_error=bills_error,
+                           **_cr_profile("fed", bioguide),
                            has_key=bool(CONGRESS_KEY), kind="fed",
                            jsonld_blocks=[seo.jsonld_script(seo.fed_person_jsonld(SITE_URL, l, s, soc))])
 
@@ -605,7 +607,31 @@ def st_profile(pid):
         contact[f'{(o.get("classification") or "office").title()} office'] = ", ".join(x for x in (o.get("address"), o.get("voice")) if x)
     return render_template("profile.html", p=s, notable=[], votes=None, votes_error=None, votes_note=None, since=None, term_end=None, contact=contact, links=links,
                            bills=None, bills_error=None, has_key=False, kind="st",
+                           **_cr_profile("st", pid),
                            jsonld_blocks=[seo.jsonld_script(seo.state_person_jsonld(SITE_URL, p, s))])
+
+
+def _cr_profile(kind, pid):
+    """Consistency Record context for an official profile; empty entry = nothing rendered."""
+    e = cr_mod.for_profile(kind, pid)
+    if not e:
+        return {"integrity_entry": None}
+    return {"integrity_entry": e, "cr": cr_mod.summarize(e), "cr_view": cr_mod.challenger_view(e),
+            "cr_mailto": cr_mod.correction_mailto(e, CORRECTIONS_EMAIL)}
+
+
+@app.route("/candidate/<slug>")
+def candidate(slug):
+    """Consistency Record page for a candidate entry (preview pilot). Unknown slugs 404."""
+    e = cr_mod.by_slug(slug)
+    if not e:
+        abort(404)
+    resp = app.make_response(render_template(
+        "candidate.html", e=e, cr=cr_mod.summarize(e), cr_view=cr_mod.challenger_view(e),
+        cr_mailto=cr_mod.correction_mailto(e, CORRECTIONS_EMAIL), cr_initials=initials(e.get("name", "")),
+        cr_profile_url=cr_mod.profile_url(e, STATE_BY_ID)))
+    resp.headers["X-Robots-Tag"] = "noindex, nofollow"   # pilot pages stay out of search until approved
+    return resp
 
 
 @app.route("/BingSiteAuth.xml")

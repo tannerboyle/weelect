@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "pilot_skeleton",
+    "right_of_reply_business_days": 5,
+    "title": "Consistency Record",
+    "pilot": "Washington federal race (not yet populated)",
+    "documentation": {
+      "purpose": "Skeleton for the preview-only Consistency Record pilot. No people are recorded yet; DeepResearcho/Editoro add reviewed entries to 'people'. Nothing here is a numeric score or letter grade.",
+      "people_fields": {
+        "id": "Canonical key: Bioguide ID for federal incumbents (links to /official/fed/<id>), the site's state-legislator ID (or ocd-person/... ID) for state officials (links to /official/st/<id> when it matches), or a slug for challengers.",
+        "id_type": "bioguide | ocd_person | candidate",
+        "slug": "URL slug for /candidate/<slug> (lowercase letters, digits, hyphens)",
+        "name": "Display name",
+        "party": "Party label",
+        "office": "Office sought or held",
+        "where": "e.g. WA-06 or Washington",
+        "race": "Optional race label, e.g. '2026 Washington U.S. House District 6'",
+        "record_status": "incumbent | former_official | challenger_no_votes. challenger_no_votes pages never show the four counts and carry the label 'No legislative voting record yet — statements tracked only'.",
+        "last_verified": "ISO date (YYYY-MM-DD); shown as 'No public explanation found as of <date>' when a shift has no explanation",
+        "links": "Optional [{label, url}]",
+        "contact": "Optional object",
+        "commitments": "List of stated positions/pledges (see commitment_fields)",
+        "audit_log": "Optional [{date, change, reason, source_url}]"
+      },
+      "commitment_fields": {
+        "id": "Unique within the person",
+        "topic": "Short topic",
+        "statement_summary": "Neutral paraphrase",
+        "verbatim_quote": "Exact words",
+        "date": "ISO date of the statement",
+        "source_type": "e.g. campaign_site, debate, interview, official_statement, press_release, social_media",
+        "source_url": "Primary source link",
+        "archive_url": "Optional archived copy",
+        "status": "tested | not_yet_tested. not_yet_tested items are listed but never counted in the four counts or the tested total.",
+        "outcome": "Optional explicit editorial outcome for a tested item: followed_through | in_progress_partial | explained_change | unexplained_reversal | null. When null, the outcome is derived from actions and position_changes (see derivation).",
+        "right_of_reply": "Optional {sent_date, business_days_waited, response_received, response_summary, response_url}. Required before an unexplained reversal is published.",
+        "actions": "[{id, action_type, date, summary, bill_ref?, source_url, archive_url?, alignment: consistent | partial | inconsistent}]",
+        "position_changes": "[{id, prior_position, new_position, changed_date, source_url, archive_url?, explanation_status: explained | partial | unexplained, explanation_quote?, explanation_date?, explanation_source_url?}]"
+      },
+      "derivation": [
+        "status not_yet_tested: excluded from all counts.",
+        "Explicit outcome, if set, is used.",
+        "Otherwise, if any position_change has explanation_status unexplained -> unexplained_reversal; else if any position_change is explained -> explained_change (partial -> in_progress_partial).",
+        "Otherwise from actions: any inconsistent -> unexplained_reversal; else any partial -> in_progress_partial; else all consistent -> followed_through.",
+        "Otherwise (tested, nothing recorded) -> in_progress_partial.",
+        "Right-of-reply gate: an unexplained_reversal is published only if right_of_reply.sent_date is set and at least 5 business days (Mon-Fri, excluding federal holidays) have passed, and the recorded business_days_waited (if given) is also >= 5. Otherwise it is held as 'Held: right-of-reply period not complete' and counted in neither the four counts nor the tested total."
+      ]
+    }
+  },
+  "people": []
+}
