@@ -36,7 +36,7 @@
         "outcome": "Optional explicit editorial outcome for a tested item: followed_through | in_progress_partial | explained_change | unexplained_reversal | null. When null, the outcome is derived from actions and position_changes (see derivation).",
         "right_of_reply": "Optional {sent_date, business_days_waited, response_received, response_summary, response_url}. Required before an unexplained reversal is published.",
         "actions": "[{id, action_type, date, summary, bill_ref?, source_url, archive_url?, alignment: consistent | partial | inconsistent}]",
-        "position_changes": "[{id, prior_position, new_position, changed_date, source_url, archive_url?, explanation_status: explained | partial | unexplained, explanation_quote?, explanation_date?, explanation_source_url?}]"
+        "position_changes": "[{id, prior_position, new_position, changed_date, source_url, archive_url?, explanation_status: explained | partial | unexplained, explanation_quote?, explanation_date?, explanation_source_url?, explanation_archive_url?}]"
       },
       "derivation": [
         "status not_yet_tested: excluded from all counts.",
@@ -171,7 +171,7 @@
               "source_url": "https://docquery.fec.gov/csv/049/2031049.csv",
               "archive_url": null,
               "explanation_status": "partial",
-              "explanation_quote": "\"It was hard,\" Randall said. \"After the ’24 cycle, I was like, ‘Look, now I’m a safe seat member. My job is to raise as much money as possible to support frontline and Red to Blue members.’ I know what that was like as a member from a tough district in the Legislature, and I want to be a team player that helps make sure that my colleagues can keep their seats and that we can win the seats we have to win.\"",
+              "explanation_quote": "It was hard,\" Randall said. \"After the ’24 cycle, I was like, ‘Look, now I’m a safe seat member. My job is to raise as much money as possible to support frontline and Red to Blue members.’ I know what that was like as a member from a tough district in the Legislature, and I want to be a team player that helps make sure that my colleagues can keep their seats and that we can win the seats we have to win.",
               "explanation_date": "2026-08-03",
               "explanation_source_url": "https://www.washingtonsun.com/democrats/no-corporate-pac-money-democrat-struggle-elections-fundraising"
             }
@@ -258,7 +258,8 @@
               "explanation_status": "explained",
               "explanation_quote": "My neighbors have been clear – they don’t want to see more of their taxpayer dollars go towards subsidizing Netanyahu’s endless violence and destabilization of Gaza, the West Bank, Lebanon, and the region at large – especially not without any accountability or oversight for how American weapons are being used.\" ... \"My vote reflects the need for a fundamental change in our approach to the far-right Netanyahu government – one that is long overdue. That means no more additional funding for offensive weapons. I remain committed to protecting the flow of humanitarian aid while ending unconditional and unchecked military support.",
               "explanation_date": "2026-07-16",
-              "explanation_source_url": "https://randall.house.gov/media/press-releases/randall-votes-103-house-democrats-end-military-aid-israel"
+              "explanation_source_url": "https://randall.house.gov/media/press-releases/randall-votes-103-house-democrats-end-military-aid-israel",
+              "explanation_archive_url": "https://web.archive.org/web/20261114065631/https://randall.house.gov/media/press-releases/randall-votes-103-house-democrats-end-military-aid-israel"
             }
           ]
         },

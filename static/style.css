@@ -430,3 +430,22 @@ button.support-btn{font-family:var(--text);cursor:pointer}
 .cr-positions li,.cr-shifts li{margin:0 0 8px}
 .cr-fine{font-size:.8rem;color:var(--mute);margin:12px 0 0}
 @media (max-width:760px){.cr-counts{grid-template-columns:1fr 1fr}}
+/* Consistency Record: clickable count boxes, filter bar, permalinks, anchor targets */
+.cr-counts button.cr-count-btn{font-family:var(--display);font-size:1.6rem;line-height:1.2;color:var(--navy);background:transparent;border:0;border-bottom:2px solid var(--navy);padding:0 6px;cursor:pointer}
+.cr-counts button.cr-count-btn:hover{color:var(--red);border-bottom-color:var(--red)}
+.cr-counts button.cr-count-btn:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+.cr-counts button.cr-count-btn.cr-active{color:#fff;background:var(--navy);border-bottom-color:var(--navy)}
+.cr-counts .cr-zero{opacity:.55}.cr-counts .cr-count-plain{cursor:default}
+.cr-filterbar{margin:6px 0 10px;padding:6px 10px;border:1px solid var(--hair);background:#fffaf0;font-size:.9rem}
+.cr-filterbar[hidden]{display:none}
+.cr-show-all{font:600 .76rem var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:#fffdf7;border:1px solid var(--navy);padding:4px 10px;cursor:pointer;margin-left:6px}
+.cr-show-all:hover{color:var(--red);border-color:var(--red)}
+details.cr-receipt.cr-match{border-left:3px solid var(--navy);padding-left:8px}
+details.cr-receipt,.cr-positions li details{scroll-margin-top:16px}
+.cr-permalink-row{text-align:right;margin:2px 0 0}
+a.cr-permalink{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+a.cr-permalink::before{content:"# "}
+.cr-target,details.cr-target>summary{outline:2px solid var(--navy);outline-offset:3px}
+details.cr-position>summary{cursor:pointer;font-weight:600;list-style:none}
+details.cr-position>summary::-webkit-details-marker{display:none}
+details.cr-position>summary::before{content:"+ ";color:var(--navy)}details.cr-position[open]>summary::before{content:"\2212  ";color:var(--navy)}

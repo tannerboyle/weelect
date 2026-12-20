@@ -2,7 +2,7 @@
 challenger rendering, credits methodology section.
 Run: python -m pytest -q
 All people below are FICTIONAL TEST DATA, injected in memory only; data/integrity.json stays an empty skeleton."""
-import copy, datetime, json, os, re, unittest
+import copy, datetime, html as html_mod, json, os, re, unittest
 from unittest import mock
 from urllib.parse import unquote
 
@@ -415,6 +415,78 @@ class PilotData(Base):
         r = self.c.get("/candidate/teresa-fox-wa06")
         self.assertEqual(r.status_code, 200)
         self.assertIn("No legislative voting record yet — statements tracked only", r.get_data(as_text=True))
+
+
+class InteractiveAndAnchors(Base):
+    def incumbent(self):
+        return self.c.get("/official/fed/R000621").get_data(as_text=True)
+
+    def test_count_boxes_interactive_only_when_positive(self):
+        html = self.incumbent()
+        block = html[html.index('class="cr-counts"'):html.index('class="cr-list"')]
+        # WA-06 pilot: Followed Through 3, In Progress / Partial 3, Explained Change 1, Unexplained Reversal 0
+        for k in ("followed_through", "in_progress_partial", "explained_change"):
+            self.assertIn('<button type="button" class="cr-count-btn" data-cr-filter="%s"' % k, block)
+        self.assertNotIn('data-cr-filter="unexplained_reversal"', block)
+        self.assertIn('<span class="cr-count-plain">0</span>', block)
+        self.assertIn('data-cr-show-all', block)
+        self.assertIn('/static/integrity.js', html)
+        self.assertNotIn("<script>", block)
+
+    def test_zero_and_positive_with_fixture(self):
+        e = incumbent()
+        cr.use_doc(doc(e))
+        block = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        # fixture has unexplained_reversal 1 and the other three > 0
+        for k in cr.OUTCOMES:
+            self.assertIn('data-cr-filter="%s"' % k, block)
+        e["commitments"] = [commit("a", outcome="followed_through")]
+        cr.use_doc(doc(e))
+        block = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn('data-cr-filter="followed_through"', block)
+        for k in ("in_progress_partial", "explained_change", "unexplained_reversal"):
+            self.assertNotIn('data-cr-filter="%s"' % k, block)
+        self.assertEqual(block.count('class="cr-count-plain">0<'), 3)
+
+    def test_receipt_anchors_and_permalinks(self):
+        html = self.incumbent()
+        ids = re.findall(r'<details class="bs-details cr-receipt" id="(cr-[^"]+)" data-cr-category="([a-z_]+)"', html)
+        self.assertEqual(len(ids), 7)
+        for aid, cat in ids:
+            self.assertIn('<a class="cr-permalink" href="#%s"' % aid, html)
+        self.assertIn('id="cr-randall-i4-israel-military-support" data-cr-category="explained_change"', html)
+        ch = self.c.get("/candidate/teresa-fox-wa06").get_data(as_text=True)
+        pos = re.findall(r'<details class="cr-position" id="(cr-[^"]+)"', ch)
+        self.assertEqual(len(pos), 5)
+        for aid in pos:
+            self.assertIn('<a class="cr-permalink" href="#%s"' % aid, ch)
+        self.assertIn('/static/integrity.js', ch)
+
+    def test_explanation_archive_url(self):
+        html = self.incumbent()
+        self.assertIn('Explanation source</a> (<a href="https://web.archive.org/web/20261114065631/'
+                      'https://randall.house.gov/media/press-releases/randall-votes-103-house-democrats-end-military-aid-israel"', html)
+        e = incumbent()
+        e["commitments"] = [commit("x", changes=[change("explained", "Because.")])]
+        e["commitments"][0]["position_changes"][0]["explanation_archive_url"] = SRC + "/expl-archive"
+        cr.use_doc(doc(e))
+        h = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn('Explanation source</a> (<a href="%s/expl-archive"' % SRC, h)
+        del e["commitments"][0]["position_changes"][0]["explanation_archive_url"]
+        cr.use_doc(doc(e))
+        h = self.c.get("/official/fed/" + FED).get_data(as_text=True)
+        self.assertIn("Explanation source</a>", h)
+        self.assertNotIn("expl-archive", h)
+
+    def test_no_doubled_quotes_in_pilot_html(self):
+        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+            h = self.c.get(u).get_data(as_text=True)
+            text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
+            for bad in ('""', "\u201c\u201c", "\u201d\u201d", '\u201c"', '"\u201d', "\u201c\u201d"):
+                self.assertNotIn(bad, text, (u, bad))
+            for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
+                q = html_mod.unescape(q).strip()
+                self.assertFalse(q[1] in '"\u201c' or q[-2] in '"\u201d', q)
 
 
 if __name__ == "__main__":
