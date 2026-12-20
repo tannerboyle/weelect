@@ -543,17 +543,18 @@ def set_csrf_cookie(resp, token):
 # needed. GoatCounter (site-wide analytics) needs its script host and its count endpoint.
 PAYPAL_SRC = "https://*.paypal.com https://*.paypalobjects.com"
 GOAT = "https://weelect.goatcounter.com"
+UMAMI = "https://umami.brunnercreative.synology.me"   # self-hosted Umami analytics (site-wide script + beacon)
 
 
 def shop_csp():
     return "; ".join([
         "default-src 'self'",
         # The site uses a few small inline scripts/styles, so 'unsafe-inline' stays (PayPal's own recommendation too).
-        f"script-src 'self' 'unsafe-inline' {PAYPAL_SRC} https://gc.zgo.at",
+        f"script-src 'self' 'unsafe-inline' {PAYPAL_SRC} https://gc.zgo.at {UMAMI}",
         f"style-src 'self' 'unsafe-inline' {PAYPAL_SRC}",
         f"font-src 'self' {PAYPAL_SRC}",
         f"img-src 'self' data: {PAYPAL_SRC} https://files.cdn.printful.com https://ko-fi.com https://storage.ko-fi.com {GOAT}",
-        f"connect-src 'self' {PAYPAL_SRC} {GOAT}",
+        f"connect-src 'self' {PAYPAL_SRC} {GOAT} {UMAMI}",
         f"frame-src {PAYPAL_SRC} https://ko-fi.com",
         f"child-src {PAYPAL_SRC} https://ko-fi.com",
         "frame-ancestors 'none'", "base-uri 'self'", "object-src 'none'",
