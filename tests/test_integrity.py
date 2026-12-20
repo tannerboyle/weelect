@@ -100,7 +100,7 @@ class DataFile(Base):
             d = json.load(f)
         self.assertEqual(d["meta"]["schema_version"], 1)
         self.assertEqual(d["meta"]["right_of_reply_business_days"], 5)
-        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "pilot_wa06_preview"))
+        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "wa_federal_live"))
 
     def test_loader_custom_path_and_missing(self):
         self.assertEqual(cr.load(os.path.join(ROOT, "data", "does-not-exist.json")), {"meta": {}, "people": []})
@@ -570,7 +570,7 @@ WA_FEDERAL = {
 
 
 class WaDelegationBatch(Base):
-    """Preview-only Washington federal delegation batch: 12 WA federal incumbents + the WA-06 challenger."""
+    """Live Washington federal delegation batch: 12 WA federal incumbents + the WA-06 challenger."""
 
     def test_thirteen_people_unique_ids_and_slugs(self):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
@@ -583,7 +583,7 @@ class WaDelegationBatch(Base):
         self.assertEqual(set(ids), set(WA_FEDERAL) | {"teresa-fox-wa06"})
         cids = [c["id"] for p in people for c in p["commitments"]]
         self.assertEqual(len(cids), len(set(cids)))
-        self.assertEqual(d["meta"]["status"], "pilot_wa06_preview")
+        self.assertEqual(d["meta"]["status"], "wa_federal_live")
         for p in people:
             self.assertTrue(cr.summarize(p, doc=d)["items"], p["id"])
 
@@ -615,6 +615,24 @@ class WaDelegationBatch(Base):
                 for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
                     q = html_mod.unescape(q).strip()
                     self.assertFalse(q[1] in '"“' or q[-2] in '"”', (path, q))
+
+    def test_reclassified_counts_and_wa06_entries_intact(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        self.assertEqual([p["id"] for p in d["people"][:2]], ["R000621", "teresa-fox-wa06"])
+        expected = {
+            "D000617": (4, 0, 1, 0),  # DelBene SD-4 -> explained_change
+            "B001322": (4, 1, 0, 0),  # Baumgartner MB-5 -> in_progress_partial
+            "S000510": (2, 0, 3, 0),  # Smith AS-3 -> explained_change
+            "S001159": (3, 0, 2, 0),  # Strickland MS-5, MS-1 -> explained_change
+            "M001111": (4, 0, 1, 0),
+            "R000621": (3, 3, 1, 0),
+        }
+        order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
+        for bid, want in expected.items():
+            with self.subTest(bid):
+                counts = cr.summarize(by_id[bid], doc=d)["counts"]
+                self.assertEqual(tuple(counts[k] for k in order), want)
 
 
 if __name__ == "__main__":
