@@ -634,6 +634,12 @@ def candidate(slug):
     return resp
 
 
+@app.route("/consistency-guide")
+def consistency_guide():
+    """How to read a Consistency Record (one-page reader guide)."""
+    return render_template("consistency_guide.html")
+
+
 @app.route("/BingSiteAuth.xml")
 def bing_site_auth():
     body = ('<?xml version="1.0"?>\n<users>\n\t<user>2FBEF01D24EF9871F1D7D5A4943756F7</user>\n</users>')
@@ -686,7 +692,8 @@ def sitemap_urls():
             ("/get-involved", new(gi_mod.CHECKED, fd("getinvolved.py", "templates/get_involved.html"))),
             ("/votes", new(bs_rev, fd("templates/votes_index.html"), *(d for _, d in vote_rows))),
             ("/measures", new(ms_rev, fd("templates/measures_index.html"), *(d for _, d in meas_rows))),
-            ("/credits", fd("templates/credits.html"))]
+            ("/credits", fd("templates/credits.html")),
+            ("/consistency-guide", fd("templates/consistency_guide.html"))]
     if not _recap()["empty"]:
         urls.append(("/results", fd("templates/results_recap.html", "data/official_results.json", "data/officials_elect.json")))
     if nl_mod.enabled():

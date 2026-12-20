@@ -489,5 +489,38 @@ class InteractiveAndAnchors(Base):
                 self.assertFalse(q[1] in '"\u201c' or q[-2] in '"\u201d', q)
 
 
+class GuideAndQuoteFix(Base):
+    def test_guide_page(self):
+        r = self.c.get("/consistency-guide")
+        self.assertEqual(r.status_code, 200)
+        h = r.get_data(as_text=True)
+        self.assertIn("<title>How to Read a WeElect Consistency Record", h)
+        self.assertIn('<meta name="description"', h)
+        for t in ("What it is, and what it isn", "The 4 clickable count boxes", "Inside a receipt card",
+                  "No legislative voting record yet — statements tracked only", "5-business-day right of reply",
+                  "Read the receipts, check the sources, and decide for yourself."):
+            self.assertIn(t, h)
+        self.assertNotIn("DRAFT", h)
+        self.assertIn("/consistency-guide", self.c.get("/sitemap.xml").get_data(as_text=True))
+
+    def test_guide_link_in_record_footer(self):
+        for u in ("/official/fed/R000621", "/candidate/teresa-fox-wa06"):
+            h = self.c.get(u).get_data(as_text=True)
+            foot = h[h.index('class="cr-fine"'):]
+            self.assertIn('<a href="/consistency-guide">How to read a Consistency Record</a>', foot)
+            self.assertIn('<a href="/credits#integrity">How we compile Consistency Records</a>', foot)
+
+    def test_israel_explanation_no_stray_quote(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        q = d["people"][0]["commitments"][3]["position_changes"][0]["explanation_quote"]
+        self.assertEqual(q.count('"'), 0)
+        h = self.c.get("/official/fed/R000621").get_data(as_text=True)
+        bq = [html_mod.unescape(x).strip() for x in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S)]
+        israel = [x for x in bq if "My neighbors have been clear" in x]
+        self.assertEqual(len(israel), 1)
+        self.assertNotIn('"', israel[0])
+        self.assertIn("being used. ... My vote reflects", israel[0])
+
+
 if __name__ == "__main__":
     unittest.main()

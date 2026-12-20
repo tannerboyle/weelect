@@ -449,3 +449,4 @@ a.cr-permalink::before{content:"# "}
 details.cr-position>summary{cursor:pointer;font-weight:600;list-style:none}
 details.cr-position>summary::-webkit-details-marker{display:none}
 details.cr-position>summary::before{content:"+ ";color:var(--navy)}details.cr-position[open]>summary::before{content:"\2212  ";color:var(--navy)}
+.cg h3{font-family:var(--display);font-size:1.15rem;margin:18px 0 6px}.cg-table{border-collapse:collapse;margin:8px 0 12px}.cg-table th,.cg-table td{border:1px solid var(--hair);padding:6px 10px;text-align:left;vertical-align:top}.cg-example{display:block;margin:4px 0 0 8px;color:var(--mute);font-size:.95rem}

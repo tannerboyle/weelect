@@ -17,7 +17,7 @@ FILES = [
     "templates/home.html", "templates/support.html", "templates/_support.html", "templates/get_involved.html",
     "templates/votes_index.html", "templates/votes_item.html", "templates/_bothsides.html",
     "templates/measures_index.html", "templates/measures_item.html", "templates/_measure_block.html", "templates/_finance.html",
-    "templates/credits.html", "templates/newsletter.html", "templates/profile.html", "templates/results_recap.html",
+    "templates/credits.html", "templates/consistency_guide.html", "templates/newsletter.html", "templates/profile.html", "templates/results_recap.html",
     "templates/_results.html", "getinvolved.py",
     "data/elections_2026.json", "data/counterarguments.json", "data/measures_bothsides.json", "data/measures_bothsides_b.json",
     "data/measure_finance.json", "data/official_results.json", "data/officials_elect.json", "data/shop_copy.json",

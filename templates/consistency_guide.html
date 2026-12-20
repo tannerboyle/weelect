@@ -1,0 +1,55 @@
+{# DRAFT COPY for Bob Brunner to review and rewrite: Editoro Robo's how-to-read-one-pager-draft.md (Dec 19, 2026), headline Option A. Bob's edits are final. #}
+{% extends "base.html" %}{% block title %}How to Read a WeElect Consistency Record – We Elect{% endblock %}
+{% block meta_description %}How to read a WeElect Consistency Record: what it measures, the four clickable count boxes, what is inside each receipt, how untested pledges and challengers are handled, and the right-of-reply and corrections policy.{% endblock %}
+{% block body %}<div class="credits cg">
+<h1 class="hero" style="text-align:left;font-size:2.2rem">How to Read a WeElect Consistency Record</h1>
+
+<div class="sechead" id="what-it-is"><span class="star">★</span><h2>What it is, and what it isn&rsquo;t</h2></div>
+<p>A <strong>Consistency Record</strong> tracks whether a candidate&rsquo;s public actions match their own stated commitments.</p>
+<ul>
+<li><strong>What it measures:</strong> Documented follow-through on specific, verifiable pledges, not whether a bill passed, and not whether a policy is &ldquo;good&rdquo; or &ldquo;bad.&rdquo;</li>
+<li><strong>No score or letter grade:</strong> WeElect does not reduce a candidate&rsquo;s record to a number like 78/100 or a grade like B-. A single score hides subjective weighting. Instead, we show four factual counts and link every item to primary public records so you can judge for yourself.</li>
+<li><strong>Vague slogans stay out:</strong> General campaign rhetoric (like &ldquo;fight for working families&rdquo;) is excluded. Only concrete pledges within the office&rsquo;s authority are tracked.</li>
+</ul>
+
+<div class="sechead" id="anatomy"><span class="star">★</span><h2>Anatomy of a Consistency Record</h2></div>
+<p class="note">The illustrative example below uses a fictional [EXAMPLE] candidate, not a real person.</p>
+
+<h3>The 4 clickable count boxes</h3>
+<p>At the top of an incumbent&rsquo;s record sit four counts. <strong>Click any box</strong> to open the exact receipts behind that number:</p>
+<table class="cg-table"><thead><tr><th>Count box</th><th>What it means</th></tr></thead><tbody>
+<tr><td><strong>Followed Through</strong></td><td>Documented action matches the stated commitment (votes, sponsorships, amendments, oversight, or public advocacy).</td></tr>
+<tr><td><strong>In Progress / Partial</strong></td><td>Action taken with mixed results, pending legislation, or omnibus-bill context where a single vote does not tell the whole story.</td></tr>
+<tr><td><strong>Explained Change</strong></td><td>The candidate shifted position and met all three public-record tests below. No penalty.</td></tr>
+<tr><td><strong>Unexplained Reversal</strong></td><td>An action or new statement contradicts a prior commitment without a clear public explanation.</td></tr>
+</tbody></table>
+
+<h3>Inside a receipt card</h3>
+<p>Every counted item opens a three-part card:</p>
+<ol>
+<li><strong>What they said:</strong> The verbatim quote, date, and links to both the primary source and an archived copy.<br>
+<span class="cg-example"><em>[EXAMPLE]</em> &ldquo;I will oppose any increase to the local bridge toll.&rdquo; &mdash; Candidate A, Oct. 10, 2025 <em>(Campaign site + Wayback archive)</em></span></li>
+<li><strong>What they did:</strong> Recorded roll-call votes, bill sponsorships, filed amendments, committee oversight, or public advocacy, always with procedural or omnibus context when relevant.<br>
+<span class="cg-example"><em>[EXAMPLE]</em> Voted <strong>Aye</strong> on Omnibus Transport Act (Roll Call 114, May 4, 2026), which included a toll increase alongside bridge-safety repairs.</span></li>
+<li><strong>Position change (when a stance shifts):</strong> Changing your mind is allowed. To count as an <strong>Explained Change</strong> rather than an <strong>Unexplained Reversal</strong>, the public record must show all three elements:
+<ul>
+<li><strong>Acknowledge</strong> the prior stance plainly.</li>
+<li><strong>Give a concrete reason</strong> (new facts, changed circumstances, constituent input, or a revised tradeoff).</li>
+<li><strong>State the new stance</strong> clearly so voters can track it going forward.</li>
+</ul></li>
+</ol>
+
+<h3>Untested pledges and challengers</h3>
+<ul>
+<li><strong>Untested pledges:</strong> Commitments that have not yet faced a vote or concrete action are listed separately, marked &ldquo;Not yet tested,&rdquo; and are <strong>excluded from the four counts</strong>. Stalled bills never penalize a candidate.</li>
+<li><strong>Challengers without a voting record:</strong> Candidates with no prior legislative record are labeled <strong>&ldquo;No legislative voting record yet — statements tracked only.&rdquo;</strong> They are never given a zero or graded on an incumbent scale; we log their verifiable campaign pledges and any documented campaign-trail shifts separately.</li>
+</ul>
+
+<div class="sechead" id="fairness"><span class="star">★</span><h2>Fairness, right of reply, and corrections</h2></div>
+<ul>
+<li><strong>5-business-day right of reply:</strong> Before WeElect publishes any <strong>Unexplained Reversal</strong>, we send the campaign the exact citations and hold the item privately for five business days. If the candidate supplies a missing quote, context, or explanation, we review it and publish their response alongside the record.</li>
+<li><strong>Open corrections:</strong> Anyone, voter, journalist, or campaign, can submit a primary-source correction or public explanation {% if corrections_email %}through WeElect&rsquo;s corrections email, <a href="mailto:{{ corrections_email }}">{{ corrections_email }}</a>{% else %}through the contact listed on <a href="/credits#who">About &amp; credits</a>{% endif %}{% if responsible_name %} (maintained by {{ responsible_name }}, WeElect&rsquo;s named responsible person for corrections){% endif %}. Every post-publication update carries a dated audit note.</li>
+</ul>
+<p><em>Read the receipts, check the sources, and decide for yourself.</em></p>
+<p class="cr-fine"><a href="/credits#integrity">How we compile Consistency Records</a></p>
+</div>{% endblock %}
