@@ -574,8 +574,8 @@ class WaDelegationBatch(Base):
 
     def test_thirteen_people_unique_ids_and_slugs(self):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
-        people = d["people"]
-        self.assertEqual(len(people), 13)
+        people = d["people"][:13]  # the 13 live WA entries stay first; later preview batches are appended after them
+        self.assertGreaterEqual(len(d["people"]), 13)
         ids = [p["id"] for p in people]
         slugs_ = [p["slug"] for p in people]
         self.assertEqual(len(set(ids)), 13)
@@ -633,6 +633,79 @@ class WaDelegationBatch(Base):
             with self.subTest(bid):
                 counts = cr.summarize(by_id[bid], doc=d)["counts"]
                 self.assertEqual(tuple(counts[k] for k in order), want)
+
+SENATE_BATCH2 = {
+    "M001153": ("/official/ak/lisa-murkowski", (3, 1, 1, 0)),
+    "S001198": ("/official/ak/dan-sullivan", (5, 0, 0, 0)),
+    "B001319": ("/official/al/katie-boyd-britt", (5, 0, 0, 0)),
+    "T000278": ("/official/al/tommy-tuberville", (5, 0, 0, 0)),
+    "B001236": ("/official/ar/john-boozman", (5, 0, 0, 0)),
+    "C001095": ("/official/ar/tom-cotton", (5, 0, 0, 0)),
+    "G000574": ("/official/az/ruben-gallego", (4, 0, 1, 0)),
+    "K000377": ("/official/az/mark-kelly", (4, 0, 1, 0)),
+    "P000145": ("/official/ca/alex-padilla", (4, 0, 1, 0)),
+    "S001150": ("/official/ca/adam-b-schiff", (4, 0, 1, 0)),
+    "B001267": ("/official/co/michael-f-bennet", (3, 0, 2, 0)),
+    "H000273": ("/official/co/john-w-hickenlooper", (4, 0, 1, 0)),
+}
+
+
+class SenateBatch2(Base):
+    """Preview-only Senate Batch 2: 12 U.S. Senators (AK, AL, AR, AZ, CA, CO), appended after the 13 live WA entries."""
+
+    def test_twentyfive_people_unique_ids_slugs_and_commitments(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        people = d["people"]
+        self.assertEqual(len(people), 25)
+        self.assertEqual([p["id"] for p in people[13:]], list(SENATE_BATCH2))
+        ids = [p["id"] for p in people]
+        slugs_ = [p["slug"] for p in people]
+        self.assertEqual(len(set(ids)), 25)
+        self.assertEqual(len(set(slugs_)), 25)
+        cids = [c["id"] for p in people for c in p["commitments"]]
+        self.assertEqual(len(cids), 127)
+        self.assertEqual(len(set(cids)), 127)
+        self.assertEqual(sum(len(p["commitments"]) for p in people[13:]), 60)
+        self.assertEqual(d["meta"]["status"], "wa_federal_live")
+        order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
+        for bid, (path, want) in SENATE_BATCH2.items():
+            with self.subTest(bid):
+                p = next(x for x in people if x["id"] == bid)
+                counts = cr.summarize(p, doc=d)["counts"]
+                self.assertEqual(tuple(counts[k] for k in order), want)
+
+    def test_all_twelve_senators_render(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        for bid, (path, want) in SENATE_BATCH2.items():
+            with self.subTest(bid):
+                self.assertEqual(FP(bid), path)
+                r = self.c.get(path)
+                self.assertEqual(r.status_code, 200)
+                h = r.get_data(as_text=True)
+                self.assertIn('<link rel="canonical" href="https://weelect.org%s">' % path, h)
+                self.assertIn('id="consistency-record"', h)
+                s = cr.summarize(by_id[bid], doc=d)
+                items = re.findall(r'<details class="bs-details cr-receipt" id="(cr-[^"]+)" data-cr-category="([^"]+)"', h)
+                self.assertEqual(len(items), len(s["items"]))
+                self.assertEqual(len(items), 5)
+                anchors = {a for a, _ in items}
+                self.assertEqual(len(anchors), len(items))
+                perma = re.findall(r'class="cr-permalink" href="#([^"]+)"', h)
+                self.assertTrue(perma)
+                self.assertTrue(set(perma) <= anchors, (path, set(perma) - anchors))
+                for k, n in s["counts"].items():
+                    if n > 0:
+                        self.assertIn('class="cr-count-btn" data-cr-filter="%s"' % k, h)
+                m = re.search(r'<dl class="cr-counts">(.*?)</dl>', h, re.S)
+                shown = tuple(int(x) for x in re.findall(r'class="cr-count-(?:btn|plain)"[^>]*>\s*(\d+)\s*<', m.group(1)))
+                self.assertEqual(shown, want, path)
+                text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
+                for bad in ('""', "““", "””", '“"', '"”', "“”"):
+                    self.assertNotIn(bad, text, (path, bad))
+                for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
+                    q = html_mod.unescape(q).strip()
+                    self.assertFalse(q[1] in '"“' or q[-2] in '"”', (path, q))
 
 
 if __name__ == "__main__":
