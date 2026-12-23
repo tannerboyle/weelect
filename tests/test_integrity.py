@@ -100,7 +100,7 @@ class DataFile(Base):
             d = json.load(f)
         self.assertEqual(d["meta"]["schema_version"], 1)
         self.assertEqual(d["meta"]["right_of_reply_business_days"], 5)
-        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "wa_federal_live"))
+        self.assertIn(d["meta"]["status"], ("pilot_skeleton", "senate_rollout_live"))
 
     def test_loader_custom_path_and_missing(self):
         self.assertEqual(cr.load(os.path.join(ROOT, "data", "does-not-exist.json")), {"meta": {}, "people": []})
@@ -583,7 +583,7 @@ class WaDelegationBatch(Base):
         self.assertEqual(set(ids), set(WA_FEDERAL) | {"teresa-fox-wa06"})
         cids = [c["id"] for p in people for c in p["commitments"]]
         self.assertEqual(len(cids), len(set(cids)))
-        self.assertEqual(d["meta"]["status"], "wa_federal_live")
+        self.assertEqual(d["meta"]["status"], "senate_rollout_live")
         for p in people:
             self.assertTrue(cr.summarize(p, doc=d)["items"], p["id"])
 
@@ -666,7 +666,7 @@ class SenateBatch2(Base):
         self.assertEqual(len(cids), 127)
         self.assertEqual(len(set(cids)), 127)
         self.assertEqual(sum(len(p["commitments"]) for p in people[13:]), 60)
-        self.assertEqual(d["meta"]["status"], "wa_federal_live")
+        self.assertEqual(d["meta"]["status"], "senate_rollout_live")
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH2.items():
             with self.subTest(bid):
