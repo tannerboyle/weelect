@@ -49,6 +49,9 @@ def change(expl, quote=None):
     return s
 
 
+# Relative to the run date so the rendered-page tests (which use date.today()) stay valid on every future date.
+RECENT_SENT = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()   # active right-of-reply hold
+
 REPLIED = {"sent_date": "2026-12-01", "business_days_waited": 12, "response_received": False}
 
 
@@ -65,7 +68,7 @@ def incumbent():
                 commit("ur1", outcome="unexplained_reversal", ror=REPLIED, changes=[change("unexplained")]),
                 commit("ur2", actions=[action("inconsistent")]),                       # derived, no outreach -> held
                 commit("held1", outcome="unexplained_reversal",
-                       ror={"sent_date": "2026-12-16", "response_received": False}),    # 2 business days -> held
+                       ror={"sent_date": RECENT_SENT, "response_received": False}),    # sent yesterday -> held on any run date
                 commit("nt1", status="not_yet_tested"),
                 commit("nt2", status="not_yet_tested", outcome="followed_through"),
             ]}
@@ -299,8 +302,8 @@ class Credits(Base):
 
 
 NO_REPLY = None
-RECENT = {"sent_date": "2026-12-16", "response_received": False}      # 2 business days before AS_OF (Fri Dec 18)
-DONE = {"sent_date": "2026-12-11", "response_received": False}        # 5 business days before AS_OF
+RECENT = {"sent_date": RECENT_SENT, "response_received": False}      # sent yesterday: hold still active
+DONE = {"sent_date": "2026-12-11", "response_received": False}        # 5 business days before AS_OF; still elapsed on any later run date
 RESPONDED = {"sent_date": "2026-12-17", "response_received": True, "response_summary": "Reply text."}
 
 
@@ -655,8 +658,8 @@ class SenateBatch2(Base):
 
     def test_twentyfive_people_unique_ids_slugs_and_commitments(self):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
-        people = d["people"]
-        self.assertEqual(len(people), 25)
+        people = d["people"][:25]  # the 25 live WA + Senate Batch 2 entries stay first; later preview batches are appended after them
+        self.assertGreaterEqual(len(d["people"]), 25)
         self.assertEqual([p["id"] for p in people[13:]], list(SENATE_BATCH2))
         ids = [p["id"] for p in people]
         slugs_ = [p["slug"] for p in people]
@@ -697,6 +700,95 @@ class SenateBatch2(Base):
                 for k, n in s["counts"].items():
                     if n > 0:
                         self.assertIn('class="cr-count-btn" data-cr-filter="%s"' % k, h)
+                m = re.search(r'<dl class="cr-counts">(.*?)</dl>', h, re.S)
+                shown = tuple(int(x) for x in re.findall(r'class="cr-count-(?:btn|plain)"[^>]*>\s*(\d+)\s*<', m.group(1)))
+                self.assertEqual(shown, want, path)
+                text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
+                for bad in ('""', "““", "””", '“"', '"”', "“”"):
+                    self.assertNotIn(bad, text, (path, bad))
+                for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
+                    q = html_mod.unescape(q).strip()
+                    self.assertFalse(q[1] in '"“' or q[-2] in '"”', (path, q))
+
+
+SENATE_BATCH3 = {
+    "B001277": ("/official/ct/richard-blumenthal", (5, 0, 0, 0)),
+    "M001169": ("/official/ct/christopher-murphy", (5, 0, 0, 0)),
+    "B001303": ("/official/de/lisa-blunt-rochester", (4, 0, 1, 0)),
+    "C001088": ("/official/de/christopher-a-coons", (5, 0, 0, 0)),
+    "M001244": ("/official/fl/ashley-moody", (5, 0, 0, 0)),
+    "S001217": ("/official/fl/rick-scott", (4, 1, 0, 0)),
+    "O000174": ("/official/ga/jon-ossoff", (4, 0, 1, 0)),
+    "W000790": ("/official/ga/raphael-g-warnock", (4, 0, 1, 0)),
+    "H001042": ("/official/hi/mazie-k-hirono", (5, 0, 0, 0)),
+    "S001194": ("/official/hi/brian-schatz", (3, 0, 2, 0)),
+    "E000295": ("/official/ia/joni-ernst", (5, 0, 0, 0)),
+    "G000386": ("/official/ia/chuck-grassley", (4, 0, 1, 0)),
+}
+
+
+class SenateBatch3(Base):
+    """Preview-only Senate Batch 3: 12 U.S. Senators (CT, DE, FL, GA, HI, IA), appended after the 25 live entries."""
+
+    def test_thirtyseven_people_unique_ids_slugs_and_commitments(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        people = d["people"]
+        self.assertEqual(len(people), 37)
+        self.assertEqual([p["id"] for p in people[25:]], list(SENATE_BATCH3))
+        ids = [p["id"] for p in people]
+        slugs_ = [p["slug"] for p in people]
+        self.assertEqual(len(set(ids)), 37)
+        self.assertEqual(len(set(slugs_)), 37)
+        cids = [c["id"] for p in people for c in p["commitments"]]
+        self.assertEqual(len(cids), 187)
+        self.assertEqual(len(set(cids)), 187)
+        self.assertEqual(sum(len(p["commitments"]) for p in people[25:]), 60)
+        self.assertEqual(d["meta"]["status"], "senate_rollout_live")
+        # The 25 live WA + Senate Batch 2 entries (and meta) are preserved intact and in order.
+        try:
+            import subprocess
+            raw = subprocess.run(["git", "show", "a480137:data/integrity.json"], cwd=ROOT,
+                                 capture_output=True, text=True, timeout=20)
+            live = json.loads(raw.stdout) if raw.returncode == 0 else None
+        except (OSError, subprocess.SubprocessError):
+            live = None
+        if live is not None:
+            self.assertEqual(people[:25], live["people"])
+            self.assertEqual(d["meta"], live["meta"])
+        self.assertEqual([p["id"] for p in people[13:25]], list(SENATE_BATCH2))
+        order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
+        for bid, (path, want) in SENATE_BATCH3.items():
+            with self.subTest(bid):
+                p = next(x for x in people if x["id"] == bid)
+                s = cr.summarize(p, doc=d)
+                self.assertEqual(tuple(s["counts"][k] for k in order), want)
+                self.assertEqual(len(s["items"]), 5)
+
+    def test_all_twelve_senators_render(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        for bid, (path, want) in SENATE_BATCH3.items():
+            with self.subTest(bid):
+                self.assertEqual(FP(bid), path)
+                r = self.c.get(path)
+                self.assertEqual(r.status_code, 200)
+                h = r.get_data(as_text=True)
+                self.assertIn('<link rel="canonical" href="https://weelect.org%s">' % path, h)
+                self.assertIn('id="consistency-record"', h)
+                s = cr.summarize(by_id[bid], doc=d)
+                items = re.findall(r'<details class="bs-details cr-receipt" id="(cr-[^"]+)" data-cr-category="([^"]+)"', h)
+                self.assertEqual(len(items), len(s["items"]))
+                self.assertEqual(len(items), 5)
+                anchors = {a for a, _ in items}
+                self.assertEqual(len(anchors), len(items))
+                perma = re.findall(r'class="cr-permalink" href="#([^"]+)"', h)
+                self.assertEqual(len(perma), 5)
+                self.assertTrue(set(perma) <= anchors, (path, set(perma) - anchors))
+                for k, n in s["counts"].items():
+                    if n > 0:
+                        self.assertIn('class="cr-count-btn" data-cr-filter="%s"' % k, h)
+                    else:
+                        self.assertNotIn('data-cr-filter="%s"' % k, h)
                 m = re.search(r'<dl class="cr-counts">(.*?)</dl>', h, re.S)
                 shown = tuple(int(x) for x in re.findall(r'class="cr-count-(?:btn|plain)"[^>]*>\s*(\d+)\s*<', m.group(1)))
                 self.assertEqual(shown, want, path)
