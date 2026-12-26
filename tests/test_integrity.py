@@ -1088,8 +1088,8 @@ class SenateBatch7(Base):
 
     def test_eightyfive_people_unique_ids_slugs_and_commitments(self):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
-        people = d["people"]
-        self.assertEqual(len(people), 85)
+        people = d["people"][:85]  # the 85 live entries stay first; later preview batches are appended after them
+        self.assertGreaterEqual(len(d["people"]), 85)
         self.assertEqual([p["id"] for p in people[73:]], list(SENATE_BATCH7))
         ids = [p["id"] for p in people]
         slugs_ = [p["slug"] for p in people]
@@ -1123,6 +1123,95 @@ class SenateBatch7(Base):
         d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
         by_id = {p["id"]: p for p in d["people"]}
         for bid, (path, want) in SENATE_BATCH7.items():
+            with self.subTest(bid):
+                self.assertEqual(FP(bid), path)
+                r = self.c.get(path)
+                self.assertEqual(r.status_code, 200)
+                h = r.get_data(as_text=True)
+                self.assertIn('<link rel="canonical" href="https://weelect.org%s">' % path, h)
+                self.assertIn('id="consistency-record"', h)
+                s = cr.summarize(by_id[bid], doc=d)
+                items = re.findall(r'<details class="bs-details cr-receipt" id="(cr-[^"]+)" data-cr-category="([^"]+)"', h)
+                self.assertEqual(len(items), len(s["items"]))
+                self.assertEqual(len(items), 5)
+                anchors = {a for a, _ in items}
+                self.assertEqual(len(anchors), len(items))
+                perma = re.findall(r'class="cr-permalink" href="#([^"]+)"', h)
+                self.assertEqual(len(perma), 5)
+                self.assertTrue(set(perma) <= anchors, (path, set(perma) - anchors))
+                for k, n in s["counts"].items():
+                    if n > 0:
+                        self.assertIn('class="cr-count-btn" data-cr-filter="%s"' % k, h)
+                    else:
+                        self.assertNotIn('data-cr-filter="%s"' % k, h)
+                m = re.search(r'<dl class="cr-counts">(.*?)</dl>', h, re.S)
+                shown = tuple(int(x) for x in re.findall(r'class="cr-count-(?:btn|plain)"[^>]*>\s*(\d+)\s*<', m.group(1)))
+                self.assertEqual(shown, want, path)
+                text = html_mod.unescape(re.sub(r"<[^>]+>", " ", h))
+                for bad in ('""', "\u201c\u201c", "\u201d\u201d", '\u201c"', '"\u201d', "\u201c\u201d"):
+                    self.assertNotIn(bad, text, (path, bad))
+                for q in re.findall(r"<blockquote[^>]*>(.*?)</blockquote>", h, re.S):
+                    q = html_mod.unescape(q).strip()
+                    self.assertFalse(q[1] in '"\u201c' or q[-2] in '"\u201d', (path, q))
+
+
+
+SENATE_BATCH8 = {
+    "M001176": ("/official/or/jeff-merkley", (5, 0, 0, 0)),
+    "W000779": ("/official/or/ron-wyden", (5, 0, 0, 0)),
+    "F000479": ("/official/pa/john-fetterman", (4, 0, 1, 0)),
+    "M001243": ("/official/pa/david-mccormick", (5, 0, 0, 0)),
+    "R000122": ("/official/ri/jack-reed", (5, 0, 0, 0)),
+    "W000802": ("/official/ri/sheldon-whitehouse", (4, 0, 1, 0)),
+    "G000608": ("/official/sc/darline-graham", (5, 0, 0, 0)),
+    "S001184": ("/official/sc/tim-scott", (5, 0, 0, 0)),
+    "R000605": ("/official/sd/mike-rounds", (5, 0, 0, 0)),
+    "T000250": ("/official/sd/john-thune", (5, 0, 0, 0)),
+    "B001243": ("/official/tn/marsha-blackburn", (5, 0, 0, 0)),
+    "H000601": ("/official/tn/bill-hagerty", (5, 0, 0, 0)),
+}
+
+
+class SenateBatch8(Base):
+    """Preview-only Senate Batch 8: 12 U.S. Senators (OR, PA, RI, SC, SD, TN), appended after the 85 live entries."""
+
+    def test_ninetyseven_people_unique_ids_slugs_and_commitments(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        people = d["people"]
+        self.assertEqual(len(people), 97)
+        self.assertEqual([p["id"] for p in people[85:]], list(SENATE_BATCH8))
+        ids = [p["id"] for p in people]
+        slugs_ = [p["slug"] for p in people]
+        self.assertEqual(len(set(ids)), 97)
+        self.assertEqual(len(set(slugs_)), 97)
+        cids = [c["id"] for p in people for c in p["commitments"]]
+        self.assertEqual(len(cids), 487)
+        self.assertEqual(len(set(cids)), 487)
+        self.assertEqual(sum(len(p["commitments"]) for p in people[85:]), 60)
+        self.assertEqual(d["meta"]["status"], "senate_rollout_live")
+        # The 85 live WA + Senate Batch 2-7 entries (and meta) are preserved intact and in order.
+        try:
+            import subprocess
+            raw = subprocess.run(["git", "show", "dfb6ee7:data/integrity.json"], cwd=ROOT,
+                                 capture_output=True, text=True, timeout=20)
+            live = json.loads(raw.stdout) if raw.returncode == 0 else None
+        except (OSError, subprocess.SubprocessError):
+            live = None
+        self.assertIsNotNone(live, "could not read dfb6ee7:data/integrity.json for the preservation check")
+        self.assertEqual(people[:85], live["people"])
+        self.assertEqual(d["meta"], live["meta"])
+        order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
+        for bid, (path, want) in SENATE_BATCH8.items():
+            with self.subTest(bid):
+                p = next(x for x in people if x["id"] == bid)
+                s = cr.summarize(p, doc=d)
+                self.assertEqual(tuple(s["counts"][k] for k in order), want)
+                self.assertEqual(len(s["items"]), 5)
+
+    def test_all_twelve_senators_render(self):
+        d = json.load(open(os.path.join(ROOT, "data", "integrity.json")))
+        by_id = {p["id"]: p for p in d["people"]}
+        for bid, (path, want) in SENATE_BATCH8.items():
             with self.subTest(bid):
                 self.assertEqual(FP(bid), path)
                 r = self.c.get(path)
