@@ -12854,6 +12854,2760 @@
             "position_changes": []
           }
         ]
+      },
+      {
+        "id": "M000133",
+        "id_type": "bioguide",
+        "slug": "edward-j-markey-ma",
+        "name": "Sen. Edward J. Markey",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Massachusetts",
+        "race": "Massachusetts U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.markey.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/edward-markey/M000133"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "markey-em1-reconciliation-safety-net",
+            "topic": "Social safety net, clean energy, and tax reconciliation",
+            "statement_summary": "Markey opposed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2), pledging to fight cuts to Medicaid, nutrition assistance, and clean energy tax incentives paired with tax cuts for high-income earners.",
+            "verbatim_quote": "This was really One Big Ugly Bill to make life harder for working families while making life easier for billionaire CEOs and corporate special interests. ... I won\u2019t stop until we roll back all of the cuts to our social safety net and reverse the billionaire tax cuts.",
+            "date": "2026-07-02",
+            "source_type": "press_release",
+            "source_url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-one-year-since-trump-and-republicans-big-ugly-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "markey-em1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "markey-em2-public-broadcasting-rescissions",
+            "topic": "Public broadcasting and global health appropriations",
+            "statement_summary": "As a member of the Senate Commerce Committee, Markey opposed the Rescissions Act of 2025 (H.R. 4), criticizing efforts to claw back over $9 billion in congressionally appropriated funding for the Corporation for Public Broadcasting and global public health programs.",
+            "verbatim_quote": "In the middle of the night, Republicans once again bent the knee to their wannabe King Donald, rubberstamping his cruel and callous cuts while robbing kids and communities of free, high quality public programming.",
+            "date": "2025-07-17",
+            "source_type": "press_release",
+            "source_url": "https://www.markey.senate.gov/news/press-releases/markey-rips-republicans-for-gutting-public-broadcasting-global-public-health-funding",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "markey-em2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-15",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Nay on the motion to proceed to H.R. 4 (Rescissions Act of 2025), Senate Roll Call 392, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00392.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-17",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Nay on Senate passage of H.R. 4 (Rescissions Act of 2025), Senate Roll Call 411, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "markey-em3-israel-arms-sales",
+            "topic": "Israel offensive arms sales and Middle East diplomacy",
+            "statement_summary": "Markey consistently backed joint resolutions of disapproval blocking offensive arms transfers to Israel throughout the 119th Congress, arguing that military transfers risked prolonging and escalating regional conflict.",
+            "verbatim_quote": "Why would we send American military weapons that could prolong, escalate, or worsen this horrible situation in the Middle East? I say no more. ... There is no military solution to this crisis.",
+            "date": "2026-04-15",
+            "source_type": "press_release",
+            "source_url": "https://www.markey.senate.gov/news/press-releases/sen-markey-statement-on-joint-resolutions-of-disapproval",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "markey-em3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em3-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "markey-em4-iran-war-powers",
+            "topic": "Congressional war powers and Iran hostilities",
+            "statement_summary": "Markey opposed unauthorized U.S. military hostilities in Iran and backed repeated War Powers resolutions directing the removal of U.S. Armed Forces from unauthorized hostilities.",
+            "verbatim_quote": "Congress cannot keep giving a permission slip for Donald Trump and Pete Hegseth to continue this illegal, reckless war in Iran.",
+            "date": "2026-12-11",
+            "source_type": "press_release",
+            "source_url": "https://www.markey.senate.gov/news/press-releases/senator-markey-votes-to-stop-funding-trumps-illegal-unwinnable-iran-war",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "markey-em4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-27",
+                "bill_ref": "S.J.Res. 59",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 59 (Iran War Powers resolution), Senate Roll Call 328, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-04",
+                "bill_ref": "S.J.Res. 104",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 104 (Iran War Powers resolution), Senate Roll Call 46, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00046.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em4-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-23",
+                "bill_ref": "H.Con.Res. 86",
+                "summary": "Voted Yea on H.Con.Res. 86 (directing removal of U.S. Armed Forces from unauthorized hostilities in Iran), Senate Roll Call 184, which passed 50\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "markey-em5-emergency-tariffs",
+            "topic": "Emergency tariffs and small business trade relief",
+            "statement_summary": "As Ranking Member of the Senate Small Business Committee, Markey opposed the administration's use of emergency IEEPA tariffs, arguing they raised costs on small businesses and families and voting to terminate every emergency tariff declaration brought to the Senate floor.",
+            "verbatim_quote": "Trump\u2019s illegal tariff taxes cost small businesses, consumers, and families up to $175 billion. That money must be repaid immediately.",
+            "date": "2026-02-23",
+            "source_type": "press_release",
+            "source_url": "https://www.markey.senate.gov/news/press-releases/markey-wyden-shaheen-and-19-senate-democrats-release-legislation-requiring-refunds-of-trumps-illegal-tariffs",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "markey-em5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency declared to impose duties on imports from Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "markey-em5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-30",
+                "bill_ref": "S.J.Res. 88",
+                "summary": "Voted Yea on S.J.Res. 88 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 600, which passed 51\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "W000817",
+        "id_type": "bioguide",
+        "slug": "elizabeth-warren-ma",
+        "name": "Sen. Elizabeth Warren",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Massachusetts",
+        "race": "Massachusetts U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.warren.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/elizabeth-warren/W000817"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "warren-ew1-road-to-housing",
+            "topic": "Bipartisan housing supply and corporate landlord limits",
+            "statement_summary": "As Ranking Member of the Senate Banking, Housing, and Urban Affairs Committee, Warren co-authored and championed the 21st Century ROAD to Housing Act (H.R. 6644) to expand housing supply, lower costs, and curb institutional investor purchases of single-family homes.",
+            "verbatim_quote": "The 21st Century ROAD to Housing Act will boost housing supply and bring down costs. The package includes the vast majority of the Senate\u2019s unanimously supported ROAD to Housing Act, incorporates bipartisan housing ideas from the House, and takes a good first step to rein in corporate landlords that are squeezing families out of homeownership.",
+            "date": "2026-03-02",
+            "source_type": "press_release",
+            "source_url": "https://www.banking.senate.gov/newsroom/minority/scott-warren-release-21st-century-road-to-housing-act-legislative-package-to-boost-housing-supply-and-bring-down-costs",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "warren-ew1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "warren-ew2-stablecoin-genius-act",
+            "topic": "Stablecoin regulation and financial safeguards",
+            "statement_summary": "Warren opposed the GENIUS Act (S. 1582) on the Senate floor, urging colleagues to vote no until stronger consumer protection, anti-corruption, and national security safeguards were added.",
+            "verbatim_quote": "We don\u2019t have to speculate on what could go wrong if this bill advances without changes. We have already seen it \u2026 the next time Trump is cut into a corrupt deal by a foreign government using his stablecoin \u2026 it is likely that the resulting harm will be traced back to the inadequacies of the GENIUS Act.",
+            "date": "2025-06-11",
+            "source_type": "floor_speech",
+            "source_url": "https://www.banking.senate.gov/newsroom/minority/on-senate-floor-warren-urges-colleagues-to-use-their-leverage-and-vote-no-on-genius-act-until-critical-issues-addressed",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "warren-ew2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-17",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Nay on Senate passage of S. 1582 (GENIUS Act, providing for the regulation of payment stablecoins), Senate Roll Call 318, which passed 68\u201330.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "warren-ew3-reconciliation-healthcare",
+            "topic": "Medicaid protection and tax reconciliation",
+            "statement_summary": "Warren opposed H.R. 1 (One Big Beautiful Bill Act) and S. 2 (FY2026 budget reconciliation), criticizing provisions that reduced health care coverage while extending high-income tax breaks and increasing federal debt.",
+            "verbatim_quote": "They cheered over taking away health care from around 17 million people. They cheered over giving huge tax breaks to a handful of billionaires. They cheered over running up the national debt by another three and a half trillion dollars. You know, this bill is bad. It\u2019s bad economically, it\u2019s bad morally. This bill is just wrong.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.warren.senate.gov/news/press-releases/warren-responds-to-senate-republicans-passing-trump-bill-slams-republicans-for-cheering-over-taking-away-health-care-from-around-17-million-people/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "warren-ew3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "warren-ew4-emergency-tariffs",
+            "topic": "Emergency tariffs and consumer cost relief",
+            "statement_summary": "Warren opposed unilateral emergency tariffs imposed under IEEPA, demanding their termination and voting Yea on every tariff disapproval resolution brought to the Senate floor in 2025.",
+            "verbatim_quote": "Trump promised to lower costs \u2018on Day One,\u2019 but he\u2019s doing the exact opposite: stealing taxpayer dollars with his illegal tariffs, while his war of choice in Iran burns through billions of dollars abroad and drives up prices at home. Donald Trump must immediately terminate his destructive tariffs.",
+            "date": "2026-03-19",
+            "source_type": "press_release",
+            "source_url": "https://www.warren.senate.gov/news/press-releases/warren-schumer-wyden-demand-trump-terminate-illegal-tariffs-deliver-relief-from-iran-wars-higher-costs/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "warren-ew4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency declared to impose duties on imports from Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew4-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-30",
+                "bill_ref": "S.J.Res. 88",
+                "summary": "Voted Yea on S.J.Res. 88 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 600, which passed 51\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "warren-ew5-iran-war-powers",
+            "topic": "Congressional war powers and Iran hostilities",
+            "statement_summary": "Warren stated that only Congress can declare war and called for immediate Senate votes on War Powers resolutions to end unauthorized U.S. military hostilities against Iran, voting Yea on every Iran War Powers resolution.",
+            "verbatim_quote": "Donald Trump\u2019s single-handedly starting another war with Iran is dangerous and illegal. \u2018America first\u2019 doesn\u2019t mean dragging the United States into another forever war built on lies while ignoring the needs of Americans here at home. The Constitution is clear: only Congress can declare war. The Senate must come back in session immediately to vote up or down on a War Powers Resolution.",
+            "date": "2026-02-28",
+            "source_type": "press_release",
+            "source_url": "https://www.warren.senate.gov/newsroom/press-releases/warren-statement-opposing-trumps-war-with-iran",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "warren-ew5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-27",
+                "bill_ref": "S.J.Res. 59",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 59 (Iran War Powers resolution), Senate Roll Call 328, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-04",
+                "bill_ref": "S.J.Res. 104",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 104 (Iran War Powers resolution), Senate Roll Call 46, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00046.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "warren-ew5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-23",
+                "bill_ref": "H.Con.Res. 86",
+                "summary": "Voted Yea on H.Con.Res. 86 (directing removal of U.S. Armed Forces from unauthorized hostilities in Iran), Senate Roll Call 184, which passed 50\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "A000382",
+        "id_type": "bioguide",
+        "slug": "angela-d-alsobrooks-md",
+        "name": "Sen. Angela D. Alsobrooks",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Maryland",
+        "race": "Maryland U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.alsobrooks.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/angela-alsobrooks/A000382"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "alsobrooks-aa1-israel-arms-sales",
+            "topic": "Israel offensive arms sales and Gaza humanitarian crisis",
+            "statement_summary": "Alsobrooks voted Nay on joint resolutions of disapproval blocking offensive arms sales to Israel in April 2025. In July 2025 and April 2026, she shifted to voting Yea to block offensive arms transfers, issuing an official statement affirming Israel's right to self-defense while citing the worsening humanitarian crisis and starvation in Gaza.",
+            "verbatim_quote": "Tonight, as the humanitarian crisis continues to worsen in Gaza, I voted to support two Joint Resolutions of Disapproval to block the sale of arms to Israel. ... Netanyahu and his government must immediately change course. I remain committed to the U.S.-Israel relationship and my belief that the people of Israel have a right to defend themselves.",
+            "date": "2025-07-30",
+            "source_type": "press_release",
+            "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/senator-alsobrooks-votes-to-block-arm-sales-to-israel-and-calls-for-large-scale-expansion-of-humanitarian-aid-in-gaza/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "alsobrooks-aa1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "alsobrooks-aa1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 26",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 26 (disapproving offensive arms sales to Israel), Senate Roll Call 166, which failed 15\u201383.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00166.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "alsobrooks-aa1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "alsobrooks-aa1-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 34",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 34 (disapproving offensive arms sales to Israel), Senate Roll Call 455, which failed 24\u201373.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00455.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "alsobrooks-aa1-a5",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "alsobrooks-aa1-a6",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 138",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 138 (disapproving offensive arms sales to Israel), Senate Roll Call 81, which failed 36\u201363.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00081.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "alsobrooks-aa1-pc1",
+                "prior_position": "Voted Nay on April 3, 2025 on S.J.Res. 33 and S.J.Res. 26 (opposing resolutions to block offensive arms sales to Israel).",
+                "new_position": "Voted Yea on July 30, 2025 (S.J.Res. 41 and S.J.Res. 34) and April 15, 2026 (S.J.Res. 32 and S.J.Res. 138) to disapprove offensive arms transfers to Israel.",
+                "changed_date": "2025-07-30",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "Tonight, as the humanitarian crisis continues to worsen in Gaza, I voted to support two Joint Resolutions of Disapproval to block the sale of arms to Israel. I joined the voices of so many who feel the moral imperative to demand change. To witness the inhumanity of starving children and say nothing is not just a dereliction of duty but of conscience. Netanyahu and his government must immediately change course. I remain committed to the U.S.-Israel relationship and my belief that the people of Israel have a right to defend themselves.",
+                "explanation_date": "2025-07-30",
+                "explanation_source_url": "https://www.alsobrooks.senate.gov/news/press-releases/senator-alsobrooks-votes-to-block-arm-sales-to-israel-and-calls-for-large-scale-expansion-of-humanitarian-aid-in-gaza/",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "alsobrooks-aa2-stablecoin-genius-act",
+            "topic": "Digital asset and stablecoin regulatory framework",
+            "statement_summary": "As a Senate Banking Committee member, Alsobrooks was an original cosponsor and key negotiator of the GENIUS Act (S. 1582), backing federal stablecoin rules alongside state consumer protection and community bank safeguards.",
+            "verbatim_quote": "The GENIUS Act creates clear rules of the road for stablecoins, which can provide quicker and cheaper payment systems for more people and businesses. After cosponsoring the original version of the bill, I negotiated key priorities into the final version that became law, including language preserving state consumer protection laws and language protecting community banks.",
+            "date": "2025-07-18",
+            "source_type": "press_release",
+            "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/senator-alsobrooks-genius-act-becomes-law/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "alsobrooks-aa2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-17",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Yea on Senate passage of S. 1582 (GENIUS Act, providing for the regulation of payment stablecoins), Senate Roll Call 318, which passed 68\u201330.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "alsobrooks-aa3-road-to-housing",
+            "topic": "Housing supply and first-time homeownership",
+            "statement_summary": "Alsobrooks backed the bipartisan 21st Century ROAD to Housing Act (H.R. 6644) to address the housing shortage and expand pathways to homeownership for Maryland families.",
+            "verbatim_quote": "Passing ROAD to Housing is the first step for the generations that come after us to do better than we did, not worse. Homeownership is one of the clearest paths to building wealth. Because of that, I will keep doing everything in my power to make the dream of homeownership a reality for more Marylanders.",
+            "date": "2026-06-22",
+            "source_type": "press_release",
+            "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-votes-to-pass-road-to-housing-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "alsobrooks-aa3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "alsobrooks-aa3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "alsobrooks-aa4-reconciliation-healthcare",
+            "topic": "Health care, SNAP protection, and tax reconciliation",
+            "statement_summary": "Alsobrooks opposed H.R. 1 (One Big Beautiful Bill Act) and S. 2 (FY2026 budget reconciliation), criticizing cuts to health care and food assistance paired with high-income tax breaks.",
+            "verbatim_quote": "Republicans have jammed through a cruel and callous bill that will rip health care and food assistance away from millions of Americans. All so Donald Trump can give massive tax breaks to his billionaire donors. It\u2019s a betrayal of working class Americans who represent the backbone of our country.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-votes-no-on-republicans-callous-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "alsobrooks-aa4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "alsobrooks-aa4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "alsobrooks-aa5-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and Maryland military investments",
+            "statement_summary": "Alsobrooks backed the bipartisan FY2026 NDAA (S. 2296 and final package S. 1071), highlighting $226.6 million in Maryland military construction projects, protections for Greenbury Point, and the transfer of the former Curtis Bay Depot for economic redevelopment.",
+            "verbatim_quote": "While this NDAA bill does not have everything I would have wanted, I am proud of the investment I helped secure for Maryland. The bill authorizes $226.6 million for military construction projects in Maryland \u2013 including $86 million for the Naval Academy.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-statement-on-passage-of-ndaa/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "alsobrooks-aa5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (Senate FY2026 NDAA), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "alsobrooks-aa5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "V000128",
+        "id_type": "bioguide",
+        "slug": "chris-van-hollen-md",
+        "name": "Sen. Chris Van Hollen",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Maryland",
+        "race": "Maryland U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.vanhollen.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/chris-van-hollen/V000128"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "vanhollen-cv1-israel-arms-sales",
+            "topic": "Conditions on offensive arms transfers to Israel",
+            "statement_summary": "Van Hollen consistently backed joint resolutions of disapproval blocking offensive weapons transfers to the Netanyahu government across all three rounds of 119th Congress votes, arguing that U.S. assistance must not come as a blank check.",
+            "verbatim_quote": "U.S. taxpayer-funded assistance should not come in the form of a blank check \u2013 even to our closest partners. We need assurances that U.S. interests, values, and priorities will be respected by foreign governments that receive American support. That principle should apply universally, including to the Netanyahu government.",
+            "date": "2024-11-18",
+            "source_type": "press_release",
+            "source_url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-in-support-of-joint-resolutions-of-disapproval-on-offensive-weapons-transfers-to-netanyahu-government",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "vanhollen-cv1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "vanhollen-cv2-public-broadcasting-foreign-aid",
+            "topic": "Bipartisan appropriations for public broadcasting and foreign assistance",
+            "statement_summary": "Van Hollen opposed the Rescissions Act of 2025 (H.R. 4), criticizing the clawback of previously enacted bipartisan funding for U.S. public broadcasting and international humanitarian aid programs.",
+            "verbatim_quote": "At Donald Trump\u2019s demand, Republicans erased investments that were agreed to on a bipartisan basis and signed into law just months ago \u2013 cutting the resources that provide Americans with critical public safety alerts during emergencies.",
+            "date": "2025-07-17",
+            "source_type": "press_release",
+            "source_url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-on-passage-of-trump-and-republicans-bill-to-gut-american-public-broadcasting-foreign-aid",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "vanhollen-cv2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-15",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Nay on the motion to proceed to H.R. 4 (Rescissions Act of 2025), Senate Roll Call 392, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00392.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-17",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Nay on Senate passage of H.R. 4 (Rescissions Act of 2025), Senate Roll Call 411, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "vanhollen-cv3-reconciliation-healthcare",
+            "topic": "Medicaid, nutrition assistance, and tax reconciliation",
+            "statement_summary": "Van Hollen opposed H.R. 1 (One Big Beautiful Bill Act) and S. 2 (FY2026 budget reconciliation), arguing they cut Medicaid, nutrition assistance, and clean energy jobs to finance tax cuts for high earners.",
+            "verbatim_quote": "While Republicans give the super-rich and mega-corporations huge tax cuts, they are stripping millions of Americans of their Medicaid coverage, driving up health care costs by letting Affordable Care Act tax cuts expire, gutting nutrition assistance for families, eliminating clean energy jobs, and so much more.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-on-passage-of-senate-republicans-big-ugly-betrayal-against-american-families",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "vanhollen-cv3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "vanhollen-cv4-road-to-housing",
+            "topic": "Housing supply and veterans homeownership",
+            "statement_summary": "As a senior member of the Senate Banking Committee, Van Hollen backed the bipartisan 21st Century ROAD to Housing Act (H.R. 6644), securing inclusion of two bipartisan bills expanding awareness and disclosure of VA home loan options for veterans.",
+            "verbatim_quote": "Today, we took an important step forward in tackling our nation\u2019s housing challenges, from increasing the supply of homes to improving access to affordable housing options. Working Americans are too often faced with housing costs they simply cannot afford. This bipartisan package supports both renters and buyers through new programs and critical reforms.",
+            "date": "2026-06-22",
+            "source_type": "press_release",
+            "source_url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-secures-senate-passage-of-bills-to-improve-homebuying-process-for-veterans",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "vanhollen-cv4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "vanhollen-cv5-iran-war-powers",
+            "topic": "Congressional war powers and ending Iran hostilities",
+            "statement_summary": "Van Hollen filed and backed privileged War Powers resolutions to reassert Congress's constitutional role and terminate unauthorized U.S. military hostilities in Iran.",
+            "verbatim_quote": "Trump promised to keep America out of foreign wars and work to bring prices down, but he has done just the opposite by launching an illegal war of choice with Israeli Prime Minister Netanyahu in Iran. ... I urge our Republican colleagues to join us in reining in this lawless president and bringing this war to a permanent end, before he does even more harm.",
+            "date": "2026-04-13",
+            "source_type": "press_release",
+            "source_url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-joins-war-powers-push-to-stop-iran-war",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "vanhollen-cv5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-27",
+                "bill_ref": "S.J.Res. 59",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 59 (Iran War Powers resolution), Senate Roll Call 328, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-04",
+                "bill_ref": "S.J.Res. 104",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 104 (Iran War Powers resolution), Senate Roll Call 46, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00046.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "vanhollen-cv5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-23",
+                "bill_ref": "H.Con.Res. 86",
+                "summary": "Voted Yea on H.Con.Res. 86 (directing removal of U.S. Armed Forces from unauthorized hostilities in Iran), Senate Roll Call 184, which passed 50\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "C001035",
+        "id_type": "bioguide",
+        "slug": "susan-m-collins-me",
+        "name": "Sen. Susan M. Collins",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Maine",
+        "race": "Maine U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.collins.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/susan-collins/C001035"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "collins-sc1-reconciliation-medicaid",
+            "topic": "Tax reconciliation, Medicaid, and rural hospitals (H.R. 1)",
+            "statement_summary": "Collins voted Yea on the motion to proceed to H.R. 1 (One Big Beautiful Bill Act) on June 28, 2025, supporting extension of the 2017 tax cuts and proposing a rural hospital fund, then voted Nay on final passage on July 1, 2025, explaining that the bill's Medicaid reductions and abrupt energy tax credit phase-outs remained too harmful to Maine.",
+            "verbatim_quote": "I strongly support extending the tax relief for families and small businesses. My vote against this bill stems primarily from the harmful impact it will have on Medicaid, affecting low-income families and rural health care providers like our hospitals and nursing homes.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-the-senate-reconciliation-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "collins-sc1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-28",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on the motion to proceed to H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 329, which passed 51\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00329.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate final passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "collins-sc1-pc1",
+                "prior_position": "Voted Yea on June 28, 2025 on the motion to proceed to H.R. 1 (Roll Call 329), backing extension of the 2017 tax relief and advocating for a rural hospital assistance fund.",
+                "new_position": "Voted Nay on July 1, 2025 on Senate final passage of H.R. 1 (Roll Call 372).",
+                "changed_date": "2025-07-01",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "I am pleased that the bill contains a special fund that I proposed to provide some assistance to our rural hospitals, but it is not sufficient to offset the other changes in the Medicaid system. While I continue to support the tax relief I voted for in 2017, I could not support these Medicaid changes and other issues.",
+                "explanation_date": "2025-07-01",
+                "explanation_source_url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-the-senate-reconciliation-bill",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "collins-sc2-iran-war-powers",
+            "topic": "Congressional war powers and Iran hostilities",
+            "statement_summary": "Collins voted Nay on Iran War Powers resolutions in June 2025, March 2026, and April 2026, arguing that passing them during initial operations would send the wrong message to Iran and U.S. troops. Beginning April 30, 2026, she shifted to voting Yea on resolutions to end unauthorized hostilities in Iran, citing the War Powers Act's 60-day deadline and the absence of a defined strategy.",
+            "verbatim_quote": "The Administration has adhered to the provisions of the War Powers Act that require notification to Congress within 48 hours of hostilities commencing, and it has provided numerous classified briefings to Congress. Passing this resolution now would send the wrong message to Iran and to our troops.",
+            "date": "2026-03-04",
+            "source_type": "press_release",
+            "source_url": "https://www.collins.senate.gov/newsroom/03/04/2026/senator-collins-statement-on-iran-war-powers-resolution",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "collins-sc2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-27",
+                "bill_ref": "S.J.Res. 59",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 59 (Iran War Powers resolution), Senate Roll Call 328, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-04",
+                "bill_ref": "S.J.Res. 104",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 104 (Iran War Powers resolution), Senate Roll Call 46, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00046.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc2-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-22",
+                "bill_ref": "S.J.Res. 114",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 114 (Iran War Powers resolution), Senate Roll Call 88, which failed 46\u201351.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00088.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc2-a4",
+                "action_type": "roll_call_vote",
+                "date": "2026-05-13",
+                "bill_ref": "S.J.Res. 163",
+                "summary": "Voted Yea on the statutory motion to discharge S.J.Res. 163 (Iran War Powers resolution), Senate Roll Call 118, which failed 49\u201350.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00118.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "collins-sc2-a5",
+                "action_type": "roll_call_vote",
+                "date": "2026-05-19",
+                "bill_ref": "S.J.Res. 185",
+                "summary": "Voted Yea on the statutory motion to discharge S.J.Res. 185 (Iran War Powers resolution), Senate Roll Call 129, which passed 50\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00129.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "collins-sc2-a6",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-23",
+                "bill_ref": "H.Con.Res. 86",
+                "summary": "Voted Yea on H.Con.Res. 86 (directing removal of U.S. Armed Forces from unauthorized hostilities in Iran), Senate Roll Call 184, which passed 50\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "collins-sc2-pc1",
+                "prior_position": "Voted Nay on June 27, 2025 (S.J.Res. 59), March 4, 2026 (S.J.Res. 104), and April 22, 2026 (S.J.Res. 114), citing administration briefings and arguing that passage would send the wrong message to Iran and U.S. troops.",
+                "new_position": "Voted Yea on May 13, 2026 (S.J.Res. 163), May 19, 2026 (S.J.Res. 185), and June 23, 2026 (H.Con.Res. 86) to terminate unauthorized U.S. hostilities against Iran.",
+                "changed_date": "2026-05-13",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00118.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "As I have said since these hostilities began, the President\u2019s authority as Commander-in-Chief is not without limits. The Constitution gives Congress an essential role in decisions of war and peace, and the War Powers Act establishes a clear 60-day deadline for Congress to either authorize or end U.S. involvement in foreign hostilities. That deadline is not a suggestion; it is a requirement. ... Further military action against Iran must have a clear mission, achievable goals, and a defined strategy for bringing the conflict to a close. I voted to end the continuation of these military hostilities at this time until such a case is made.",
+                "explanation_date": "2026-04-30",
+                "explanation_source_url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-her-vote-to-end-hostilities-in-iran-ahead-of-60-day-deadline",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "collins-sc3-emergency-tariffs",
+            "topic": "Emergency tariffs on Canada and global imports",
+            "statement_summary": "Collins spoke on the Senate floor opposing emergency IEEPA tariffs on Canadian goods, citing Maine's economic integration with Canada, and voted Yea on all five 2025 tariff disapproval resolutions.",
+            "verbatim_quote": "Mr. President, I rise today in support of the resolution introduced by my colleague from Virginia, Senator Kaine, to overturn the emergency declaration for the northern border that is being used to impose tariffs on goods imported from Canada. Mr. President, the Maine economy is integrated with Canada, our most important trading partner.",
+            "date": "2025-04-02",
+            "source_type": "floor_speech",
+            "source_url": "https://www.collins.senate.gov/newsroom/from-the-senate-floor-senator-collins-opposes-emergency-tariffs-on-canadian-goods",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "collins-sc3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency declared to impose duties on imports from Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc3-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-29",
+                "bill_ref": "S.J.Res. 77",
+                "summary": "Voted Yea on S.J.Res. 77 (terminating the national emergency declared to impose duties on imports from Canada), Senate Roll Call 598, which passed 50\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc3-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-30",
+                "bill_ref": "S.J.Res. 88",
+                "summary": "Voted Yea on S.J.Res. 88 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 600, which passed 51\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "collins-sc4-bipartisan-appropriations",
+            "topic": "Bipartisan full-year FY2026 appropriations",
+            "statement_summary": "As Chair of the Senate Appropriations Committee, Collins led and voted for bipartisan full-year FY2026 appropriations packages to reopen government and fund federal agencies through regular order.",
+            "verbatim_quote": "When this package is signed into law, in addition to the previously passed bills, we will have funded 96 percent of all of government. This marks an important milestone and shows that Congress can work together in a bipartisan manner to carry out our Article I responsibilities and deliver results for the people we are honored to represent.",
+            "date": "2026-01-30",
+            "source_type": "press_release",
+            "source_url": "https://www.collins.senate.gov/newsroom/senator-collins-statement-on-senate-passage-of-five-bill-fy26-funding-package",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "collins-sc4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-08-01",
+                "bill_ref": "H.R. 3944",
+                "summary": "Voted Yea on Senate passage of H.R. 3944 (FY2026 Military Construction, Veterans Affairs, and Agriculture Appropriations), Senate Roll Call 480, which passed 87\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00480.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-15",
+                "bill_ref": "H.R. 6938",
+                "summary": "Voted Yea on Senate passage of H.R. 6938 (FY2026 consolidated appropriations minibus), Senate Roll Call 11, which passed 82\u201315.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "collins-sc4-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148 (FY2026 further consolidated appropriations package), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "collins-sc5-farm-bill-seafood",
+            "topic": "Five-year Farm Bill and Maine seafood industry",
+            "statement_summary": "Collins championed and voted for the five-year Farm, Food, and National Security Act of 2026 (H.R. 11270), securing codification of the USDA Office of Wild and Farmed Seafood to expand federal program access for Maine fishermen and aquaculture producers.",
+            "verbatim_quote": "Fishing is the very foundation of Maine\u2019s heritage. ... By codifying this office into law, we have ensured that our fishermen continue to be recognized as farmers of the sea.",
+            "date": "2026-12-23",
+            "source_type": "press_release",
+            "source_url": "https://www.collins.senate.gov/newsroom/signed-into-law-farm-bill-codifying-usda-office-of-seafood-championed-by-senator-collins",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "collins-sc5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "K000383",
+        "id_type": "bioguide",
+        "slug": "angus-s-king-jr-me",
+        "name": "Sen. Angus S. King, Jr.",
+        "party": "Independent",
+        "office": "U.S. Senator",
+        "where": "Maine",
+        "race": "Maine U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.king.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/angus-king/K000383"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "king-ak1-shutdown-funding",
+            "topic": "Government funding, ACA tax credits, and ending the 40-day shutdown (H.R. 5371)",
+            "statement_summary": "King initially voted Nay on the House continuing resolution (H.R. 5371) on September 19, 2025 while pressing for an extension of expiring ACA premium tax credits. In November 2025, he shifted to voting Yea on cloture and final passage of the amended H.R. 5371 shutdown-ending package, issuing a statement explaining that nearly seven weeks of shutdown had failed to secure an ACA extension while causing severe harm to federal workers and SNAP/LIHEAP recipients.",
+            "verbatim_quote": "The imminent expiration of the tax credits which make health insurance affordable for millions (including tens of thousands in Maine) is a totally avoidable crisis. ... That\u2019s why I have been working intensely with Senators on both sides of the aisle to find a solution to this problem while at the same time trying get us out of the current increasingly dangerous government shutdown, so far without success.",
+            "date": "2025-10-08",
+            "source_type": "press_release",
+            "source_url": "https://www.king.senate.gov/newsroom/press-releases/king-shares-updated-thoughts-on-the-ongoing-federal-government-shutdown",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "king-ak1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-09-19",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Nay on Senate passage of H.R. 5371 (House continuing resolution), Senate Roll Call 528, which failed 44\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00528.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-04",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on cloture on the motion to proceed to H.R. 5371, Senate Roll Call 603, which failed 54\u201344.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00603.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "king-ak1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-09",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on cloture on the motion to proceed to H.R. 5371 (amended shutdown-ending package), Senate Roll Call 610, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "king-ak1-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended (CR plus three-bill minibus ending the 40-day shutdown), Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "king-ak1-pc1",
+                "prior_position": "Voted Nay on September 19, 2025 on H.R. 5371 (Roll Call 528), holding out for an extension of expiring ACA premium tax credits.",
+                "new_position": "Voted Yea on cloture (November 4 and November 9, 2025) and final passage (November 10, 2025, Roll Call 618) of H.R. 5371 to end the 40-day federal government shutdown.",
+                "changed_date": "2025-11-04",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "So, the question before us, before those of us here, who decided to vote yes tonight, the question was, does the shutdown further the goal of achieving some needed support for the extension of the tax credits? Our judgment was that it will not produce that result. And the evidence for that is almost seven weeks of fruitless attempts to make that happen. ... What there is evidence of is the harm that the shutdown is doing to the country. What it's doing to millions of federal workers, but also what is doing to tens of millions of recipients of SNAP benefits. ... So, I believe that we are closer tonight to a vote on the ACA tax credits than we were this morning.",
+                "explanation_date": "2025-11-09",
+                "explanation_source_url": "https://www.king.senate.gov/newsroom/press-releases/king-vote-toward-ending-shutdown-is-the-opening-of-an-opportunity",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "king-ak2-israel-arms-sales",
+            "topic": "Israel offensive arms sales and Gaza humanitarian crisis",
+            "statement_summary": "King voted Nay on April 3, 2025 on joint resolutions blocking arms sales to Israel, explaining that active hostage negotiations made the timing counterproductive. On July 28, 2025, he issued a statement severing support for the Netanyahu government over the unfolding Gaza famine, and then voted Yea on July 30, 2025 and April 15, 2026 to disapprove offensive arms transfers.",
+            "verbatim_quote": "While I have been sharply critical of Israel\u2019s bombing campaign in Gaza, and, in fact, voted in favor Senator Sanders\u2019 prior resolution which would have restricted the supply of offensive weapons, I could not do so today. ... At this moment, active negotiations are underway in the region and my judgement was that the resolutions, if passed, could and probably would derail those critical discussions.",
+            "date": "2025-04-03",
+            "source_type": "press_release",
+            "source_url": "https://www.king.senate.gov/newsroom/press-releases/king-statement-on-vote-against-blocking-weapons-sales-to-israel",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "king-ak2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 26",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 26 (disapproving offensive arms sales to Israel), Senate Roll Call 166, which failed 15\u201383.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00166.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak2-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "king-ak2-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 34",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 34 (disapproving offensive arms sales to Israel), Senate Roll Call 455, which failed 24\u201373.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00455.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "king-ak2-a5",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "king-ak2-a6",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 138",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 138 (disapproving offensive arms sales to Israel), Senate Roll Call 81, which failed 36\u201363.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00081.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "king-ak2-pc1",
+                "prior_position": "Voted Nay on April 3, 2025 on S.J.Res. 33 and S.J.Res. 26, citing active regional hostage negotiations that he judged could be derailed by passage.",
+                "new_position": "Voted Yea on July 30, 2025 (S.J.Res. 41 and S.J.Res. 34) and April 15, 2026 (S.J.Res. 32 and S.J.Res. 138) to disapprove offensive arms sales to Israel.",
+                "changed_date": "2025-07-30",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "I cannot defend the indefensible. Israel\u2019s actions in the conduct of the war in Gaza, especially its failure to address the unimaginable humanitarian crisis now unfolding, is an affront to human decency. What appears to be a deliberately-induced famine among a civilian population\u2014including tens of thousands of starving children\u2014can never be an acceptable military strategy.",
+                "explanation_date": "2025-07-28",
+                "explanation_source_url": "https://www.king.senate.gov/newsroom/press-releases/king-releases-statement-amid-growing-nutrition-crisis-in-gaza",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "king-ak3-emergency-tariffs",
+            "topic": "Constitutional trade authority and emergency tariffs",
+            "statement_summary": "King opposed unilateral emergency tariffs imposed under IEEPA, citing Congress's Article I authority to regulate foreign commerce and voting Yea on all five 2025 tariff disapproval resolutions.",
+            "verbatim_quote": "Today\u2019s Supreme Court ruling striking down the Trump White House\u2019s tariff policies is a civics lesson for both the President and the Congress, and boils down to three core truths of our American experiment in self-government and the people\u2019s rule: 1. The United States is a constitutional republic, and in Article 1, Section 8, Clause 3 of our Constitution it clearly states that: [The Congress shall have Power . . . ] to regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes.",
+            "date": "2026-02-20",
+            "source_type": "press_release",
+            "source_url": "https://www.king.senate.gov/newsroom/press-releases/senator-king-scotus-decision-deeming-tariffs-unconstitutional-is-definition-of-checks-and-balances",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "king-ak3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency declared to impose duties on imports from Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak3-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-30",
+                "bill_ref": "S.J.Res. 88",
+                "summary": "Voted Yea on S.J.Res. 88 (terminating the national emergency declared to impose global tariffs), Senate Roll Call 600, which passed 51\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "king-ak4-reconciliation-medicaid-snap",
+            "topic": "State budgets, Medicaid, and SNAP in reconciliation",
+            "statement_summary": "Leading a group of former state governors in the Senate, King warned that the reconciliation package would shift billions in Medicaid and SNAP costs onto states and threaten rural hospitals, and he voted Nay on both H.R. 1 and S. 2.",
+            "verbatim_quote": "We have significant concerns about how this bill passes incredible burdens onto state budgets in order to finance tax cuts that disproportionately benefit ultra-wealthy taxpayers and ultimately reduce long-term economic growth.",
+            "date": "2025-06-23",
+            "source_type": "press_release",
+            "source_url": "https://www.king.senate.gov/newsroom/press-releases/former-governors-in-senate-gop-reconciliation-bill-will-slash-medicaid-services-snap",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "king-ak4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "king-ak5-fy2026-ndaa",
+            "topic": "Bipartisan FY2026 National Defense Authorization Act",
+            "statement_summary": "As a member of the Senate Armed Services and Intelligence Committees, King backed the bipartisan FY2026 NDAA (S. 2296 and final package S. 1071) to support servicemembers, Department of Defense oversight, and Maine's defense industrial base.",
+            "verbatim_quote": "There are many important provisions in this legislation \u2013 including support for troops and their families, investment in Maine research, and needed oversight of the Department of Defense. All told, this year\u2019s defense bill will make our country safer, strengthen our economy, and support the men and women who fight for our freedoms.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.king.senate.gov/newsroom/press-releases/king-backed-legislation-strengthening-national-security-and-maine-economy-signed-into-law",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "king-ak5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (Senate FY2026 NDAA), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "king-ak5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "P000595",
+        "id_type": "bioguide",
+        "slug": "gary-c-peters-mi",
+        "name": "Sen. Gary C. Peters",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Michigan",
+        "race": "Michigan U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.peters.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/gary-peters/P000595"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "peters-gp1-hr1968-continuing-resolution",
+            "topic": "March 2025 continuing resolution (H.R. 1968) cloture and final passage",
+            "statement_summary": "Peters voted Yea on cloture on H.R. 1968 (Full-Year Continuing Appropriations and Extensions Act, 2025) to prevent a government shutdown, then voted Nay on final passage hours later. He issued an official statement explaining why he advanced the bill to keep federal agencies open while opposing the underlying legislation.",
+            "verbatim_quote": "This is a difficult choice, but with the deadline quickly approaching, I believe Congress must do its most basic job to keep the lights on. I voted to move this process forward and give the Senate a chance to take a vote so that agencies remain open and providing services, independent watchdogs can stay on the job, and Democrats can keep fighting in both Congress and in the courts to stop Republican tax cuts for billionaires and President Trump\u2019s harmful agenda.",
+            "date": "2025-03-14",
+            "source_type": "press_release",
+            "source_url": "https://www.peters.senate.gov/newsroom/press-releases/peters-statement-on-vote-to-prevent-government-shutdown",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "peters-gp1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "H.R. 1968",
+                "summary": "Voted Yea on the motion to invoke cloture on H.R. 1968 (Full-Year Continuing Appropriations and Extensions Act, 2025), Senate Roll Call 128, which passed 62\u201338.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00128.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "peters-gp1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "H.R. 1968",
+                "summary": "Voted Nay on Senate passage of H.R. 1968 (Full-Year Continuing Appropriations and Extensions Act, 2025), Senate Roll Call 133, which passed 54\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00133.xml",
+                "archive_url": null,
+                "alignment": "contradicts"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "peters-gp1-pc1",
+                "prior_position": "Voted Yea on March 14, 2025 to invoke cloture and advance H.R. 1968 (Roll Call 128), clearing the 60-vote threshold to prevent a government shutdown.",
+                "new_position": "Voted Nay on March 14, 2025 on final Senate passage of H.R. 1968 (Roll Call 133).",
+                "changed_date": "2025-03-14",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00133.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "A government shutdown would give President Trump, Elon Musk, and Office of Management and Budget Director Russ Vought unchecked power to continue their illegal campaign of dismantling agencies that provide services Americans need. ... This is a difficult choice, but with the deadline quickly approaching, I believe Congress must do its most basic job to keep the lights on. I voted to move this process forward and give the Senate a chance to take a vote so that agencies remain open and providing services, independent watchdogs can stay on the job, and Democrats can keep fighting in both Congress and in the courts to stop Republican tax cuts for billionaires and President Trump\u2019s harmful agenda.",
+                "explanation_date": "2025-03-14",
+                "explanation_source_url": "https://www.peters.senate.gov/newsroom/press-releases/peters-statement-on-vote-to-prevent-government-shutdown",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "peters-gp2-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and Michigan defense installations",
+            "statement_summary": "Peters supported the FY2026 National Defense Authorization Act to fund upgrades at Selfridge Air National Guard Base, address PFAS contamination at military installations, and support Michigan\u2019s defense sector.",
+            "verbatim_quote": "This bill makes investments that will ensure Michigan is positioned to continue leading the way in keeping our nation safe and secure. I\u2019m proud to have secured provisions in this bill that will support transformational upgrades at Selfridge Air National Guard Base to prepare for its new missions, make progress to clean up PFAS contamination at our military bases, and support Michigan\u2019s defense sector, which is working to develop innovative technologies that protect American servicemembers around the globe.",
+            "date": "2025-12-23",
+            "source_type": "press_release",
+            "source_url": "https://www.peters.senate.gov/newsroom/press-releases/signed-into-law-national-defense-bill-with-provisions-secured-by-peters-to-strengthen-michigans-defense-footprint",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "peters-gp2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "peters-gp2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on final Senate passage of S. 1071 (FY2026 National Defense Authorization Act conference agreement), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "peters-gp3-tariff-disapproval",
+            "topic": "Emergency tariff authority and Michigan manufacturing",
+            "statement_summary": "Peters opposed broad, sweeping tariffs imposed without congressional oversight or transparency, citing harm to Michigan workers, consumers, manufacturers, and small businesses, and voted to terminate five 2025 IEEPA tariff declarations.",
+            "verbatim_quote": "Tariffs, when used in a targeted way against our adversaries like China, can be a helpful tool to advance U.S. economic and national security interests. But Michigan workers, consumers, manufacturers, and small businesses deserve transparency and clarity when the government imposes sweeping, chaotic tariffs that could significantly impact their lives and livelihoods.",
+            "date": "2026-05-22",
+            "source_type": "press_release",
+            "source_url": "https://www.peters.senate.gov/newsroom/press-releases/peters-introduces-bipartisan-bill-to-strengthen-transparency-of-trump-tariffs-for-michigan-businesses-and-consumers",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "peters-gp3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "peters-gp3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency used to impose global reciprocal tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "peters-gp3-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-29",
+                "bill_ref": "S.J.Res. 77",
+                "summary": "Voted Yea on S.J.Res. 77 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 598, which passed 50\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "peters-gp4-road-to-housing",
+            "topic": "Housing supply and affordability (21st Century ROAD to Housing Act)",
+            "statement_summary": "Peters backed the bipartisan 21st Century ROAD to Housing Act to bolster federal housing investments, remove regulatory barriers, and increase housing supply in Michigan.",
+            "verbatim_quote": "Michiganders are experiencing a housing affordability crisis, and for too long, the federal government has stayed on the sidelines. After decades of inaction, I\u2019m proud to have helped pass this bipartisan bill that bolsters federal housing investments and removes regulatory hurdles to help lower housing costs for Michiganders.",
+            "date": "2026-06-23",
+            "source_type": "press_release",
+            "source_url": "https://www.peters.senate.gov/newsroom/press-releases/peters-helps-senate-pass-bipartisan-bill-to-lower-housing-costs",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "peters-gp4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "peters-gp4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "peters-gp5-2026-farm-bill",
+            "topic": "2026 Farm Bill and Michigan agriculture",
+            "statement_summary": "Peters supported the bipartisan five-year Farm, Food, and National Security Act of 2026 to provide certainty for Michigan farmers, invest in rural communities, and delay SNAP cuts.",
+            "verbatim_quote": "Passing this Farm Bill is long overdue. It provides much-needed certainty and updates for Michigan farmers and growers and invests in our rural communities who have been hit particularly hard by Trump\u2019s reckless tariffs and war with Iran. I\u2019m also glad it delays Trump\u2019s drastic SNAP cuts from going into effect, helping to make sure Michigan families can afford groceries and put food on the table.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.peters.senate.gov/newsroom/press-releases/peters-helps-senate-pass-bipartisan-farm-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "peters-gp5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (4 followed through, 1 explained change). No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "id": "S001208",
+        "id_type": "bioguide",
+        "slug": "elissa-slotkin-mi",
+        "name": "Sen. Elissa Slotkin",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Michigan",
+        "race": "Michigan U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.slotkin.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/elissa-slotkin/S001208"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "slotkin-es1-israel-arms-sales",
+            "topic": "Israel offensive arms sales and Gaza humanitarian conditions",
+            "statement_summary": "Slotkin voted Nay in April 2025 on joint resolutions disapproving offensive arms sales to Israel, noting she generally considered disapproval votes a poor foreign-policy tool. After missing the July 30, 2025 votes, she announced on July 31, 2025 that she would have voted Yea due to humanitarian conditions in Gaza, and then voted Yea in April 2026 to block offensive weapons transfers while continuing to back defensive systems such as Iron Dome.",
+            "verbatim_quote": "In general, I think these Disapproval votes are a bad way to do foreign policy. The Executive Branch, whether run by Democrats or now Republicans, has the responsibility to set U.S. foreign policy, and to lead negotiations with both allies and adversaries. But it appears today that the Netanyahu government thinks that there are no limits to what they can do while still receiving U.S. support. And so I believe a message has to be sent.",
+            "date": "2025-07-31",
+            "source_type": "press_release",
+            "source_url": "https://www.slotkin.senate.gov/2025/07/31/slotkin-statement-on-senate-votes-to-block-arms-sales-to-israel/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "slotkin-es1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "slotkin-es1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 26",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 26 (disapproving offensive arms sales to Israel), Senate Roll Call 166, which failed 15\u201383.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00166.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "slotkin-es1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "contradicts"
+              },
+              {
+                "id": "slotkin-es1-a4",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 138",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 138 (disapproving offensive arms sales to Israel), Senate Roll Call 81, which failed 36\u201363.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00081.xml",
+                "archive_url": null,
+                "alignment": "contradicts"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "slotkin-es1-pc1",
+                "prior_position": "Voted Nay on April 3, 2025 on S.J.Res. 33 and S.J.Res. 26 disapproving offensive arms sales to Israel, reflecting her general view that disapproval resolutions are a poor way to conduct foreign policy.",
+                "new_position": "Announced on July 31, 2025 she would have voted Yea on the July 30 disapproval resolutions and voted Yea on April 15, 2026 on S.J.Res. 32 and S.J.Res. 138 to block offensive weapons transfers to Israel.",
+                "changed_date": "2026-04-15",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "Today, I voted to block the provision of U.S. military assistance to Israel: 1,000-pound so-called \u2018dumb\u2019 bombs and military bulldozers. In the future, I will continue to assess U.S.-funded offensive weapons to Israel on a case-by-case basis, and I will continue to support sending Israel much-needed defensive weapons, like Iron Dome. ... My entire life, I have been \u2014 and continue to be \u2014 a strong supporter of a Jewish and democratic State of Israel. ... But being pro-Israel today is not about simply supporting the political or military agenda of Prime Minister Netanyahu, just like being pro-American should not be equated with loyalty to President Trump.",
+                "explanation_date": "2026-04-15",
+                "explanation_source_url": "https://www.slotkin.senate.gov/2026/04/15/slotkin-statement-on-vote-to-block-offensive-weapons-transfers-to-israel/",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "slotkin-es2-laken-riley-act",
+            "topic": "Border security and immigration enforcement (Laken Riley Act)",
+            "statement_summary": "Slotkin announced on January 8, 2025 that she planned to vote for the Laken Riley Act in the Senate just as she had in the House, citing Michiganders\u2019 demand for action to secure the southern border.",
+            "verbatim_quote": "I plan to vote for the Laken Riley Act, just as I did last year in the House. Like many bills, this one isn\u2019t perfect, and I\u2019m hopeful there will be an amendment process. ... Michiganders have spoken loudly and clearly that they want action to secure our southern border. We must get past petty partisanship that continues to dominate the immigration debate.",
+            "date": "2025-01-08",
+            "source_type": "press_release",
+            "source_url": "https://www.slotkin.senate.gov/2025/01/08/senator-slotkin-statement-on-laken-riley-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "slotkin-es2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "slotkin-es3-genius-act-stablecoins",
+            "topic": "Stablecoin regulation and consumer protections (GENIUS Act)",
+            "statement_summary": "Slotkin supported the bipartisan GENIUS Act to create the first federal regulatory guardrails, disclosure rules, and consumer protections for stablecoins.",
+            "verbatim_quote": "Today, I voted in favor of the GENIUS Act, a bipartisan bill that sets up the first American guardrails and consumer protections for stablecoins, a type of cryptocurrency, and ensures that the U.S. continues to lead the world on the issue. ... There is currently no framework to regulate stablecoins in federal law. This bill lays down the first guardrails to do just that, and like we do for every other industry in America, those guardrails can and should be updated over time.",
+            "date": "2025-06-18",
+            "source_type": "press_release",
+            "source_url": "https://www.slotkin.senate.gov/2025/06/18/slotkin-statement-on-voting-in-favor-of-bipartisan-bill-establishing-regulatory-framework-on-stablecoins/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "slotkin-es3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-17",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Yea on Senate passage of S. 1582 (GENIUS Act), Senate Roll Call 318, which passed 68\u201330.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "slotkin-es4-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and Michigan defense manufacturing",
+            "statement_summary": "Slotkin backed the bipartisan FY2026 National Defense Authorization Act to raise troop pay, fund Selfridge Air National Guard Base and Camp Grayling, and expand Michigan\u2019s defense manufacturing base.",
+            "verbatim_quote": "As we rolled up our sleeves to finish this year\u2019s bipartisan Pentagon budget, my goal was to strengthen our national security, support our troops through things like a much-needed pay raise, and to reinforce Michigan\u2019s central role in America\u2019s defense manufacturing.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.slotkin.senate.gov/2025/12/17/slotkin-secures-30-wins-in-fy26-pentagon-budget-focusing-on-new-missions-new-tech-and-new-jobs-for-michigan/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "slotkin-es4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "slotkin-es4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on final Senate passage of S. 1071 (FY2026 National Defense Authorization Act conference agreement), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "slotkin-es5-2026-farm-bill",
+            "topic": "2026 Farm Bill, year-round E15, and SNAP cost-shift delay",
+            "statement_summary": "Slotkin supported the bipartisan 2026 Farm Bill after securing 30 provisions for Michigan farmers and families, including year-round E15 sales and a two-year SNAP cost-shift delay.",
+            "verbatim_quote": "No one knows better than me how much our farmers and producers in Michigan need a new farm bill. We needed to get the 2026 Farm Bill right for Michigan farmers and Michigan families, and I am proud to have secured 30 provisions helping farmers and families. This bill delays harmful cuts to food assistance that save the state of Michigan over $600 million that would have fallen on the backs of taxpayers. Critically, it also opens new markets for our farmers by allowing for the year-round sale of E15, something I have aggressively championed as a member of the Senate Agriculture Committee.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.slotkin.senate.gov/2026/12/18/slotkin-helps-secure-several-wins-for-michigan-farmers-and-families-in-the-2026-farm-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "slotkin-es5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (4 followed through, 1 explained change). Senate term began January 3, 2025. No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "id": "K000367",
+        "id_type": "bioguide",
+        "slug": "amy-klobuchar-mn",
+        "name": "Sen. Amy Klobuchar",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Minnesota",
+        "race": "Minnesota U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.klobuchar.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/amy-klobuchar/K000367"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "klobuchar-ak1-2026-farm-bill",
+            "topic": "Bipartisan 2026 Farm Bill and rural certainty",
+            "statement_summary": "As Ranking Member of the Senate Agriculture Committee, Klobuchar co-negotiated and backed the bipartisan five-year Farm Bill delivering year-round E15, voluntary conservation funding, and a two-year SNAP cost-shift agreement.",
+            "verbatim_quote": "Today, the Senate delivered the first bipartisan Farm Bill in eight years that builds new markets for farmers, protects voluntary conservation programs, delivers year-round E15, and invests in rural communities. By securing a two-year agreement to address the SNAP cost-shift to states, local property taxpayers will save over $10 billion. At a time when farmers have been harmed by trade uncertainty and high input costs, a five year farm bill provides much-needed certainty for Minnesota farmers, ranchers, rural communities, and families.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.klobuchar.senate.gov/public/index.cfm/2026/12/klobuchar-boozman-applaud-senate-passage-of-the-farm-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "klobuchar-ak1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "klobuchar-ak2-road-to-housing",
+            "topic": "Housing supply and affordability (21st Century ROAD to Housing Act)",
+            "statement_summary": "Klobuchar supported the bipartisan 21st Century ROAD to Housing Act to expand housing supply, curb institutional purchases of single-family homes, and give local governments zoning flexibility.",
+            "verbatim_quote": "Democrats and Republicans came together to make it easier to afford a home. The 21st Century ROAD to Housing Act will help build more homes, including in rural communities, and stop private companies from buying up homes and raising the price of housing. We need to drive down costs for renters and homeowners, and this legislation will do just that.",
+            "date": "2026-06-22",
+            "source_type": "press_release",
+            "source_url": "https://www.klobuchar.senate.gov/public/index.cfm/2026/6/klobuchar-statement-on-bipartisan-21st-century-road-to-housing-act",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "klobuchar-ak2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "klobuchar-ak2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "klobuchar-ak3-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and servicemember support",
+            "statement_summary": "Klobuchar supported the FY2026 National Defense Authorization Act, which incorporated five of her bipartisan bills supporting servicemembers, first responders, and abducted Ukrainian children.",
+            "verbatim_quote": "Every day, our servicemembers, law enforcement officers, and first responders put their lives on the line to protect their neighbors. These provisions will strengthen the National Defense Authorization Act and do right by those who sacrifice so much for our security.",
+            "date": "2025-10-09",
+            "source_type": "press_release",
+            "source_url": "https://www.klobuchar.senate.gov/public/index.cfm/news-releases?ID=CCCD26C3-6FDE-446D-94C8-83420377A9B4",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "klobuchar-ak3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "klobuchar-ak3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on final Senate passage of S. 1071 (FY2026 National Defense Authorization Act conference agreement), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "klobuchar-ak4-canada-tariffs-repeal",
+            "topic": "Repealing emergency tariffs on Canada",
+            "statement_summary": "Klobuchar co-led bipartisan Senate legislation to terminate emergency IEEPA tariffs on Canada, Minnesota\u2019s top trading partner, and voted Yea on both 2025 Canada tariff disapproval resolutions.",
+            "verbatim_quote": "Congress has sent this Administration a clear, bipartisan message: they cannot continue to abuse their power to wage a trade war against one of our strongest allies. Canada is Minnesota\u2019s top trading partner, but these chaotic tariffs are jeopardizing that relationship\u2014and increasing costs for Minnesota families. We can\u2019t afford to keep raising costs, hurting businesses, and eliminating jobs by attacking our neighbor and ally.",
+            "date": "2026-02-11",
+            "source_type": "press_release",
+            "source_url": "https://www.klobuchar.senate.gov/public/index.cfm/2026/2/klobuchar-statement-on-effort-to-repeal-canadian-tariffs",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "klobuchar-ak4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "klobuchar-ak4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-29",
+                "bill_ref": "S.J.Res. 77",
+                "summary": "Voted Yea on S.J.Res. 77 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 598, which passed 50\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "klobuchar-ak5-iran-war-powers",
+            "topic": "Congressional war powers and U.S. military hostilities with Iran",
+            "statement_summary": "Klobuchar stated on February 28, 2026 that U.S. military strikes in Iran lacked required congressional authorization under the Constitution, and voted Yea on five subsequent 2026 Iran War Powers resolutions.",
+            "verbatim_quote": "The President\u2013with no authorization from Congress\u2014has gone to war with Iran. Under the U.S. Constitution it is Congress \u2013 and not the President \u2013who has the power to declare war. ... This military campaign, however, puts American troops at serious risk and has begun without a clear justification of any imminent need for war. Such a consequential decision requires debate and authorization from Congress. This war has not been justified to the American people.",
+            "date": "2026-02-28",
+            "source_type": "press_release",
+            "source_url": "https://www.klobuchar.senate.gov/public/index.cfm/2026/2/klobuchar-statement-on-military-strikes-in-iran",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "klobuchar-ak5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-04",
+                "bill_ref": "S.J.Res. 104",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 104 (Iran War Powers resolution), Senate Roll Call 46, which failed 47\u201353.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00046.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "klobuchar-ak5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-05-19",
+                "bill_ref": "S.J.Res. 185",
+                "summary": "Voted Yea on the statutory motion to discharge S.J.Res. 185 (Iran War Powers resolution), Senate Roll Call 129, which passed 50\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00129.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "klobuchar-ak5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-23",
+                "bill_ref": "H.Con.Res. 86",
+                "summary": "Voted Yea on H.Con.Res. 86 (directing removal of U.S. Armed Forces from unauthorized hostilities in Iran), Senate Roll Call 184, which passed 50\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (5 followed through). No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "id": "S001203",
+        "id_type": "bioguide",
+        "slug": "tina-smith-mn",
+        "name": "Sen. Tina Smith",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "Minnesota",
+        "race": "Minnesota U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.smith.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/tina-smith/S001203"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "smith-ts1-hr1-reconciliation",
+            "topic": "Health care coverage and FY2025 budget reconciliation (H.R. 1)",
+            "statement_summary": "Smith opposed the Republican budget reconciliation bill (H.R. 1), citing projected health-coverage losses in Minnesota, rural hospital closures, and federal debt increases.",
+            "verbatim_quote": "What Republicans did here is simple: they voted to kick 16 million people off health insurance while giving massive tax breaks to billionaires and corporations, and managed to still raise the debt by a staggering $5 trillion. In Minnesota alone, nearly 200,000 people will lose their health insurance. Rural hospitals will be forced to close. Planned Parenthood will lose its funding and have to shutter clinics.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.smith.senate.gov/u-s-senator-tina-smith-on-senate-passage-of-republicans-disastrous-big-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "smith-ts1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act), Senate Roll Call 372, which passed 50\u201350 with Vice President Vance breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "smith-ts2-tariff-disapproval",
+            "topic": "Emergency tariff authority and blanket tariffs",
+            "statement_summary": "Smith opposed sweeping emergency tariffs as an abuse of presidential authority that raised costs for Minnesota families and small businesses, and voted Yea on all five 2025 IEEPA tariff disapproval resolutions.",
+            "verbatim_quote": "These tariffs caused an entirely unnecessary and avoidable trade war that hurt a lot of Minnesotans. The President abused his power to make a complete mess of our trade systems, and regular people and small businesses paid the price, and I think the money collected from these illegal tariffs should go back into their pockets.",
+            "date": "2026-02-20",
+            "source_type": "press_release",
+            "source_url": "https://www.smith.senate.gov/statement-from-u-s-senator-tina-smith-on-the-supreme-courts-decision-to-strike-down-president-trumps-sweeping-tariffs/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "smith-ts2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-02",
+                "bill_ref": "S.J.Res. 37",
+                "summary": "Voted Yea on S.J.Res. 37 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 160, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00160.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "smith-ts2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-30",
+                "bill_ref": "S.J.Res. 49",
+                "summary": "Voted Yea on S.J.Res. 49 (terminating the national emergency used to impose global reciprocal tariffs), Senate Roll Call 225, which failed 49\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00225.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "smith-ts2-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-29",
+                "bill_ref": "S.J.Res. 77",
+                "summary": "Voted Yea on S.J.Res. 77 (terminating the national emergency used to impose tariffs on Canada), Senate Roll Call 598, which passed 50\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "smith-ts3-road-to-housing",
+            "topic": "Rural housing supply and 21st Century ROAD to Housing Act",
+            "statement_summary": "As top Democrat on the Senate Housing Subcommittee, Smith backed the bipartisan 21st Century ROAD to Housing Act carrying her Rural Housing Service Reform Act to preserve rural affordable homes and lower housing costs.",
+            "verbatim_quote": "Without a safe, affordable place to live, nothing else in your life works. The lack of decent housing in this country is a choice that we\u2019re making, but with this package, we\u2019re choosing a different path. For the first time in decades, the Senate is taking bipartisan action to cut red tape so we can build more housing and lower costs for Americans.",
+            "date": "2026-03-12",
+            "source_type": "press_release",
+            "source_url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-bipartisan-legislation-included-in-landmark-housing-package-that-passed-the-united-states-senate/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "smith-ts3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "smith-ts3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "smith-ts4-sanctioning-russia",
+            "topic": "Sanctions on Russia over the invasion of Ukraine",
+            "statement_summary": "Smith supported bipartisan legislation imposing harsh sanctions on Russia to cut off funding for its war against Ukraine.",
+            "verbatim_quote": "The United States must stand up for democracy and against Putin\u2019s invasion of Ukraine. The sanctions we passed today are a powerful tool to cut off the funding for Russia\u2019s war machine, even though the President should have imposed them himself much earlier. Combined with Ukraine\u2019s recent successes on the battlefield, these new sanctions will help us force Putin to bring an end to this terrible war.",
+            "date": "2026-08-07",
+            "source_type": "press_release",
+            "source_url": "https://www.smith.senate.gov/u-s-senator-tina-smith-votes-to-impose-harsh-sanctions-on-russia-for-invasion-of-ukraine/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "smith-ts4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-08-07",
+                "bill_ref": "H.R. 5334",
+                "summary": "Voted Yea on Senate passage of H.R. 5334 (Lindsey O. Graham Sanctioning Russia Act of 2026), Senate Roll Call 224, which passed 86\u201311.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "smith-ts5-2026-farm-bill",
+            "topic": "2026 Farm Bill and rural Minnesota investments",
+            "statement_summary": "Smith backed the bipartisan 2026 Farm Bill after securing more than a dozen provisions supporting rural childcare, broadband, beginning farmers, and Tribal nutrition leadership.",
+            "verbatim_quote": "Patience is a virtue; it\u2019s just not my virtue. Producers needed Congress to get the job done. Today, we did just that. My provisions in this bill will create more childcare options in rural communities, increase access to high-speed internet, help new and beginning farmers, and expand Tribal leadership in nutrition programs. It\u2019s the cherry on top of my Senate career fighting for our small towns and rural communities.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.smith.senate.gov/u-s-senator-tina-smith-secures-over-a-dozen-bipartisan-provisions-in-farm-bill-set-to-become-law/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "smith-ts5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (5 followed through). No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "id": "H001089",
+        "id_type": "bioguide",
+        "slug": "josh-hawley-mo",
+        "name": "Sen. Josh Hawley",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Missouri",
+        "race": "Missouri U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.hawley.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/josh-hawley/H001089"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "hawley-jh1-medicaid-hr1-reconciliation",
+            "topic": "Medicaid funding and FY2025 budget reconciliation (H.R. 1)",
+            "statement_summary": "Hawley warned in a May 2025 op-ed against cutting Medicaid benefits in the reconciliation bill, arguing cuts would close rural hospitals and strip coverage from Missouri workers. On July 1, 2025, he voted Yea on H.R. 1\u2014which scheduled future Medicaid provider-tax reductions\u2014after negotiating RECA expansion, a $50 billion rural hospital fund, and a delay of reductions, and vowed to introduce legislation reversing the future cuts.",
+            "verbatim_quote": "If Congress cuts funding for Medicaid benefits, Missouri workers and their children will lose their health care. And hospitals will close. It\u2019s that simple. And that pattern will replicate in states across the country.",
+            "date": "2025-05-12",
+            "source_type": "op_ed",
+            "source_url": "https://www.hawley.senate.gov/hawley-op-ed-dont-cut-medicaid/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hawley-jh1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act), Senate Roll Call 372, which passed 50\u201350 with Vice President Vance breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "contradicts"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hawley-jh1-pc1",
+                "prior_position": "Opposed Medicaid cuts in the reconciliation bill in a May 12, 2025 op-ed republished on his Senate website, warning that Medicaid cuts would strip health care from Missouri workers and close rural hospitals.",
+                "new_position": "Voted Yea on July 1, 2025 on Senate passage of H.R. 1 (Roll Call 372), which scheduled future reductions in states\u2019 Medicaid provider-tax authority starting as early as 2028, while securing RECA expansion, a $50 billion rural hospital fund, and a delay of reductions.",
+                "changed_date": "2025-07-01",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "RECA is generational legislation for Missouri and will finally deliver justice for survivors in the St. Louis region. And when this reconciliation bill is signed into law, Missouri will also see new health care funding and big tax cuts for working families. I call on the House to quickly pass this legislation and send it to President Trump\u2019s desk. But let me be clear, I will continue to do everything in my power to reverse future cuts to Medicaid. If Republicans want to be the party of the working class, we cannot cut health insurance for working people.",
+                "explanation_date": "2025-07-01",
+                "explanation_source_url": "https://www.hawley.senate.gov/hawley-passes-reca-secures-new-medicaid-funding-in-senate-reconciliation-bill/",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hawley-jh2-venezuela-war-powers",
+            "topic": "Venezuela War Powers Resolution (S.J.Res. 98)",
+            "statement_summary": "Hawley voted Yea on January 8, 2026 to discharge S.J.Res. 98 (Venezuela War Powers resolution), stating Congress would need to vote before putting boots on the ground. Six days later, he voted Yea on the point of order blocking the resolution after stating Secretary of State Marco Rubio assured him there were no plans for U.S. ground troops in Venezuela.",
+            "verbatim_quote": "My read of the Constitution is that if the President feels the need to put boots on the ground there in the future, Congress would need to vote on it. That\u2019s why I voted yes on this morning\u2019s Senate resolution.",
+            "date": "2026-01-08",
+            "source_type": "interview",
+            "source_url": "https://www.stlpr.org/government-politics-issues/2026-01-14/hawley-reverses-course-on-venezuela-war-powers-resolution-after-rubio-assures-no-ground-troops",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hawley-jh2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-08",
+                "bill_ref": "S.J.Res. 98",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 98 (Venezuela War Powers resolution), Senate Roll Call 5, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00005.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hawley-jh2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-14",
+                "bill_ref": "S.J.Res. 98",
+                "summary": "Voted Yea on the point of order that S.J.Res. 98 was not entitled to expedited consideration, blocking the resolution, Senate Roll Call 9, which passed 50\u201350 with Vice President Vance breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00009.xml",
+                "archive_url": null,
+                "alignment": "contradicts"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hawley-jh2-pc1",
+                "prior_position": "Voted Yea on January 8, 2026 to discharge S.J.Res. 98 (Roll Call 5), stating Congress would need to vote before deploying ground troops to Venezuela.",
+                "new_position": "Voted Yea on January 14, 2026 on the point of order blocking S.J.Res. 98 (Roll Call 9).",
+                "changed_date": "2026-01-14",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00009.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "If the security situation should change, they will abide by the War Powers notification procedures, and they will come back to Congress. That is what I've been asking for. Secretary Rubio has said directly to me: \u2018There are absolutely no plans or intentions of occupying Venezuela. But if something crazy should happen, they will follow the Constitution and statutes in working through this with Congress.\u2019",
+                "explanation_date": "2026-01-14",
+                "explanation_source_url": "https://www.stlpr.org/government-politics-issues/2026-01-14/hawley-reverses-course-on-venezuela-war-powers-resolution-after-rubio-assures-no-ground-troops",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hawley-jh3-fort-leonard-wood-appropriations",
+            "topic": "Fort Leonard Wood hospital, military housing, and FY2026 appropriations",
+            "statement_summary": "Hawley backed the FY2026 Military Construction-VA and Agriculture appropriations bill after securing an amendment protecting Fort Leonard Wood\u2019s hospital and directing replacement of aging family housing on post.",
+            "verbatim_quote": "Tonight, the Senate passed a spending bill that includes my amendment to protect the hospital at Fort Leonard Wood and require the Army to work to replace all aging family housing on post. This bill also includes support for vital services that Missouri farmers and ranchers rely on. These are big wins for Missouri.",
+            "date": "2025-08-01",
+            "source_type": "press_release",
+            "source_url": "https://www.hawley.senate.gov/hawley-secures-wins-for-fort-leonard-wood-missouri-in-senate-appropriations-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hawley-jh3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-08-01",
+                "bill_ref": "H.R. 3944",
+                "summary": "Voted Yea on Senate passage of H.R. 3944 (FY2026 Military Construction, Veterans Affairs, and Agriculture appropriations package), Senate Roll Call 480, which passed 87\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00480.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hawley-jh4-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and Missouri defense bases",
+            "statement_summary": "Hawley supported the FY2026 National Defense Authorization Act, highlighting a 3.8% troop pay raise, Fort Leonard Wood hospital protections, and construction funding for Whiteman Air Force Base.",
+            "verbatim_quote": "Tonight the Senate has adopted my legislation protecting Ft. Leonard Wood\u2019s vital hospital from being downgraded or closed. This is a huge win for Missouri. The defense bill passed tonight also enacts President Trump\u2019s national security priorities, gives our troops a 3.8% pay raise, and makes needed defense investments across Missouri.",
+            "date": "2025-10-09",
+            "source_type": "press_release",
+            "source_url": "https://www.hawley.senate.gov/hawley-secures-wins-for-missouri-in-senate-defense-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hawley-jh4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hawley-jh4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on final Senate passage of S. 1071 (FY2026 National Defense Authorization Act conference agreement), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hawley-jh5-2026-farm-bill",
+            "topic": "2026 Farm Bill and Missouri agriculture",
+            "statement_summary": "Hawley supported the bipartisan 2026 Farm Bill, citing year-round E15 sales, expanded farm credit, conservation programs, and higher base-acreage caps for Missouri farmers and ranchers.",
+            "verbatim_quote": "The farm bill includes big wins for Missouri farmers and ranchers. With the inclusion of year-round E-15 sales, Missouri row-crop farmers can now sell more of their product at home. This farm bill also boosts access to farm credit, helps improve fertilizer prices, reauthorizes conservation programs, and increases the cap of base acreage\u2014providing much needed relief. I\u2019m proud to support this major investment in our rural communities and our farmers as they feed our nation and the world.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.hawley.senate.gov/hawley-releases-statement-on-first-farm-bill-to-pass-congress-since-2018/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hawley-jh5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (3 followed through, 2 explained change). No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "id": "S001227",
+        "id_type": "bioguide",
+        "slug": "eric-schmitt-mo",
+        "name": "Sen. Eric Schmitt",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Missouri",
+        "race": "Missouri U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.schmitt.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/eric-schmitt/S001227"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "schmitt-es1-hr1-reconciliation",
+            "topic": "Tax cuts, border enforcement, and FY2025 budget reconciliation (H.R. 1)",
+            "statement_summary": "Schmitt backed the One Big Beautiful Bill Act (H.R. 1) to extend tax cuts, fund border enforcement and deportations, and enact his ENABLE Act and disability-support provisions.",
+            "verbatim_quote": "I proudly voted to move forward with President Trump\u2019s America First agenda today. The One Big Beautiful Bill will prevent the largest tax hike in American history, secure our border, fund deportations, create American jobs, and keep our country safe. This is a win for families across Missouri, and I look forward to continuing to work with President Trump to usher in America\u2019s Golden Age.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.schmitt.senate.gov/media/press-releases/senator-schmitt-hails-senate-passage-of-president-trumps-big-beautiful-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "schmitt-es1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act), Senate Roll Call 372, which passed 50\u201350 with Vice President Vance breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "schmitt-es2-hr4-rescissions",
+            "topic": "Federal spending rescissions (H.R. 4)",
+            "statement_summary": "Schmitt introduced the Senate companion to President Trump\u2019s rescissions package to cut previously appropriated federal spending and voted Yea on Senate passage of H.R. 4.",
+            "verbatim_quote": "Since Day one of the Trump Administration, President Trump has been committed to rooting out the waste, fraud and abuse in government, uncovering billions of dollars of unnecessary spending. I am honored to lead the effort in the Senate to take the budget approved under Joe Biden and better align it with President Trump\u2019s agenda.",
+            "date": "2025-06-12",
+            "source_type": "press_release",
+            "source_url": "https://www.schmitt.senate.gov/media/press-releases/schmitt-introduces-senate-rescissions-package/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "schmitt-es2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-17",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Yea on Senate passage of H.R. 4 (Rescissions Act of 2025), Senate Roll Call 411, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "schmitt-es3-fy2026-ndaa",
+            "topic": "FY2026 National Defense Authorization Act and Missouri defense industrial base",
+            "statement_summary": "As a Senate Armed Services Committee member, Schmitt championed Pentagon acquisition reform and Missouri defense investments\u2014including B-21 procurement and Whiteman Air Force Base construction\u2014in the FY2026 NDAA.",
+            "verbatim_quote": "As we face the most complex threat environment in a generation, we must ensure our military remains the most lethal and capable fighting force in the world. This NDAA delivers on President Trump\u2019s peace through strength agenda by providing our warfighters with the tools they need to defend our homeland, overhauling the Pentagon\u2019s acquisition strategy to unleash innovation and competition, and strengthening Missouri\u2019s critical military installations. Missouri, and America, is stronger and safer thanks to this NDAA.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.schmitt.senate.gov/media/press-releases/senator-schmitt-applauds-senate-passage-of-fy26-ndaa-secures-major-wins-for-missouri/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "schmitt-es3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "schmitt-es3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on final Senate passage of S. 1071 (FY2026 National Defense Authorization Act conference agreement), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "schmitt-es4-s2-ice-detainer-fund",
+            "topic": "ICE detainer enforcement fund and FY2026 budget reconciliation (S. 2)",
+            "statement_summary": "Schmitt secured a $350 million ICE enforcement fund in the FY2026 budget reconciliation bill (S. 2) targeting unlawful aliens released from local custody without honored ICE detainers, and voted Yea on passage.",
+            "verbatim_quote": "In 2025 alone, 17,864 aliens were released from local custody instead of being transferred to ICE. That is insane. These are not hard cases. They were already in jail. ICE had already identified them. My provision fixes that. If a jurisdiction refuses to hand these unlawful aliens over to ICE at the jailhouse door, ICE will have the resources to be waiting outside. Arrest them when they walk out. Protect Americans from preventable crime.",
+            "date": "2026-06-03",
+            "source_type": "press_release",
+            "source_url": "https://www.schmitt.senate.gov/media/press-releases/senator-schmitt-secures-350-million-fund-for-arresting-released-unlawful-aliens-in-reconciliation-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "schmitt-es4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "schmitt-es5-2026-farm-bill-opposition",
+            "topic": "Foreign farmland ownership restrictions and opposition to the 2026 Farm Bill",
+            "statement_summary": "Schmitt opposed the 2026 Farm Bill (H.R. 11270) after his amendment barring foreign adversaries such as China from purchasing U.S. farmland was excluded and over DEI and SNAP fraud-protection objections, voting Nay as one of nine Senators opposed.",
+            "verbatim_quote": "The bill voted on today included provisions that would harm Missourians, and I won\u2019t cross that line. I fought to reinsert language that was left out to prevent our adversaries like China from buying up Missouri farmland. As well, this bill codifies useless DEI standards and removes important fraud protections on SNAP benefits, perpetuating the wasteful spending that keeps costs high for Missouri families.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.schmitt.senate.gov/media/press-releases/senator-schmitt-issues-statement-on-farm-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "schmitt-es5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Nay on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ],
+        "audit_log": [
+          {
+            "date": "2026-12-26",
+            "change": "Initial preview-only entry compiled from primary-source dossier (senate-batch5b-raw.md). Five commitments recorded (5 followed through). No campaigns contacted; nothing published.",
+            "reason": "Consistency Record preview Batch 5B (U.S. Senators: MI, MN, MO). Draft for Bob Brunner's review.",
+            "source_url": null
+          }
+        ]
       }
   ]
 }
