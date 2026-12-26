@@ -15608,6 +15608,2464 @@
             "source_url": null
           }
         ]
+      },
+      {
+        "id": "H001079",
+        "id_type": "bioguide",
+        "slug": "cindy-hyde-smith-ms",
+        "name": "Sen. Cindy Hyde-Smith",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Mississippi",
+        "race": "Mississippi U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.hydesmith.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/cindy-hyde-smith/H001079"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "hydesmith-chs1-reconciliation-tax-cuts",
+            "topic": "Tax cuts, spending reductions, and budget reconciliation",
+            "statement_summary": "Hyde-Smith backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2) to make the 2017 tax cuts permanent and enact border, defense, and agriculture investments alongside federal spending reductions.",
+            "verbatim_quote": "From the start, I\u2019ve understood that the people of Mississippi and our nation needed a permanent extension of the President\u2019s 2017 tax cuts, which generated economic growth, stability, and opportunities for families, small businesses, and hardworking Americans. This legislation is not perfect, but it is a bold step toward forcing greater efficiency, savings, and accountability from our federal government.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.hydesmith.senate.gov/hyde-smith-statement-trumps-one-big-beautiful-bill-act-passage",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hydesmith-chs1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hydesmith-chs1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hydesmith-chs2-laken-riley-immigration",
+            "topic": "Immigration enforcement and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Hyde-Smith co-sponsored and backed the Laken Riley Act (S. 5) to require DHS to arrest and detain undocumented immigrants charged with theft and other specified crimes.",
+            "verbatim_quote": "The tragic loss of Laken Riley has drawn the American public\u2019s attention to the Biden administration\u2019s flawed and dangerous immigration policies. It prompted us to question just why criminals in this country, who are here illegally, are allowed to roam free to commit more crimes. With the passage of this legislation, we are taking important steps to restore public safety.",
+            "date": "2025-01-20",
+            "source_type": "press_release",
+            "source_url": "https://www.hydesmith.senate.gov/hyde-smith-targets-criminal-illegal-aliens-vote-laken-riley-act",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hydesmith-chs2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hydesmith-chs3-budget-rescissions",
+            "topic": "Federal spending reductions and budget rescissions (H.R. 4)",
+            "statement_summary": "Hyde-Smith supported using Congress's budget rescissions authority in H.R. 4 to cut $9.0 billion in previously appropriated foreign aid and federal spending.",
+            "verbatim_quote": "I consider this vote a signal that we must get serious about stopping the unchecked, wasteful spending. Opponents complain about the rescissions process, but let\u2019s get real.",
+            "date": "2025-07-17",
+            "source_type": "press_release",
+            "source_url": "https://www.hydesmith.senate.gov/hyde-smith-votes-cut-90-billion-federal-budget",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hydesmith-chs3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-17",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Yea on Senate passage of H.R. 4 (Rescissions Act of 2025), Senate Roll Call 411, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hydesmith-chs4-fy2026-ndaa",
+            "topic": "National defense authorization, shipbuilding, and troop pay (FY2026 NDAA)",
+            "statement_summary": "Hyde-Smith backed the FY2026 National Defense Authorization Act (S. 2296 / S. 1071) to authorize Pentagon acquisition reforms, shipbuilding investments, and a 3.8 percent military pay raise.",
+            "verbatim_quote": "Our nation has always contended with new threats to our national security, but the scope of those threats escalates with every technological advance and the prospect of our adversaries getting their hands on those technologies. This NDAA bill, aligned with President Trump\u2019s Peace Through Strength agenda, begins to pivot our military to meet these evolving threats.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.hydesmith.senate.gov/hyde-smith-votes-send-fy2026-defense-policy-bill-president-trump",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hydesmith-chs4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hydesmith-chs4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hydesmith-chs5-thud-appropriations",
+            "topic": "FY2026 Transportation, HUD, and consolidated appropriations (H.R. 7148)",
+            "statement_summary": "As chair of the Senate Transportation-HUD Appropriations Subcommittee, Hyde-Smith backed passing full-year FY2026 appropriations in H.R. 7148 rather than relying on another continuing resolution.",
+            "verbatim_quote": "It\u2019s important to have Senate passage of this bill to fund important national needs instead of relying on another continuing resolution that would lock in funding levels and policies from the previous Administration. Within our budget allocation, this Transportation, HUD Appropriations Bill adjusts resources to meet the challenges we face today to ensure better air traffic safety, improve transportation infrastructure, build up our communities, and care for those most in need.",
+            "date": "2026-01-30",
+            "source_type": "press_release",
+            "source_url": "https://www.hydesmith.senate.gov/senate-approves-fy2026-transportation-hud-appropriations-bill-hyde-smith-led-crafting-subcommittee",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hydesmith-chs5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148 (five-bill FY2026 consolidated appropriations package including THUD), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "W000437",
+        "id_type": "bioguide",
+        "slug": "roger-f-wicker-ms",
+        "name": "Sen. Roger F. Wicker",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Mississippi",
+        "race": "Mississippi U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.wicker.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/roger-wicker/W000437"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "wicker-rw1-reconciliation-defense-tax",
+            "topic": "Defense modernization, tax cuts, and budget reconciliation",
+            "statement_summary": "Wicker backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2) to expand defense capabilities, cement the 2017 tax cuts, secure the southern border, and boost domestic energy production.",
+            "verbatim_quote": "The reconciliation bill is an investment in the future of the United States. Through this legislation, the Senate secured a down payment on a generational upgrade for our nation\u2019s defense capabilities. Many of the key provisions of the Tax Cuts and Jobs Act will be cemented and expanded.",
+            "date": "2025-07-03",
+            "source_type": "press_release",
+            "source_url": "https://www.wicker.senate.gov/2025/07/03/2025-7-wicker-details-the-provisions-of-the-reconciliation-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "wicker-rw1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "wicker-rw1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "wicker-rw2-laken-riley-border",
+            "topic": "Border security and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Wicker supported advancing and passing the Laken Riley Act (S. 5) as the Senate's first legislative act of the 119th Congress to mandate DHS detention of undocumented immigrants charged with theft and other offenses.",
+            "verbatim_quote": "As our first act in the new year, senators voted to move forward on the Laken Riley Act. The key provision of the bill would require the Department of Homeland Security (DHS) to detain illegal immigrants who have been charged with theft.",
+            "date": "2025-01-13",
+            "source_type": "press_release",
+            "source_url": "https://www.wicker.senate.gov/2025/01/13/2025-1-wicker-votes-to-advance-border-security/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "wicker-rw2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-13",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on the motion to proceed to S. 5 (Laken Riley Act), Senate Roll Call 2, which passed 82\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00002.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "wicker-rw2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "wicker-rw3-fy2026-ndaa-chair",
+            "topic": "National defense authorization and Pentagon acquisition reform (FY2026 NDAA)",
+            "statement_summary": "As Chairman of the Senate Armed Services Committee, Wicker authored and backed the FY2026 NDAA (S. 2296 / S. 1071) to overhaul Pentagon acquisition practices, expand shipbuilding, and modernize drone and weapons manufacturing.",
+            "verbatim_quote": "In this NDAA, my colleagues and I have prioritized the structural rebuilding of the arsenal of democracy and returning the department to its warfighting mission. Crucially, it also contains the most sweeping upgrades to the Pentagon\u2019s business practices in 60 years\u2014a watershed moment for our military.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.wicker.senate.gov/2025/12/17/2025-12-chairman-wicker-fy26-ndaa-recognizes-full-range-of-mississippi-defense-contributions/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "wicker-rw3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "wicker-rw3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "wicker-rw4-government-funding-shutdown",
+            "topic": "Government funding and reopening federal agencies (H.R. 5371)",
+            "statement_summary": "Wicker urged the Senate to adopt the House-passed continuing resolution (H.R. 5371) to keep the government open and protect national security, service members, and veterans while Congress completed full-year appropriations.",
+            "verbatim_quote": "The continuing resolution would have allowed the government to function while we finish the appropriations process in a bipartisan way. The longer Senator Schumer plays games, the greater the damage to national security, service members, and veterans. I urge my Democrat colleagues to adopt the House-passed bill, which would immediately reopen the government.",
+            "date": "2025-10-01",
+            "source_type": "press_release",
+            "source_url": "https://www.wicker.senate.gov/2025/10/wicker-votes-to-keep-government-open",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "wicker-rw4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-01",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on cloture on the motion to proceed to H.R. 5371 (continuing appropriations), Senate Roll Call 537, which failed 55\u201345.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00537.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "wicker-rw4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended, ending the 40-day government shutdown, Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "wicker-rw5-hegseth-confirmation",
+            "topic": "Secretary of Defense confirmation (Pete Hegseth, PN11-7)",
+            "statement_summary": "As Senate Armed Services Committee Chairman, Wicker endorsed Pete Hegseth as a change agent to overhaul Pentagon leadership and supported his confirmation as Secretary of Defense.",
+            "verbatim_quote": "We need rapid change at scale in our Department of Defense, and Pete Hegseth has the determination and the tools to achieve real change. He will inject a new warrior ethos into the Pentagon, a spirit that can cascade from the top down.",
+            "date": "2025-01-14",
+            "source_type": "press_release",
+            "source_url": "https://www.wicker.senate.gov/2025/1/chairman-wicker-leads-senate-armed-services-committee-in-pete-hegseth-s-secretary-of-defense-nomination-hearing",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "wicker-rw5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-24",
+                "bill_ref": "PN11-7",
+                "summary": "Voted Yea on confirmation of Peter Hegseth to be Secretary of Defense, Senate Roll Call 15, which was confirmed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "D000618",
+        "id_type": "bioguide",
+        "slug": "steve-daines-mt",
+        "name": "Sen. Steve Daines",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Montana",
+        "race": "Montana U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.daines.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/steve-daines/D000618"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "daines-sd1-reconciliation-tax-energy",
+            "topic": "Tax cuts, energy production, and budget reconciliation",
+            "statement_summary": "Daines backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2) to cut taxes for working families, unleash domestic energy, secure the border, and curb federal spending.",
+            "verbatim_quote": "The Big Beautiful Bill secures the border, strengthens our national security, unleashes American energy, reduces wasteful spending and cuts taxes for working families. Montanans will be better off because of this bill and I was proud to support it.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.daines.senate.gov/2025/07/01/daines-applauds-senate-passage-of-big-beautiful-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "daines-sd1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "daines-sd1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "daines-sd2-laken-riley-immigration",
+            "topic": "Immigration enforcement and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Daines backed introducing and enacting the Laken Riley Act (S. 5) to mandate ICE arrest and detention of undocumented immigrants charged with theft, burglary, larceny, or shoplifting.",
+            "verbatim_quote": "The brutal murder of Laken Riley is a tragic reminder of the devastating results of Biden\u2019s open border policies. Our families and communities are not safe as long as criminals are willfully released back to the streets instead of being deported.",
+            "date": "2024-03-14",
+            "source_type": "press_release",
+            "source_url": "https://www.daines.senate.gov/2024/03/14/daines-introduces-laken-riley-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "daines-sd2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "daines-sd3-budget-rescissions",
+            "topic": "Federal spending reductions and budget rescissions (H.R. 4)",
+            "statement_summary": "Daines supported the FY2025 budget rescissions package (H.R. 4) to trim federal spending and address the $37 trillion national debt.",
+            "verbatim_quote": "The federal government is $37 trillion in debt. Today I voted to reduce waste and fraud in several federal programs so that Montanans\u2019 taxpayer dollars are used effectively. This spending cut is a step in the right direction toward fiscal sanity and getting our country back on track, and I was proud to support it.",
+            "date": "2025-07-17",
+            "source_type": "press_release",
+            "source_url": "https://www.daines.senate.gov/2025/07/17/daines-statement-on-senate-passage-of-rescissions-package/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "daines-sd3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-17",
+                "bill_ref": "H.R. 4",
+                "summary": "Voted Yea on Senate passage of H.R. 4 (Rescissions Act of 2025), Senate Roll Call 411, which passed 51\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "daines-sd4-fy2026-ndaa",
+            "topic": "National defense authorization, troop pay, and Malmstrom AFB (FY2026 NDAA)",
+            "statement_summary": "Daines backed the FY2026 National Defense Authorization Act (S. 2296 / S. 1071) to deliver a 3.8 percent military pay raise, modernized Basic Allowance for Housing, and funding for Malmstrom Air Force Base.",
+            "verbatim_quote": "This bill ensures our military maintains President Trump\u2019s \u2018peace through strength\u2019 strategy by giving our troops a much-deserved pay raise, providing improvements to the Basic Allowance for Housing, travel reimbursement for the National Guard, and providing funding for Malmstrom Air Force Base.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.daines.senate.gov/2025/12/17/daines-secures-major-montana-wins-in-national-defense-authorization-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "daines-sd4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "daines-sd4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "daines-sd5-appropriations-military-dhs",
+            "topic": "Government funding for military, DHS, FEMA, and TSA (H.R. 7148)",
+            "statement_summary": "Daines backed the January 2026 consolidated appropriations package (H.R. 7148) to avert a government shutdown and fund the military, Department of Homeland Security, FEMA, and TSA.",
+            "verbatim_quote": "I voted for the appropriations bill that avoided a government shutdown and funds our military, the Department of Homeland Security, and important agencies like FEMA and TSA.",
+            "date": "2026-01-30",
+            "source_type": "press_release",
+            "source_url": "https://www.daines.senate.gov/2026/01/30/daines-votes-to-fund-military-homeland-security-and-other-critical-agencies/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "daines-sd5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148 (five-bill FY2026 consolidated appropriations package and DHS stopgap), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "S001232",
+        "id_type": "bioguide",
+        "slug": "tim-sheehy-mt",
+        "name": "Sen. Tim Sheehy",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Montana",
+        "race": "Montana U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.sheehy.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/tim-sheehy/S001232"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "sheehy-ts1-reconciliation-tax-border",
+            "topic": "Tax cuts, border security, and budget reconciliation",
+            "statement_summary": "Sheehy backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2) to prevent a tax increase, eliminate taxes on tips and overtime, secure the border, and strengthen the military.",
+            "verbatim_quote": "From securing the border, to strengthening our military, to preventing the largest tax increase in history while implementing no tax on tips and overtime, the One, Big, Beautiful Bill delivers huge wins for working-class families across the country and revives the American Dream. I\u2019m proud to see it pass the Senate.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.sheehy.senate.gov/press-releases/sheehy-statement-on-passage-of-one-big-beautiful-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "sheehy-ts1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "sheehy-ts1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "sheehy-ts2-laken-riley-immigration",
+            "topic": "Immigration enforcement and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Sheehy made the Laken Riley Act (S. 5) the first bill he co-introduced in the Senate, pledging to require ICE to arrest and detain undocumented immigrants charged with criminal offenses until deportation.",
+            "verbatim_quote": "The open-border policies of the Biden Administration failed Laken Riley and her family. I\u2019m supporting this legislation to ensure that violent illegal aliens like the one who murdered Laken find no safe haven in our country.",
+            "date": "2025-01-07",
+            "source_type": "press_release",
+            "source_url": "https://www.sheehy.senate.gov/press-releases/senators-sheehy-britt-colleagues-introduce-the-laken-riley-act",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "sheehy-ts2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "sheehy-ts3-fy2026-ndaa-acquisition",
+            "topic": "Defense acquisition reform and military modernization (FY2026 NDAA)",
+            "statement_summary": "Sheehy backed the FY2026 National Defense Authorization Act (S. 2296 / S. 1071) to modernize Pentagon defense acquisition and reinvigorate the U.S. defense industrial base.",
+            "verbatim_quote": "The reforms included in the Senate NDAA will modernize our defense acquisition system, ensuring we are able to not just produce weapons and materials quickly, but re-fit, re-tool, and redeploy them just as fast. We can\u2019t afford to wait until the next conflict starts to reinvigorate our defense industrial base, and I am proud to lead the charge in the Senate to ensure our warfighters have the resources and support they need to meet the demands of the 21st century.",
+            "date": "2025-10-10",
+            "source_type": "press_release",
+            "source_url": "https://www.sheehy.senate.gov/press-releases/sheehy-delivers-major-wins-in-national-defense-authorization-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "sheehy-ts3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "sheehy-ts3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "sheehy-ts4-ending-shutdown",
+            "topic": "Government funding and ending the 40-day shutdown (H.R. 5371)",
+            "statement_summary": "Sheehy backed the clean continuing resolution and appropriations package (H.R. 5371) to end the 40-day government shutdown and reopen federal agencies.",
+            "verbatim_quote": "The past 40 days of the Schumer Shutdown have been an embarrassment to our country. I\u2019m glad to see the Senate reach an agreement tonight and look forward to reopening the government, restoring badly needed common sense in D.C., and getting back to work for the American people.",
+            "date": "2025-11-10",
+            "source_type": "press_release",
+            "source_url": "https://www.sheehy.senate.gov/press-releases/sheehy-statement-on-vote-to-end-schumer-shutdown",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "sheehy-ts4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended, ending the 40-day government shutdown, Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "sheehy-ts5-boundary-waters-cra",
+            "topic": "Public lands and mineral withdrawal disapproval (H.J.Res. 140)",
+            "statement_summary": "Sheehy backed H.J.Res. 140 under the Congressional Review Act to nullify Public Land Order 7917 and rescind the 2023 mineral withdrawal near the Boundary Waters.",
+            "verbatim_quote": "Today I voted for H.J. Res. 140, which rescinds the excessive mineral withdrawal that was enacted in 2023. ... Let\u2019s be clear: this resolution does NOT approve mining in the Boundary Waters. It removes the irresponsible withdrawal of mineral rights that was enacted under the Biden administration in an extremely aggressive use of a Public Land Order that contrasted with the will of local elected officials and most community members who support the mining industry in their town.",
+            "date": "2026-04-16",
+            "source_type": "press_release",
+            "source_url": "https://www.sheehy.senate.gov/news/press-releases/sheehy-statement-on-boundary-waters-cra/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "sheehy-ts5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-16",
+                "bill_ref": "H.J.Res. 140",
+                "summary": "Voted Yea on Senate passage of H.J.Res. 140 (Congressional Review Act disapproval of Public Land Order 7917), Senate Roll Call 84, which passed 50\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00084.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "B001305",
+        "id_type": "bioguide",
+        "slug": "ted-budd-nc",
+        "name": "Sen. Ted Budd",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "North Carolina",
+        "race": "North Carolina U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.budd.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/ted-budd/B001305"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "budd-tb1-reconciliation-tax-cuts",
+            "topic": "Tax relief, spending reforms, and budget reconciliation",
+            "statement_summary": "Budd backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation bill (S. 2) to extend the 2017 tax cuts, enact spending reforms, secure the border, and include workforce credentialing provisions.",
+            "verbatim_quote": "I voted in favor of the One Big Beautiful Bill Act because the people of North Carolina deserve more of their hard-earned wages, a more secure border, a reinvigorated military, responsible spending reforms for government programs, and a thriving economy.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.budd.senate.gov/2025/07/01/sen-budd-votes-for-the-one-big-beautiful-bill-act-todeliver-historic-tax-cuts-for-north-carolina-families/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "budd-tb1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "budd-tb1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "budd-tb2-laken-riley-lead",
+            "topic": "Immigration enforcement and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Budd co-led the Laken Riley Act (S. 5) in the Senate with Sen. Katie Britt to require ICE arrest and mandatory detention of undocumented immigrants charged with theft, burglary, larceny, shoplifting, or assaulting law enforcement.",
+            "verbatim_quote": "The American people sent a clear message on November 5th: It is time to return to law and order. President Trump pledged to make American safe again, and his signing of the Laken Riley Act is another promise kept.",
+            "date": "2025-01-29",
+            "source_type": "press_release",
+            "source_url": "https://www.budd.senate.gov/2025/01/29/president-trump-signs-budd-britt-laken-riley-act-into-law/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "budd-tb2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "budd-tb3-fy2026-ndaa",
+            "topic": "National defense authorization and military readiness (FY2026 NDAA)",
+            "statement_summary": "As a member of the Senate Armed Services Committee, Budd backed the FY2026 NDAA (S. 2296 / S. 1071) to prioritize new weapons platforms, North Carolina military installations, and combat readiness.",
+            "verbatim_quote": "America\u2019s security rests on the readiness and unmatched lethality of our military. I am proud to have worked with my colleagues to deliver a historic investment in our national defense that prioritizes peace through strength. This year\u2019s NDAA puts our warfighters first by prioritizing new weapons and platforms, eliminates regulations and DEI initiatives that detract from combat training, and enacts new policies that remove enemy capabilities off the battlefield.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.budd.senate.gov/2025/12/17/senator-budd-releases-statement-following-senate-passage-of-historic-ndaa-investing-in-u-s-national-defense/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "budd-tb3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "budd-tb3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "budd-tb4-ending-shutdown",
+            "topic": "Government funding and ending the 40-day shutdown (H.R. 5371)",
+            "statement_summary": "Budd supported advancing and passing H.R. 5371 to reopen the federal government after the 40-day shutdown and enact three full-year appropriations bills.",
+            "verbatim_quote": "After more than forty days, eight Senate Democrats agreed to come to the table and work in a bipartisan manner to end the longest shutdown in American history. ... As we finally take this long-awaited step toward re-opening the government, I urge my colleagues in the House of Representatives to put the best interests of the American people first and quickly get this bill on the President\u2019s desk.",
+            "date": "2025-11-10",
+            "source_type": "press_release",
+            "source_url": "https://www.budd.senate.gov/2025/11/10/budd-releases-statement-after-senate-advances-measure-to-end-government-shutdown/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "budd-tb4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended, ending the 40-day government shutdown, Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "budd-tb5-appropriations-hr7148-switch",
+            "topic": "FY2026 appropriations minibus, earmarks, and DHS stopgap (H.R. 7148)",
+            "statement_summary": "Budd voted Nay on cloture on the motion to proceed to H.R. 7148 on January 29, 2026 over earmarks in the package, then voted Yea on final passage on January 30, 2026, explaining that efforts to strip the earmarks lacked enough votes and that averting a shutdown was necessary for North Carolina military families, infrastructure, and Hurricane Helene disaster recovery.",
+            "verbatim_quote": "Yesterday, I opposed a procedural vote for the appropriations package over the inclusion of several troubling earmarks. Unfortunately, not enough Senators supported stripping them out. While my concerns about these earmarks remain, I agree with President Trump that Congress must avert a government shutdown, and I voted to advance this bipartisan package that will benefit North Carolina\u2019s military families, infrastructure, and disaster recovery.",
+            "date": "2026-01-30",
+            "source_type": "press_release",
+            "source_url": "https://www.budd.senate.gov/2026/01/30/senator-budd-releases-statement-after-voting-to-support-appropriations-package/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "budd-tb5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-29",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Nay on cloture on the motion to proceed to H.R. 7148 (five-bill FY2026 appropriations package), Senate Roll Call 13, which failed 45\u201355.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00013.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "budd-tb5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148, as amended (five-bill FY2026 appropriations minibus and two-week DHS stopgap), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "budd-tb5-pc1",
+                "prior_position": "Voted Nay on January 29, 2026 on cloture on the motion to proceed to H.R. 7148 (Roll Call 13) over troubling earmarks included in the appropriations package.",
+                "new_position": "Voted Yea on January 30, 2026 on Senate passage of H.R. 7148 (Roll Call 20).",
+                "changed_date": "2026-01-30",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "Yesterday, I opposed a procedural vote for the appropriations package over the inclusion of several troubling earmarks. Unfortunately, not enough Senators supported stripping them out. While my concerns about these earmarks remain, I agree with President Trump that Congress must avert a government shutdown, and I voted to advance this bipartisan package that will benefit North Carolina\u2019s military families, infrastructure, and disaster recovery.",
+                "explanation_date": "2026-01-30",
+                "explanation_source_url": "https://www.budd.senate.gov/2026/01/30/senator-budd-releases-statement-after-voting-to-support-appropriations-package/",
+                "explanation_archive_url": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "T000476",
+        "id_type": "bioguide",
+        "slug": "thom-tillis-nc",
+        "name": "Sen. Thom Tillis",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "North Carolina",
+        "race": "North Carolina U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.tillis.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/thom-tillis/T000476"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "tillis-tt1-reconciliation-medicaid",
+            "topic": "Tax reconciliation and North Carolina Medicaid funding (H.R. 1)",
+            "statement_summary": "Tillis announced he could not support the Senate version of H.R. 1 (One Big Beautiful Bill Act) because its Medicaid reductions would cost North Carolina tens of billions of dollars and jeopardize coverage for hundreds of thousands of residents and rural hospitals.",
+            "verbatim_quote": "I did my homework on behalf of North Carolinians, and I cannot support this bill in its current form. It would result in tens of billions of dollars in lost funding for North Carolina, including our hospitals and rural communities. This will force the state to make painful decisions like eliminating Medicaid coverage for hundreds of thousands in the expansion population, and even reducing critical services for those in the traditional Medicaid population.",
+            "date": "2025-06-28",
+            "source_type": "press_release",
+            "source_url": "https://www.tillis.senate.gov/2025/6/tillis-statement-on-senate-reconciliation-vote",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "tillis-tt1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-28",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on the motion to proceed to H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 329, which passed 51\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00329.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "tillis-tt1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "tillis-tt2-laken-riley-immigration",
+            "topic": "Immigration enforcement and mandatory detention (Laken Riley Act)",
+            "statement_summary": "Tillis co-introduced and supported the Laken Riley Act (S. 5) to mandate ICE detention and deportation of undocumented immigrants charged with theft, burglary, larceny, or shoplifting.",
+            "verbatim_quote": "Illegal immigrants who commit a serious crime should be deported immediately. This commonsense legislation ensures that ICE detains and ultimately deports criminal illegal immigrants rather than let them continue to threaten our communities.",
+            "date": "2025-01-07",
+            "source_type": "press_release",
+            "source_url": "https://www.tillis.senate.gov/2025/1/tillis-senate-republican-colleagues-introduce-laken-riley-act-in-119th-congress",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "tillis-tt2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "tillis-tt3-fy2026-ndaa-lumbee",
+            "topic": "FY2026 NDAA and federal recognition of the Lumbee Tribe (S. 1071)",
+            "statement_summary": "Tillis championed including the Lumbee Fairness Act in the FY2026 National Defense Authorization Act (S. 1071) to grant full federal recognition to the Lumbee Tribe of North Carolina.",
+            "verbatim_quote": "For 137 years, the Lumbee Tribe have been fighting for federal recognition, and today the federal government has finally honored that promise. ... With the Senate passage of the NDAA, the Lumbee Tribe of North Carolina will now achieve full federal recognition and access to every federal benefit they have earned and deserve.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.tillis.senate.gov/2025/12/tillis-lumbee-recognition-legislation-set-to-become-law",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "tillis-tt3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 NDAA including the Lumbee Fairness Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "tillis-tt4-shutdown-disaster-relief",
+            "topic": "Ending the government shutdown and replenishing FEMA Disaster Relief Fund (H.R. 5371)",
+            "statement_summary": "On the Senate floor on October 1, 2025, Tillis urged passage of the House continuing resolution (H.R. 5371) to end the government shutdown and replenish the FEMA Disaster Relief Fund for Western North Carolina's Hurricane Helene recovery.",
+            "verbatim_quote": "The House passed a continuing resolution that we tried to vote on this week. It had $22.5 billion for the FEMA Disaster Relief Fund. But that money is not here today, because we're in a shutdown posture. We're not funding any area of government, but we're especially hurting the Disaster Relief Fund and FEMA, and the only thing standing in our way is a simple vote to continue funding at levels that my Democratic colleagues have agreed to before.",
+            "date": "2025-10-01",
+            "source_type": "floor_speech",
+            "source_url": "https://www.tillis.senate.gov/2025/10/tillis-urges-senate-to-replenish-disaster-relief-fund-to-help-western-nc-recover",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "tillis-tt4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-01",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on cloture on the motion to proceed to H.R. 5371 (continuing appropriations), Senate Roll Call 537, which failed 55\u201345.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00537.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "tillis-tt4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended, ending the 40-day government shutdown, Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "tillis-tt5-hegseth-confirmation",
+            "topic": "Secretary of Defense confirmation (Pete Hegseth, PN11-7)",
+            "statement_summary": "Tillis announced he would vote to confirm Pete Hegseth as Secretary of Defense after the Senate Armed Services Committee reported the nomination favorably and Tillis completed his own review.",
+            "verbatim_quote": "From the beginning, I have been clear about my position: if President Trump\u2019s nominees were reported favorably out of the relevant committees, I would support their confirmation on the Senate floor absent new material information about their qualifications. ... I will support his confirmation and look forward to working with him to rebuild our military and advance President Trump\u2019s peace through strength agenda.",
+            "date": "2025-01-24",
+            "source_type": "press_release",
+            "source_url": "https://www.tillis.senate.gov/2025/1/tillis-statement-on-vote-to-confirm-pete-hegseth-as-secretary-of-defense",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "tillis-tt5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-24",
+                "bill_ref": "PN11-7",
+                "summary": "Voted Yea on confirmation of Peter Hegseth to be Secretary of Defense, Senate Roll Call 15, which was confirmed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "C001096",
+        "id_type": "bioguide",
+        "slug": "kevin-cramer-nd",
+        "name": "Sen. Kevin Cramer",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "North Dakota",
+        "race": "North Dakota U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.cramer.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/kevin-cramer/C001096"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "cramer-kc1-reconciliation-tax-energy",
+            "topic": "Tax cuts, energy dominance, and budget reconciliation",
+            "statement_summary": "Cramer backed the One Big Beautiful Bill Act (H.R. 1) and the FY2026 budget reconciliation package (S. 2) to make the 2017 tax cuts permanent, expand domestic energy production, increase border and defense funding, and curb federal spending.",
+            "verbatim_quote": "It delivers on our promise as Republicans to extend pro-growth tax policy permanently, not just another extension, but make it permanent, and it gives much-needed certainty to American families, and businesses, and investment of all types. ... We\u2019re slashing Green New Deal gimmicks, boosting reliable energy sources, delivering unprecedented resources to the border, which we know is in high demand, and then bringing defense efforts like the Golden Dome and nuclear modernization to complete fruition.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-president-trumps-one-big-beautiful-bill-act-advancing-agenda-for-a-strong-prosperous-america",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "cramer-kc1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "cramer-kc1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "cramer-kc2-laken-riley-border",
+            "topic": "Immigration enforcement and Laken Riley Act",
+            "statement_summary": "Cramer co-sponsored and supported the Laken Riley Act (S. 5) to require federal detention of undocumented immigrants charged with theft, violent offenses, or assaulting law enforcement officers.",
+            "verbatim_quote": "Every crime committed by illegal immigrants is preventable because they should not be here in the first place. I commend the Senate for passing this legislation so we can give immigration authorities the tools they need to detain and deport those who break our laws to ensure atrocities like Laken Riley\u2019s murder don\u2019t happen again.",
+            "date": "2025-01-20",
+            "source_type": "press_release",
+            "source_url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-legislation-to-strengthen-enforcement-of-immigration-laws",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "cramer-kc2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "cramer-kc3-fy26-ndaa",
+            "topic": "National defense modernization and FY2026 NDAA",
+            "statement_summary": "Cramer championed the FY2026 National Defense Authorization Act to modernize missile defense radar at Cavalier Space Force Station, fund ISR missions at Grand Forks Air Force Base, and strengthen military deterrence.",
+            "verbatim_quote": "This NDAA really makes one thing unmistakably clear: the United States will deter our adversaries, and we will defend our freedoms. ... It upgrades the early warning radar at Cavalier Space Force Station, it invests heavily in Grand Forks Air Force Base\u2019s intelligence, surveillance, and reconnaissance capabilities, and really important here, it funds Tranche 3 of the Space Development Agency\u2019s Proliferated Warfighter Space Architecture.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-fy26-ndaa-advances-strategic-wins-for-north-dakota-national-security",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "cramer-kc3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "cramer-kc3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 National Defense Authorization Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "cramer-kc4-farm-bill",
+            "topic": "Long-term Farm Bill and agricultural certainty",
+            "statement_summary": "Cramer supported enacting a long-term Farm Bill (H.R. 11270) to strengthen crop insurance, modernize farm credit programs, and expand agricultural markets for North Dakota farmers and ranchers.",
+            "verbatim_quote": "The Farm Bill is long overdue, and it delivers on several important priorities, particularly the opening of new markets. Let\u2019s face it, farmers don\u2019t grow food for their government, they grow food for markets, and they need markets for crops to improve access to credit. Farmers need certainty because farmers\u2019 bankers need certainty, and this bill modernizes the credit programs to recognize contemporary costs of farming.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.cramer.senate.gov/news/press-releases/cramer-applauds-passage-of-long-term-farm-bill",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "cramer-kc4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "cramer-kc5-fy26-appropriations",
+            "topic": "Regular-order FY2026 appropriations",
+            "statement_summary": "Cramer advocated returning the Senate to regular-order appropriations bills to fund domestic energy, infrastructure, and national security while avoiding government shutdowns.",
+            "verbatim_quote": "This is a major victory for getting back to regular order in the United States Senate. This bill prioritizes the safety of our nation, our highest priority, boosts economic growth, it maintains our competitive edge by prioritizing things that really matter to us in North Dakota. Things like space exploration, domestic energy production, sound land management policies, and of course, critical infrastructure.",
+            "date": "2026-01-15",
+            "source_type": "press_release",
+            "source_url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-package-of-three-fiscal-year-2026-appropriations-bills",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "cramer-kc5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-08-01",
+                "bill_ref": "H.R. 3944",
+                "summary": "Voted Yea on Senate passage of H.R. 3944 (FY2026 Military Construction-VA, Agriculture, and Legislative Branch Appropriations), Senate Roll Call 480, which passed 87\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00480.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "cramer-kc5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-15",
+                "bill_ref": "H.R. 6938",
+                "summary": "Voted Yea on Senate passage of H.R. 6938 (FY2026 Commerce-Justice-Science, Energy-Water, and Interior-Environment Appropriations), Senate Roll Call 11, which passed 82\u201315.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "cramer-kc5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148 (Consolidated Appropriations Act, 2026), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "H001061",
+        "id_type": "bioguide",
+        "slug": "john-hoeven-nd",
+        "name": "Sen. John Hoeven",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "North Dakota",
+        "race": "North Dakota U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.hoeven.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/john-hoeven/H001061"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "hoeven-jh1-college-sports-nil",
+            "topic": "College athletics NIL rules and Protect College Sports Act",
+            "statement_summary": "Hoeven supported and voted Yea on the Senate-passed Protect College Sports Act (S. 4668) in September 2026 to establish national NIL and transfer portal rules. In December 2026, he switched to voting Nay on the House-amended version, issuing an official statement explaining that House additions would not work for the University of North Dakota hockey program and lacked time to fix.",
+            "verbatim_quote": "Our legislation is designed to improve fairness and restore stability to college athletics. The bill treats student athletes fairly \u2013 whether they\u2019re one of the few who will go pro, or one of the 500,000 other student athletes competing while earning their degree.",
+            "date": "2026-09-28",
+            "source_type": "press_release",
+            "source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-senate-passes-protect-college-sports-act-to-improve-fairness-stability-of-college-athletics",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hoeven-jh1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-09-28",
+                "bill_ref": "S. 4668",
+                "summary": "Voted Yea on Senate passage of S. 4668 (Protect College Sports Act of 2026), Senate Roll Call 250, which passed 77\u201322.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00250.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hoeven-jh1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-20",
+                "bill_ref": "S. 4668",
+                "summary": "Voted Nay on cloture for the motion to concur in the House amendments to S. 4668, Senate Roll Call 332, which succeeded 71\u201327.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "hoeven-jh1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-20",
+                "bill_ref": "S. 4668",
+                "summary": "Voted Nay on the motion to concur in the House amendments to S. 4668 (final passage), Senate Roll Call 333, which passed 71\u201327.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hoeven-jh1-pc1",
+                "prior_position": "Voted Yea on September 28, 2026 on Senate passage of S. 4668 (Protect College Sports Act of 2026).",
+                "new_position": "Voted Nay on December 20, 2026 on cloture and final concurrence in the House amendments to S. 4668.",
+                "changed_date": "2026-12-20",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "The PCSA does good things to address both name, image and likeness issues and the transfer portal in college athletics, and that\u2019s why we supported it when it was considered by the Senate earlier this year. However, the House added provisions that will not work for all of our universities, including the University of North Dakota\u2019s hockey program, and did not give us time to address these issues, which is why we voted against the amended bill. Moving forward, we need more flexibility for programs like UND\u2019s to ensure this legislation works better for them and universities across the country.",
+                "explanation_date": "2026-12-20",
+                "explanation_source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-statement-on-house-amended-protect-college-sports-act",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hoeven-jh2-reconciliation-tax-energy",
+            "topic": "Permanent tax relief, energy, and budget reconciliation",
+            "statement_summary": "Hoeven supported the One Big Beautiful Bill Act (H.R. 1) and FY2026 budget reconciliation (S. 2) to provide permanent tax relief, bolster border and defense funding, expand domestic energy production, and support farmers and ranchers.",
+            "verbatim_quote": "The One Big Beautiful Bill will provide permanent tax relief, ensuring that Americans can keep more of their hard-earned dollars. This legislation delivers on promises made by President Trump, including securing the border, investing in our military, empowering American energy dominance and supporting our farmers and ranchers. These are the priorities that will make our nation more prosperous and more secure.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-senate-passes-one-big-beautiful-bill-providing-permanent-tax-relief-for-american-families-and-small-businesses",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hoeven-jh2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hoeven-jh2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hoeven-jh3-farm-bill",
+            "topic": "Bipartisan Farm Bill and agricultural safety net",
+            "statement_summary": "Hoeven worked to craft and enact the bipartisan Farm, Food, and National Security Act of 2026 (H.R. 11270) to strengthen the farm safety net, authorize year-round E15, and support family-owned farms.",
+            "verbatim_quote": "We worked to craft a Farm Bill that provides the tools needed to maintain our nation\u2019s network of family-owned farms. We appreciate President Trump\u2019s support in this effort and welcome the legislation being signed into law, as it will help ensure the resilience of U.S. agriculture and maintain the affordability and quality of our food supply, which is central to American families\u2019 quality of life.",
+            "date": "2026-12-23",
+            "source_type": "press_release",
+            "source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-joins-president-trump-as-farm-bill-is-signed-into-law",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hoeven-jh3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hoeven-jh4-fy26-ndaa",
+            "topic": "Nuclear modernization, UAS missions, and FY2026 NDAA",
+            "statement_summary": "Hoeven backed the FY2026 National Defense Authorization Act to authorize military pay raises, advance nuclear modernization at Minot Air Force Base, and fund UAS and space missions in Grand Forks and Cavalier.",
+            "verbatim_quote": "This year\u2019s NDAA supports our troops \u2013 providing them with a pay raise and bolstering their missions. Importantly for our state, we secured provisions to keep our nuclear modernization efforts moving forward at Minot Air Force Base; to advance our unmanned aerial systems (UAS), hypersonic missile testing and low-Earth orbit (LEO) satellite missions in Grand Forks; and authorizations for the radar upgrades at Cavalier Space Force Station and for our National Guard Readiness Center in Jamestown.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-secures-ndaa-provisions-to-bolster-north-dakotas-nuclear-uas-and-national-guard-missions",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hoeven-jh4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hoeven-jh4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 National Defense Authorization Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hoeven-jh5-border-fentanyl",
+            "topic": "Border security and stopping fentanyl trafficking",
+            "statement_summary": "Hoeven emphasized strengthening border enforcement and combating illicit fentanyl trafficking, backing both the Laken Riley Act (S. 5) and the HALT Fentanyl Act (S. 331).",
+            "verbatim_quote": "The result of our country returning to common-sense border security policies can be seen in the numbers. ... CBP officers, Border Patrol agents, state, local, and tribal law enforcement are stepping up to take on the fentanyl crisis at our borders.",
+            "date": "2025-04-04",
+            "source_type": "press_release",
+            "source_url": "https://www.hoeven.senate.gov/newsroom/press-releases/hoeven-outlines-importance-of-border-security-in-stopping-flow-of-fentanyl-into-american-communities",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hoeven-jh5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hoeven-jh5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on Senate passage of S. 331 (HALT Fentanyl Act, permanently scheduling fentanyl-related substances), Senate Roll Call 127, which passed 84\u201316.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "F000463",
+        "id_type": "bioguide",
+        "slug": "deb-fischer-ne",
+        "name": "Sen. Deb Fischer",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Nebraska",
+        "race": "Nebraska U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.fischer.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/deb-fischer/F000463"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "fischer-df1-reconciliation-tax-pfml",
+            "topic": "Tax cuts, paid family leave credit, and budget reconciliation",
+            "statement_summary": "Fischer supported the One Big Beautiful Bill Act (H.R. 1) and FY2026 budget reconciliation (S. 2) to make the 2017 tax cuts and her Paid Family and Medical Leave Tax Credit permanent while investing in border security and defense.",
+            "verbatim_quote": "Today, the Senate delivered\u2014blocking a $4 trillion tax hike and investing in border security to keep America safe. This bill locks in the 2017 Tax Cuts and Jobs Act, saving the average Nebraska family $2,400 a year. ... I\u2019m also pleased this bill makes permanent my Paid Family and Medical Leave (PFML) Tax Credit.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.fischer.senate.gov/newsroom/press-releases/fischer-statement-on-senate-passage-of-one-big-beautiful-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "fischer-df1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "fischer-df1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "fischer-df2-laken-riley-border",
+            "topic": "Border security and Laken Riley Act",
+            "statement_summary": "Fischer co-sponsored and backed the Laken Riley Act (S. 5) to mandate federal detention of undocumented immigrants charged with criminal offenses.",
+            "verbatim_quote": "Laken Riley deserved to live. But because of the Democrats\u2019 pitiful neglect of our border security, she was murdered by a man who should never have been in this country. Our bill will honor Laken\u2019s all-too-short life by securing our nation against criminal illegal immigrants like her killer.",
+            "date": "2025-01-09",
+            "source_type": "press_release",
+            "source_url": "https://www.fischer.senate.gov/newsroom/press-releases/fischer-cosponsors-votes-to-advance-laken-riley-act-to-detain-criminal-illegal-immigrants/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "fischer-df2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "fischer-df3-fy26-ndaa",
+            "topic": "Nuclear deterrence, Offutt Air Force Base, and FY2026 NDAA",
+            "statement_summary": "Fischer championed the FY2026 National Defense Authorization Act as Strategic Forces Subcommittee chair to strengthen nuclear deterrence, protect defense spectrum, and fund U.S. Strategic Command at Offutt Air Force Base.",
+            "verbatim_quote": "I successfully fought to secure important provisions to boost our nuclear deterrence, protect defense spectrum, strengthen our missile defense systems, and improve responses to mass casualty events. I\u2019m also pleased to have delivered critical investments for Nebraska. Offutt Air Force Base in Omaha plays a crucial role in defending our nation, which is why I used my role as a senior member of the Senate Armed Services Committee to secure wins for U.S. Strategic Command, the 557th Weather Wing, and the Defense POW/MIA Accounting Agency\u2014all located at Offutt.",
+            "date": "2025-10-09",
+            "source_type": "press_release",
+            "source_url": "https://www.fischer.senate.gov/newsroom/press-releases/fischer-praises-senate-passage-of-the-fy26-national-defense-authorization-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "fischer-df3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "fischer-df3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 National Defense Authorization Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "fischer-df4-farm-bill-e15",
+            "topic": "Year-round E15 and five-year Farm Bill",
+            "statement_summary": "Fischer led the push to authorize permanent, year-round sales of E15 ethanol-blended fuel inside the bipartisan Farm, Food, and National Security Act of 2026 (H.R. 11270).",
+            "verbatim_quote": "After more than a decade of fighting for year-round E15, I\u2019m proud to finally say these words: My bill is heading to the president\u2019s desk to become the law of the land. ... Nebraska\u2019s producers will finally have the certainty they deserve. No more waivers. No more uncertainty. Just permanent year-round E15.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.fischer.senate.gov/newsroom/press-releases/fischer-delivers-year-round-e15-bill-heads-to-presidents-desk-to-be-signed-into-law/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "fischer-df4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026, incorporating year-round E15), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "fischer-df5-fy26-appropriations",
+            "topic": "Nebraska infrastructure and FY2026 appropriations",
+            "statement_summary": "Fischer used her seat on the Senate Appropriations Committee to back FY2026 appropriations packages funding Nebraska airports, firefighting equipment, and community infrastructure.",
+            "verbatim_quote": "Making investments in our communities to upgrade our infrastructure is one of my core missions as the U.S. Senator for Nebraska. And as a member of the Appropriations Committee, I\u2019ve worked closely with our communities to make sure they get the resources they need. I\u2019m proud to have secured $60 million in this package \u2013 on its way to the President\u2019s desk \u2013 that will strengthen emergency services, enhance our airports, and improve infrastructure across Nebraska.",
+            "date": "2026-02-03",
+            "source_type": "press_release",
+            "source_url": "https://www.fischer.senate.gov/newsroom/press-releases/to-presidents-desk-60-million-secured-by-fischer-to-improve-nebraskas-infrastructure-firefighting-capabilities/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "fischer-df5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-08-01",
+                "bill_ref": "H.R. 3944",
+                "summary": "Voted Yea on Senate passage of H.R. 3944 (FY2026 Military Construction-VA, Agriculture, and Legislative Branch Appropriations), Senate Roll Call 480, which passed 87\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00480.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "fischer-df5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-15",
+                "bill_ref": "H.R. 6938",
+                "summary": "Voted Yea on Senate passage of H.R. 6938 (FY2026 Commerce-Justice-Science, Energy-Water, and Interior-Environment Appropriations), Senate Roll Call 11, which passed 82\u201315.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "fischer-df5-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-01-30",
+                "bill_ref": "H.R. 7148",
+                "summary": "Voted Yea on Senate passage of H.R. 7148 (Consolidated Appropriations Act, 2026, including FY2026 THUD funding), Senate Roll Call 20, which passed 71\u201329.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "R000618",
+        "id_type": "bioguide",
+        "slug": "pete-ricketts-ne",
+        "name": "Sen. Pete Ricketts",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Nebraska",
+        "race": "Nebraska U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.ricketts.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/pete-ricketts/R000618"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "ricketts-pr1-reconciliation-tax-ag",
+            "topic": "Permanent tax relief, agriculture, and budget reconciliation",
+            "statement_summary": "Ricketts supported the One Big Beautiful Bill Act (H.R. 1) and FY2026 budget reconciliation (S. 2) to make pro-growth tax provisions permanent for Nebraska families, small businesses, farmers, and ranchers.",
+            "verbatim_quote": "The One Big Beautiful Bill is a once-in-a-generation opportunity to deliver for Nebraska. This legislation will result in increased security, strength, and prosperity for the American people. The bill restores critical pro-growth business provisions and makes them permanent, benefitting Nebraska farming, ranching, and small business. Most of all, this is a win for families in Nebraska\u2014creating a brighter future for our country.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-celebrates-one-big-beautiful-win-for-nebraskans/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "ricketts-pr1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "ricketts-pr1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "ricketts-pr2-laken-riley-border",
+            "topic": "Immigration enforcement and Laken Riley Act",
+            "statement_summary": "Ricketts spoke on the Senate floor urging passage of the Laken Riley Act (S. 5) as a first step to strengthen border enforcement and require ICE detention of undocumented immigrants charged with crimes.",
+            "verbatim_quote": "People who break the laws in our country need to be held accountable. That\u2019s what the Laken Riley Act does. It requires Immigration and Customs Enforcement to detain people who are breaking our laws. When people come here illegally and they\u2019re breaking our laws, they need to be held accountable.",
+            "date": "2025-01-16",
+            "source_type": "floor_speech",
+            "source_url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-on-senate-floor-laken-riley-act-is-our-first-step-to-help-president-trump-secure-the-border/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "ricketts-pr2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "ricketts-pr3-halt-fentanyl",
+            "topic": "Permanent fentanyl scheduling and HALT Fentanyl Act",
+            "statement_summary": "Ricketts backed the bipartisan HALT Fentanyl Act (S. 331) to permanently classify fentanyl-related substances under Schedule I and increase penalties for traffickers.",
+            "verbatim_quote": "Americans elected President Trump and Senate Republicans to secure the border and stop the flow of fentanyl. This bipartisan bill will permanently classify fentanyl and its analogues as Schedule I substances. It will lead to harsher sentences for fentanyl traffickers. This bill shows we are keeping our promises.",
+            "date": "2025-03-14",
+            "source_type": "press_release",
+            "source_url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-praises-senate-passage-of-anti-fentanyl-legislation-we-are-keeping-our-promises/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "ricketts-pr3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on Senate passage of S. 331 (HALT Fentanyl Act), Senate Roll Call 127, which passed 84\u201316.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "ricketts-pr4-fy26-ndaa",
+            "topic": "Military deterrence and FY2026 NDAA",
+            "statement_summary": "Ricketts supported the FY2026 National Defense Authorization Act to deter foreign adversaries, advance the Sentinel ICBM program, and fund nuclear command-and-control capabilities at Offutt Air Force Base.",
+            "verbatim_quote": "The United States must deter Communist China, Russia, Iran, and North Korea. By restoring peace through strength, this NDAA will help us deter our adversaries and keep Americans safe. The NDAA also delivers for Nebraska. It authorizes key funding to provide our servicemembers with the capabilities needed to keep Nebraskans safe.",
+            "date": "2025-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-celebrates-signing-of-defense-bill-into-law/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "ricketts-pr4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "ricketts-pr4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 National Defense Authorization Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "ricketts-pr5-farm-bill-e15",
+            "topic": "Five-year Farm Bill and year-round E15",
+            "statement_summary": "Ricketts backed the Farm, Food, and National Security Act of 2026 (H.R. 11270) to deliver a five-year Farm Bill and permanent year-round E15 authorization for Nebraska farmers and biofuel producers.",
+            "verbatim_quote": "Agriculture is the heart and soul of what we do in Nebraska. It\u2019s time we deliver much-needed certainty to our farmers and ranchers who feed and fuel our world. The Farm Bill gives our ag communities the support they deserve, including year-round E15. This bill is a win-win-win for farmers, ranchers, and families across Nebraska.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-celebrates-senate-passage-of-the-farm-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "ricketts-pr5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "H001076",
+        "id_type": "bioguide",
+        "slug": "margaret-wood-hassan-nh",
+        "name": "Sen. Margaret Wood Hassan",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "New Hampshire",
+        "race": "New Hampshire U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.hassan.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/maggie-hassan/H001076"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "hassan-mh1-hr1968-shutdown-cr",
+            "topic": "FY2025 continuing resolution and avoiding a government shutdown",
+            "statement_summary": "On March 14, 2025, Hassan voted Yea to invoke cloture on H.R. 1968 (Full-Year Continuing Appropriations Act, 2025) to prevent a government shutdown, then voted Nay on final passage of the partisan funding bill, issuing an official statement explaining why she broke the filibuster while opposing the underlying measure.",
+            "verbatim_quote": "The choice today was between a federal government shutdown that would hurt Granite Staters and Americans, especially our most vulnerable neighbors, or a partisan government funding bill. I have concluded that allowing the federal government to shut down with this President in charge is too dangerous to risk.",
+            "date": "2025-03-14",
+            "source_type": "press_release",
+            "source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-dangers-of-a-government-shutdown",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hassan-mh1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "H.R. 1968",
+                "summary": "Voted Yea on the motion to invoke cloture on H.R. 1968 (Full-Year Continuing Appropriations and Extensions Act, 2025), Senate Roll Call 128, which succeeded 62\u201338.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00128.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "H.R. 1968",
+                "summary": "Voted Nay on Senate final passage of H.R. 1968, Senate Roll Call 133, which passed 54\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00133.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hassan-mh1-pc1",
+                "prior_position": "Voted Yea on March 14, 2025 to invoke cloture on H.R. 1968, clearing the 60-vote threshold to allow a final vote.",
+                "new_position": "Voted Nay on March 14, 2025 on final passage of H.R. 1968.",
+                "changed_date": "2025-03-14",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00133.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "There were no good options in the Senate today. The choice today was between a federal government shutdown that would hurt Granite Staters and Americans, especially our most vulnerable neighbors, or a partisan government funding bill. ... Because I believe that Elon Musk and President Trump would cause even more harm to Granite Staters and Americans during a federal government shutdown than they currently are, and because keeping the federal government functioning would provide support to the people who need it most, I voted today to close debate and allow for a vote to keep the federal government open.",
+                "explanation_date": "2025-03-14",
+                "explanation_source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-dangers-of-a-government-shutdown",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hassan-mh2-hr5371-shutdown-agreement",
+            "topic": "Ending the 2025 federal government shutdown (H.R. 5371)",
+            "statement_summary": "Hassan voted Nay on H.R. 5371 in September and early November 2025 during the 40-day shutdown standoff, then helped broker and voted Yea on the amended November 9\u201310 bipartisan package to reopen the government, restore SNAP and federal worker pay, and secure a path to vote on ACA tax credits.",
+            "verbatim_quote": "After weeks of bipartisan conversations, I voted today to reopen the government so that we can get back to the work of helping Granite Staters. This agreement funds SNAP and food assistance programs, ensures that law enforcement, air traffic controllers, and other federal workers get paid, reverses the President\u2019s recent reckless layoffs and prevents them from happening in the future, and, crucially, gives Congress a clear path forward to protecting people\u2019s health care.",
+            "date": "2025-11-09",
+            "source_type": "press_release",
+            "source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-agreement-to-reopen-the-government",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hassan-mh2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-09-19",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Nay on the initial Senate vote on H.R. 5371 (FY2026 continuing appropriations), Senate Roll Call 528, which failed 44\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00528.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-04",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Nay on the motion to invoke cloture on the motion to proceed to H.R. 5371, Senate Roll Call 603, which failed 54\u201344.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00603.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh2-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-09",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea upon reconsideration to invoke cloture on the motion to proceed to H.R. 5371, Senate Roll Call 610, which succeeded 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "hassan-mh2-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended (bipartisan package ending the government shutdown), Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hassan-mh2-pc1",
+                "prior_position": "Voted Nay on September 19 and November 4, 2025 on advancing H.R. 5371 during the government shutdown.",
+                "new_position": "Voted Yea on November 9 (cloture) and November 10, 2025 (final passage) on the amended H.R. 5371 agreement to reopen the government.",
+                "changed_date": "2025-11-09",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "Over the last several weeks, I\u2019ve heard from Granite Staters who can't afford a doubling of their health insurance costs. I\u2019ve also heard from families about the deep pain that the government shutdown has caused, made worse by a President who illegally and repeatedly chose to cut off help for families trying to buy groceries. After weeks of bipartisan conversations, I voted today to reopen the government so that we can get back to the work of helping Granite Staters. This agreement funds SNAP and food assistance programs, ensures that law enforcement, air traffic controllers, and other federal workers get paid, reverses the President\u2019s recent reckless layoffs and prevents them from happening in the future, and, crucially, gives Congress a clear path forward to protecting people\u2019s health care.",
+                "explanation_date": "2025-11-09",
+                "explanation_source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-agreement-to-reopen-the-government",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hassan-mh3-israel-arms-sales",
+            "topic": "Israel offensive arms sales and regional war authorization",
+            "statement_summary": "Hassan voted Nay on resolutions blocking offensive arms sales to Israel in April and July 2025. On April 15, 2026, she shifted to voting Yea on S.J.Res. 32 and S.J.Res. 138, issuing an official statement affirming Israel's right to self-defense while citing the lack of congressional war authorization and regional escalation.",
+            "verbatim_quote": "Israel is one of our closest allies and always will be. But supporting a friend can sometimes mean speaking up about hard truths. I have and will always support Israel\u2019s right to exist and defend itself, but at this time, I do not support these sales to Israel.",
+            "date": "2026-04-15",
+            "source_type": "press_release",
+            "source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-israel-arms-sales-votes",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hassan-mh3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 26",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 26 (disapproving offensive arms sales to Israel), Senate Roll Call 166, which failed 15\u201383.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00166.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh3-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh3-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 34",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 34 (disapproving offensive arms sales to Israel), Senate Roll Call 455, which failed 24\u201373.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00455.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh3-a5",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "hassan-mh3-a6",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 138",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 138 (disapproving offensive arms sales to Israel), Senate Roll Call 81, which failed 36\u201363.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00081.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "hassan-mh3-pc1",
+                "prior_position": "Voted Nay on April 3, 2025 (S.J.Res. 33 and S.J.Res. 26) and July 30, 2025 (S.J.Res. 41 and S.J.Res. 34) on motions to block offensive arms sales to Israel.",
+                "new_position": "Voted Yea on April 15, 2026 (S.J.Res. 32 and S.J.Res. 138) to disapprove offensive weapons transfers to Israel.",
+                "changed_date": "2026-04-15",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "I evaluate all sales of military equipment on a case-by-case basis. In this case, my assessment is informed by President Trump\u2019s and Prime Minister Netanyahu\u2019s reckless decision to go to war, a war that has cost American servicemembers their lives, undermined our national security, and increased costs beyond the breaking point for many American families. ... In the absence of a clear rationale and strategy for this war and given the President\u2019s failure to obtain authorization to conduct this war from the American people, I have serious questions about any supplemental expenditures for this war, let alone additional sales of weapons for the same war to Israel. ... I have and will always support Israel\u2019s right to exist and defend itself, but at this time, I do not support these sales to Israel.",
+                "explanation_date": "2026-04-15",
+                "explanation_source_url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-israel-arms-sales-votes",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "hassan-mh4-halt-fentanyl",
+            "topic": "Permanent fentanyl scheduling and HALT Fentanyl Act",
+            "statement_summary": "Hassan backed the bipartisan HALT Fentanyl Act (S. 331) to permanently classify fentanyl analogues under Schedule I and expand law enforcement tools against illicit trafficking.",
+            "verbatim_quote": "Too many families across New Hampshire have experienced the devastating effects of the fentanyl crisis. The HALT Fentanyl Act will permanently classify fentanyl analogues at the strongest level allowed under the law, boosting penalties and giving law enforcement more tools to get these deadly illicit drugs off our streets. This bill marks a step forward in combatting fentanyl and I am glad the President has signed it into law.",
+            "date": "2025-07-16",
+            "source_type": "press_release",
+            "source_url": "https://www.hassan.senate.gov/news/press-releases/signed-into-law-bipartisan-legislation-that-secures-permanent-scheduling-of-fentanyl-analogues",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hassan-mh4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on Senate passage of S. 331 (HALT Fentanyl Act), Senate Roll Call 127, which passed 84\u201316.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "hassan-mh5-road-to-housing",
+            "topic": "Housing affordability and 21st Century ROAD to Housing Act",
+            "statement_summary": "Hassan championed the bipartisan 21st Century ROAD to Housing Act (H.R. 6644) to curb institutional investor purchases of single-family homes, expand middle-class housing supply, and assist veterans buying homes.",
+            "verbatim_quote": "One of the challenges that I hear most about from people across New Hampshire is how difficult it\u2019s become for many families to afford to keep a roof over their heads. ... This bipartisan bill takes a series of major steps forward to crack down on big corporate investors that buy up housing communities, build more homes that people can afford, and restore the American dream of homeownership.",
+            "date": "2026-06-23",
+            "source_type": "press_release",
+            "source_url": "https://www.hassan.senate.gov/news/press-releases/passed-the-senate-major-bipartisan-housing-package-pushed-by-senator-hassan-that-bans-wall-street-home-purchases",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "hassan-mh5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-03-12",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on Senate passage of H.R. 6644 (21st Century ROAD to Housing Act), Senate Roll Call 53, which passed 89\u201310.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "hassan-mh5-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-22",
+                "bill_ref": "H.R. 6644",
+                "summary": "Voted Yea on the motion to concur in the House amendment to the Senate amendment to H.R. 6644, Senate Roll Call 182, which passed 85\u20135.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "S001181",
+        "id_type": "bioguide",
+        "slug": "jeanne-shaheen-nh",
+        "name": "Sen. Jeanne Shaheen",
+        "party": "Democratic",
+        "office": "U.S. Senator",
+        "where": "New Hampshire",
+        "race": "New Hampshire U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-26",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.shaheen.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/jeanne-shaheen/S001181"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "shaheen-js1-hr5371-shutdown-agreement",
+            "topic": "Ending the 2025 federal government shutdown (H.R. 5371)",
+            "statement_summary": "Shaheen voted Nay on H.R. 5371 in September and early November 2025 during the government shutdown, then co-brokered and voted Yea on the amended November 9\u201310 bipartisan deal to reopen the government, reinstate fired federal workers with back pay, and secure a Senate floor vote on ACA enhanced premium tax credits.",
+            "verbatim_quote": "There is no one in the Senate who wants to see these tax credits extended more than me. But weeks of negotiations with Republicans have made clear that they will not address health care as part of shutdown talks \u2014 and that waiting longer will only prolong the pain Americans are feeling because of the shutdown.",
+            "date": "2025-11-09",
+            "source_type": "press_release",
+            "source_url": "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-vote-to-reopen-the-government-advance-key-democratic-priorities",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "shaheen-js1-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-09-19",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Nay on the initial Senate vote on H.R. 5371 (FY2026 continuing appropriations), Senate Roll Call 528, which failed 44\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00528.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js1-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-04",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Nay on the motion to invoke cloture on the motion to proceed to H.R. 5371, Senate Roll Call 603, which failed 54\u201344.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00603.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js1-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-09",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea upon reconsideration to invoke cloture on the motion to proceed to H.R. 5371, Senate Roll Call 610, which succeeded 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "shaheen-js1-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-11-10",
+                "bill_ref": "H.R. 5371",
+                "summary": "Voted Yea on Senate passage of H.R. 5371, as amended (bipartisan package ending the government shutdown), Senate Roll Call 618, which passed 60\u201340.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00618.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "shaheen-js1-pc1",
+                "prior_position": "Voted Nay on September 19 and November 4, 2025 on advancing H.R. 5371 during the government shutdown.",
+                "new_position": "Voted Yea on November 9 (cloture) and November 10, 2025 (final passage) on the amended H.R. 5371 agreement to reopen the government.",
+                "changed_date": "2025-11-09",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "This agreement gives Democrats control of the Senate floor\u2014at a time when Republicans control every level of power\u2014on one of our top legislative priorities: Extending the enhanced premium tax credits to make health care more affordable for millions of Americans. ... I have spent years as the lead sponsor of this legislation. There is no one in the Senate who wants to see these tax credits extended more than me. But weeks of negotiations with Republicans have made clear that they will not address health care as part of shutdown talks \u2014 and that waiting longer will only prolong the pain Americans are feeling because of the shutdown.",
+                "explanation_date": "2025-11-09",
+                "explanation_source_url": "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-vote-to-reopen-the-government-advance-key-democratic-priorities",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "shaheen-js2-israel-arms-sales",
+            "topic": "Israel offensive arms sales and Gaza policy",
+            "statement_summary": "Shaheen voted Nay on resolutions blocking offensive arms sales to Israel in April 2025. Beginning in July 2025 and continuing in April 2026, she shifted to voting Yea to disapprove offensive weapons transfers and placed committee holds on offensive bomb sales, citing the Gaza humanitarian crisis, West Bank settlement expansion, and regional escalation.",
+            "verbatim_quote": "I condemn the State Department\u2019s decision to disregard the concerns I have raised and to send $6 billion in offensive weapons to Israel. While I welcome the new Israeli government\u2019s indications that it will take a different approach to Gaza, the West Bank and regional security, delivering tens of thousands of pounds of offensive bombs is premature.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-state-departments-6-billion-offensive-weapons-sale-to-israel-despite-congressional-objections",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "explained_change",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "shaheen-js2-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 33",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 33 (disapproving offensive arms sales to Israel), Senate Roll Call 165, which failed 15\u201382.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00165.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js2-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-04-03",
+                "bill_ref": "S.J.Res. 26",
+                "summary": "Voted Nay on the motion to discharge S.J.Res. 26 (disapproving offensive arms sales to Israel), Senate Roll Call 166, which failed 15\u201383.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00166.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js2-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 41",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 41 (disapproving offensive arms sales to Israel), Senate Roll Call 454, which failed 27\u201370.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "shaheen-js2-a4",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-30",
+                "bill_ref": "S.J.Res. 34",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 34 (disapproving offensive arms sales to Israel), Senate Roll Call 455, which failed 24\u201373.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00455.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "shaheen-js2-a5",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 32",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 32 (disapproving offensive arms sales to Israel), Senate Roll Call 80, which failed 40\u201359.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00080.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              },
+              {
+                "id": "shaheen-js2-a6",
+                "action_type": "roll_call_vote",
+                "date": "2026-04-15",
+                "bill_ref": "S.J.Res. 138",
+                "summary": "Voted Yea on the motion to discharge S.J.Res. 138 (disapproving offensive arms sales to Israel), Senate Roll Call 81, which failed 36\u201363.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00081.xml",
+                "archive_url": null,
+                "alignment": "diverged"
+              }
+            ],
+            "position_changes": [
+              {
+                "id": "shaheen-js2-pc1",
+                "prior_position": "Voted Nay on April 3, 2025 on S.J.Res. 33 and S.J.Res. 26 (opposing resolutions to block offensive arms sales to Israel).",
+                "new_position": "Voted Yea on July 30, 2025 (S.J.Res. 41 and S.J.Res. 34) and April 15, 2026 (S.J.Res. 32 and S.J.Res. 138) to disapprove offensive arms transfers to Israel, and placed Foreign Relations Committee holds on offensive weapons sales.",
+                "changed_date": "2025-07-30",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00454.xml",
+                "archive_url": null,
+                "explanation_status": "explained",
+                "explanation_quote": "While I welcome the new Israeli government\u2019s indications that it will take a different approach to Gaza, the West Bank and regional security, delivering tens of thousands of pounds of offensive bombs is premature. It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and Syria to withdraw from their territories, avoid re-escalation with Iran and pursue a credible path to a Palestinian state.",
+                "explanation_date": "2026-12-18",
+                "explanation_source_url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-state-departments-6-billion-offensive-weapons-sale-to-israel-despite-congressional-objections",
+                "explanation_archive_url": null
+              }
+            ]
+          },
+          {
+            "id": "shaheen-js3-reconciliation-healthcare",
+            "topic": "Health care, nutrition assistance, and budget reconciliation",
+            "statement_summary": "Shaheen opposed the One Big Beautiful Bill Act (H.R. 1) and FY2026 budget reconciliation (S. 2), warning that the measures cut Medicaid and food assistance while raising health care premiums and the national debt.",
+            "verbatim_quote": "I'm deeply disappointed that my Republican colleagues passed a bill that will rip away health care and food assistance for millions of Americans, spike health care premiums and increase energy costs for millions more, all so that the President can cut taxes for the ultra wealthy. What\u2019s worse, they're doing it on the backs of hardworking American families \u2013 making life even more expensive for the middle class to benefit the richest among us, all while driving our national debt through the roof.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-senate-passage-of-republicans-big-betrayal",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "shaheen-js3-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Nay on Senate passage of H.R. 1 (One Big Beautiful Bill Act reconciliation package), Senate Roll Call 372, which passed 50\u201350 with the Vice President breaking the tie.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js3-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Nay on Senate passage of S. 2 (FY2026 budget reconciliation bill), Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "shaheen-js4-fy26-ndaa",
+            "topic": "Public shipyards, NATO oversight, and FY2026 NDAA",
+            "statement_summary": "Shaheen helped shape and pass the bipartisan FY2026 National Defense Authorization Act to exempt public shipyards from hiring freezes, limit PFAS contamination, and place congressional oversight guardrails on NATO troop posture.",
+            "verbatim_quote": "The annual defense bill asserts Congress\u2019s oversight authority and advances policies that make us stronger and safer while improving the lives of our service members. ... I\u2019m proud that the legislation will support Granite Staters and America\u2019s national defense and readiness, including by exempting the public shipyards from hiring disruptions, limiting the spread of PFAS in military communities, repealing outdated Caesar sanctions on Syria and placing checks on the Administration's posture at NATO.",
+            "date": "2025-12-17",
+            "source_type": "press_release",
+            "source_url": "https://www.shaheen.senate.gov/news/press/senate-passes-shaheen-shaped-annual-defense-bill-with-significant-national-security-and-new-hampshire-priorities",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "shaheen-js4-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-10-09",
+                "bill_ref": "S. 2296",
+                "summary": "Voted Yea on Senate passage of S. 2296 (FY2026 National Defense Authorization Act), Senate Roll Call 570, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "shaheen-js4-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-12-17",
+                "bill_ref": "S. 1071",
+                "summary": "Voted Yea on the motion to concur in the House amendment to S. 1071 (final FY2026 National Defense Authorization Act), Senate Roll Call 648, which passed 77\u201320.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00648.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "shaheen-js5-sanctioning-russia",
+            "topic": "Sanctioning Russia and supporting Ukraine",
+            "statement_summary": "As Senate Foreign Relations Ranking Member, Shaheen championed the bipartisan Lindsey O. Graham Sanctioning Russia Act of 2026 (H.R. 5334) to impose primary and secondary sanctions on Russian energy exports, financial institutions, and shadow fleet.",
+            "verbatim_quote": "The legislation also goes well beyond tariffs. It imposes primary and secondary sanctions on Russian officials and oligarchs, foreign actors supporting Russia\u2019s war, financial institutions and the shadow fleet Russia uses to surreptitiously move energy exports.",
+            "date": "2026-09-15",
+            "source_type": "press_release",
+            "source_url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-urges-house-lawmakers-to-support-swift-passage-of-sanctioning-russia-act",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "shaheen-js5-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-08-07",
+                "bill_ref": "H.R. 5334",
+                "summary": "Voted Yea on Senate passage of H.R. 5334 (Lindsey O. Graham Sanctioning Russia Act of 2026), Senate Roll Call 224, which passed 86\u201311.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
       }
   ]
 }
