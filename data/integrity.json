@@ -7096,7 +7096,7 @@
         "id_type": "bioguide",
         "slug": "richard-blumenthal-ct",
         "name": "Sen. Richard Blumenthal",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Connecticut",
         "race": "Connecticut U.S. Senate",
@@ -7349,7 +7349,7 @@
         "id_type": "bioguide",
         "slug": "christopher-murphy-ct",
         "name": "Sen. Christopher Murphy",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Connecticut",
         "race": "Connecticut U.S. Senate",
@@ -7622,7 +7622,7 @@
         "id_type": "bioguide",
         "slug": "lisa-blunt-rochester-de",
         "name": "Sen. Lisa Blunt Rochester",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Delaware",
         "race": "Delaware U.S. Senate",
@@ -7939,7 +7939,7 @@
         "id_type": "bioguide",
         "slug": "christopher-a-coons-de",
         "name": "Sen. Christopher A. Coons",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Delaware",
         "race": "Delaware U.S. Senate",
@@ -10512,7 +10512,7 @@
         "id_type": "bioguide",
         "slug": "tammy-duckworth-il",
         "name": "Sen. Tammy Duckworth",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Illinois",
         "race": "Illinois U.S. Senate",
@@ -10809,7 +10809,7 @@
         "id_type": "bioguide",
         "slug": "richard-j-durbin-il",
         "name": "Sen. Richard J. Durbin",
-        "party": "Democrat",
+        "party": "Democratic",
         "office": "U.S. Senator",
         "where": "Illinois",
         "race": "Illinois U.S. Senate",
@@ -25721,6 +25721,456 @@
                 "bill_ref": "H.R. 11270",
                 "summary": "Voted Yea on Senate passage of H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 317, which passed 88\u20139.",
                 "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "B001261",
+        "id_type": "bioguide",
+        "slug": "john-barrasso-wy",
+        "name": "Sen. John Barrasso",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Wyoming",
+        "race": "Wyoming U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-28",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.barrasso.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/john-barrasso/B001261"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "barrasso-jb1-s5-laken-riley-act",
+            "topic": "Supporting the Laken Riley Act (S. 5)",
+            "statement_summary": "On January 20, 2025, after the Senate passed the Laken Riley Act, Barrasso called its passage a critical first step in securing the border. He voted Yea on cloture on the motion to proceed, cloture on the bill, and final passage.",
+            "verbatim_quote": "The passage of the Laken Riley Act with strong bipartisan support marks a critical first step in securing the border and making America safer. I\u2019m glad it is the first bill we are sending to President Trump\u2019s desk.",
+            "date": "2025-01-20",
+            "source_type": "press_release",
+            "source_url": "https://www.barrasso.senate.gov/newsroom-news-releases-barrasso-statement-on-senate-passage-of-the-laken-riley-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "barrasso-jb1-s5-laken-riley-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-09",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on the motion to invoke cloture on the motion to proceed to S. 5 (Laken Riley Act), Senate Roll Call 1, which succeeded 84\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb1-s5-laken-riley-act-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-17",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on the motion to invoke cloture on S. 5 (Laken Riley Act), Senate Roll Call 5, which succeeded 61\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb1-s5-laken-riley-act-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), as amended, Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "barrasso-jb2-s331-halt-fentanyl-act",
+            "topic": "Permanently scheduling fentanyl-related substances (S. 331, HALT Fentanyl Act)",
+            "statement_summary": "On March 14, 2025, Barrasso praised Senate passage of the HALT Fentanyl Act, which he cosponsored, saying it would help law enforcement stem the flow of fentanyl-related drugs. He voted Yea on cloture on the bill and on final passage.",
+            "verbatim_quote": "Passing the HALT Fentanyl Act will help turn the tide on this epidemic and enable law enforcement to stem the flow of deadly drugs across our border. This bill will save lives and start to clean up the border mess left behind by the Biden administration.",
+            "date": "2025-03-14",
+            "source_type": "press_release",
+            "source_url": "https://www.barrasso.senate.gov/barrasso-lummis-vote-to-stop-fentanyl-trafficking-across-borders/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "barrasso-jb2-s331-halt-fentanyl-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-06",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on the motion to invoke cloture on the motion to proceed to S. 331 (HALT Fentanyl Act), Senate Roll Call 110, which succeeded 82\u201312.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00110.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb2-s331-halt-fentanyl-act-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-13",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on the motion to invoke cloture on S. 331 (HALT Fentanyl Act), Senate Roll Call 124, which succeeded 84\u201315.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00124.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb2-s331-halt-fentanyl-act-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-03-14",
+                "bill_ref": "S. 331",
+                "summary": "Voted Yea on Senate passage of S. 331 (HALT Fentanyl Act), as amended, Senate Roll Call 127, which passed 84\u201316.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "barrasso-jb3-hr1-reconciliation",
+            "topic": "FY2025 budget reconciliation bill (H.R. 1)",
+            "statement_summary": "On July 1, 2025, after final passage, Barrasso said Senate Republicans had voted to put more money in people\u2019s pockets, make communities safer, and stop what he called the largest tax increase in history. He voted Yea on the motion to proceed and on final passage of H.R. 1.",
+            "verbatim_quote": "Senate Republicans kept our promises to the American people. We voted to put more money in people\u2019s pockets, to make our communities safer, and to stop the largest tax increase in history.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.barrasso.senate.gov/barrasso-statement-on-senate-passage-of-the-one-big-beautiful-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "barrasso-jb3-hr1-reconciliation-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-28",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on the motion to proceed to H.R. 1 (One Big Beautiful Bill Act), Senate Roll Call 329, which succeeded 51\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00329.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb3-hr1-reconciliation-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate final passage of H.R. 1, as amended, Senate Roll Call 372, which passed 51\u201350 with the Vice President voting Yea.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "barrasso-jb4-s2-secure-america-act",
+            "topic": "Funding ICE and Border Patrol in the Secure America Act (S. 2)",
+            "statement_summary": "On June 5, 2026, Barrasso said Senate Republicans honored a commitment to prioritize public safety by passing the Secure America Act. He voted Yea on the motion to proceed and on final passage of S. 2.",
+            "verbatim_quote": "Senate Republicans know that the first duty of government is to prioritize the safety of the American people. Today, we honored that commitment by passing the Secure America Act.",
+            "date": "2026-06-05",
+            "source_type": "press_release",
+            "source_url": "https://www.barrasso.senate.gov/barrasso-statement-on-senate-passage-of-thesecure-america-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "barrasso-jb4-s2-secure-america-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-03",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on the motion to proceed to S. 2 (Secure America Act), Senate Roll Call 136, which succeeded 53\u201346.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00136.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb4-s2-secure-america-act-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-06-05",
+                "bill_ref": "S. 2",
+                "summary": "Voted Yea on Senate passage of S. 2 (Secure America Act), as amended, Senate Roll Call 163, which passed 52\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "barrasso-jb5-hr11270-farm-bill",
+            "topic": "Opposing the Farm, Food, and National Security Act of 2026 (H.R. 11270)",
+            "statement_summary": "On December 18, 2026, Barrasso said he voted against the Farm Bill because it includes a year-round E15 mandate that he said harms small refineries in Wyoming. He voted Nay on cloture on the motion to proceed, cloture on the bill, and final passage.",
+            "verbatim_quote": "I voted against the Farm Bill because it includes a year-round E15 mandate that harms small refineries and the thousands of jobs they support in Wyoming.",
+            "date": "2026-12-18",
+            "source_type": "press_release",
+            "source_url": "https://www.barrasso.senate.gov/barrasso-statement-on-farm-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "barrasso-jb5-hr11270-farm-bill-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-14",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Nay on the motion to invoke cloture on the motion to proceed to H.R. 11270 (Farm, Food, and National Security Act of 2026), Senate Roll Call 307, which succeeded 83\u20136.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb5-hr11270-farm-bill-a2",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-17",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Nay on the motion to invoke cloture on H.R. 11270, Senate Roll Call 315, which succeeded 92\u20137.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "barrasso-jb5-hr11270-farm-bill-a3",
+                "action_type": "roll_call_vote",
+                "date": "2026-12-18",
+                "bill_ref": "H.R. 11270",
+                "summary": "Voted Nay on Senate passage of H.R. 11270, Senate Roll Call 317, which passed 88\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          }
+        ]
+      },
+      {
+        "id": "L000571",
+        "id_type": "bioguide",
+        "slug": "cynthia-m-lummis-wy",
+        "name": "Sen. Cynthia M. Lummis",
+        "party": "Republican",
+        "office": "U.S. Senator",
+        "where": "Wyoming",
+        "race": "Wyoming U.S. Senate",
+        "record_status": "incumbent",
+        "last_verified": "2026-12-28",
+        "links": [
+          {
+            "label": "Official Senate website",
+            "url": "https://www.lummis.senate.gov"
+          },
+          {
+            "label": "Congress.gov profile",
+            "url": "https://www.congress.gov/member/cynthia-lummis/L000571"
+          }
+        ],
+        "contact": null,
+        "commitments": [
+          {
+            "id": "lummis-cl1-s5-laken-riley-act",
+            "topic": "Supporting the Laken Riley Act (S. 5)",
+            "statement_summary": "On January 16, 2025, Lummis said on the Senate floor that she rose in support of the Laken Riley Act and urged the Senate to pass it. She voted Yea on cloture on the motion to proceed, cloture on the bill, and final passage.",
+            "verbatim_quote": "I rise today in support of the Laken Riley Act. Let\u2019s honor Laken\u2019s legacy by passing this bipartisan legislation to protect millions of Americans across our country.",
+            "date": "2025-01-16",
+            "source_type": "floor_speech",
+            "source_url": "https://www.lummis.senate.gov/press-releases/lummis-delivers-remarks-in-support-of-the-laken-riley-act/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "lummis-cl1-s5-laken-riley-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-09",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on the motion to invoke cloture on the motion to proceed to S. 5 (Laken Riley Act), Senate Roll Call 1, which succeeded 84\u20139.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl1-s5-laken-riley-act-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-17",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on the motion to invoke cloture on S. 5 (Laken Riley Act), Senate Roll Call 5, which succeeded 61\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl1-s5-laken-riley-act-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-01-20",
+                "bill_ref": "S. 5",
+                "summary": "Voted Yea on Senate passage of S. 5 (Laken Riley Act), as amended, Senate Roll Call 7, which passed 64\u201335.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "lummis-cl2-sconres7-budget-resolution",
+            "topic": "FY2025 Senate budget resolution (S.Con.Res. 7)",
+            "statement_summary": "On February 21, 2025, Lummis said she voted for the budget resolution, describing it as a first step toward border security, military strength, and energy production. She voted Yea on adoption of S.Con.Res. 7.",
+            "verbatim_quote": "This budget resolution isn\u2019t perfect, but it is a first step towards securing our southern border, making our military strong again, and unleashing American energy.",
+            "date": "2025-02-21",
+            "source_type": "press_release",
+            "source_url": "https://www.lummis.senate.gov/press-releases/lummis-votes-to-promote-prosperity-make-america-safe-again/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "lummis-cl2-sconres7-budget-resolution-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-02-18",
+                "bill_ref": "S.Con.Res. 7",
+                "summary": "Voted Yea on the motion to proceed to S.Con.Res. 7 (FY2025 Senate budget resolution), Senate Roll Call 58, which succeeded 50\u201347.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00058.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl2-sconres7-budget-resolution-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-02-21",
+                "bill_ref": "S.Con.Res. 7",
+                "summary": "Voted Yea on adoption of S.Con.Res. 7, as amended, Senate Roll Call 87, which was agreed to 52\u201348.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00087.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "lummis-cl3-s1582-genius-act",
+            "topic": "Stablecoin regulation in the GENIUS Act (S. 1582)",
+            "statement_summary": "On June 17, 2025, after Senate passage of the GENIUS Act, Lummis called for the Senate to turn immediately to comprehensive digital-asset market structure legislation building on that step. She voted Yea on cloture on the motion to proceed, cloture on the bill, and final passage.",
+            "verbatim_quote": "The Senate must immediately turn to passing comprehensive market structure legislation which will build on the initial step the Senate has taken today.",
+            "date": "2025-06-17",
+            "source_type": "press_release",
+            "source_url": "https://www.lummis.senate.gov/press-releases/lummis-celebrates-passage-of-stablecoin-legislation/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "lummis-cl3-s1582-genius-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-05-19",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Yea on the motion to invoke cloture on the motion to proceed to S. 1582 (GENIUS Act), Senate Roll Call 262, which succeeded 66\u201332.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00262.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl3-s1582-genius-act-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-12",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Yea on the motion to invoke cloture on S. 1582 (GENIUS Act), Senate Roll Call 312, which succeeded 67\u201327.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00312.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl3-s1582-genius-act-a3",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-17",
+                "bill_ref": "S. 1582",
+                "summary": "Voted Yea on Senate passage of S. 1582 (GENIUS Act), as amended, Senate Roll Call 318, which passed 68\u201330.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "lummis-cl4-hr1-reconciliation",
+            "topic": "FY2025 budget reconciliation bill (H.R. 1)",
+            "statement_summary": "On July 1, 2025, Lummis said she voted to advance the One Big Beautiful Bill, calling it a major step that unlocks Wyoming energy and delivers wins for working families. She voted Yea on the motion to proceed and on final passage of H.R. 1.",
+            "verbatim_quote": "While this bill certainly isn\u2019t perfect, it\u2019s a major step in the right direction that further unlocks Wyoming energy and delivers significant wins for working families across Wyoming.",
+            "date": "2025-07-01",
+            "source_type": "press_release",
+            "source_url": "https://www.lummis.senate.gov/press-releases/lummis-votes-to-secure-huge-wins-for-wyoming-in-one-big-beautiful-bill/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "lummis-cl4-hr1-reconciliation-a1",
+                "action_type": "roll_call_vote",
+                "date": "2025-06-28",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on the motion to proceed to H.R. 1 (One Big Beautiful Bill Act), Senate Roll Call 329, which succeeded 51\u201349.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00329.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              },
+              {
+                "id": "lummis-cl4-hr1-reconciliation-a2",
+                "action_type": "roll_call_vote",
+                "date": "2025-07-01",
+                "bill_ref": "H.R. 1",
+                "summary": "Voted Yea on Senate final passage of H.R. 1, as amended, Senate Roll Call 372, which passed 51\u201350 with the Vice President voting Yea.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.xml",
+                "archive_url": null,
+                "alignment": "consistent"
+              }
+            ],
+            "position_changes": []
+          },
+          {
+            "id": "lummis-cl5-hr3633-clarity-act",
+            "topic": "Advancing digital-asset market structure legislation (H.R. 3633, CLARITY Act)",
+            "statement_summary": "On September 14, 2026, ahead of the scheduled vote, Lummis said a no vote on the CLARITY Act would mean opposing ethics reforms and leaving digital-asset markets without the bill\u2019s protections. On September 15, 2026, she voted Yea on cloture on the motion to proceed to H.R. 3633, which failed 49\u201350.",
+            "verbatim_quote": "A no vote on Tuesday means opposing real ethics reforms on politicians\u2019 personal investments, handing American leadership in digital assets to our foreign competitors, and leaving Americans with zero protections in the digital asset markets.",
+            "date": "2026-09-14",
+            "source_type": "press_release",
+            "source_url": "https://www.lummis.senate.gov/press-releases/lummis-boozman-scott-release-final-clarity-act-text/",
+            "archive_url": null,
+            "status": "tested",
+            "outcome": "followed_through",
+            "right_of_reply": null,
+            "actions": [
+              {
+                "id": "lummis-cl5-hr3633-clarity-act-a1",
+                "action_type": "roll_call_vote",
+                "date": "2026-09-15",
+                "bill_ref": "H.R. 3633",
+                "summary": "Voted Yea on the motion to invoke cloture on the motion to proceed to H.R. 3633 (CLARITY Act), Senate Roll Call 234, which failed 49\u201350.",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.xml",
                 "archive_url": null,
                 "alignment": "consistent"
               }
