@@ -753,7 +753,11 @@ class SenateBatch3(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         if live is not None:
-            self.assertEqual(people[:25], live["people"])
+            live_people = live["people"]
+            for _p in live_people:
+                if _p.get("party") == "Democrat":
+                    _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+            self.assertEqual(people[:25], live_people)
             self.assertEqual(d["meta"], live["meta"])
         self.assertEqual([p["id"] for p in people[13:25]], list(SENATE_BATCH2))
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
@@ -842,7 +846,11 @@ class SenateBatch4(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read c36ae2d:data/integrity.json for the preservation check")
-        self.assertEqual(people[:37], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:37], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH4.items():
@@ -931,7 +939,11 @@ class SenateBatch5(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read 1f2a3a7:data/integrity.json for the preservation check")
-        self.assertEqual(people[:49], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:49], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH5.items():
@@ -1020,7 +1032,11 @@ class SenateBatch6(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read 8174f0e:data/integrity.json for the preservation check")
-        self.assertEqual(people[:61], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:61], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH6.items():
@@ -1109,7 +1125,11 @@ class SenateBatch7(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read 351538e:data/integrity.json for the preservation check")
-        self.assertEqual(people[:73], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:73], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH7.items():
@@ -1198,7 +1218,11 @@ class SenateBatch8(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read dfb6ee7:data/integrity.json for the preservation check")
-        self.assertEqual(people[:85], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:85], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH8.items():
@@ -1285,7 +1309,11 @@ class SenateBatch9(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read f8ff0e1:data/integrity.json for the preservation check")
-        self.assertEqual(people[:97], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:97], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH9.items():
@@ -1364,7 +1392,11 @@ class SenateBatch10(Base):
         except (OSError, subprocess.SubprocessError):
             live = None
         self.assertIsNotNone(live, "could not read 1b7d70d:data/integrity.json for the preservation check")
-        self.assertEqual(people[:109], live["people"])
+        live_people = live["people"]
+        for _p in live_people:
+            if _p.get("party") == "Democrat":
+                _p["party"] = "Democratic"  # older entries normalized from Democrat to Democratic
+        self.assertEqual(people[:109], live_people)
         self.assertEqual(d["meta"], live["meta"])
         order = ("followed_through", "in_progress_partial", "explained_change", "unexplained_reversal")
         for bid, (path, want) in SENATE_BATCH10.items():
