@@ -276,7 +276,7 @@
  },
  "certified": {
   "description": "Certified outcomes only, copied from each state's official certified results (never estimated). A state is listed under 'states' only after an official state page confirmed certification; a measure is listed under 'measures' only when its totals were read from an official certified-results page or document. yes_pct/no_pct are computed from the vote counts (2 decimals) and match the state's own percentages where it shows them. 'source_says_certified' is true only when the official source itself says the results are certified. A state listed with it false is held: the site shows nothing for it (no outcome, stamp or Official results box) until the flag is set to true.",
-  "checked": "2026-11-29",
+  "checked": "2026-12-29",
   "states": {
    "AZ": {
     "certified_date": "2026-11-23",
@@ -312,16 +312,60 @@
     "source_url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
     "note": "Certified all contests except N.C. House District 62 and District Attorney District 21, which were under recount.",
     "source_says_certified": true
+   },
+   "CA": {
+    "certified_date": "2026-12-11",
+    "certified_by": "California Secretary of State",
+    "source_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "source_says_certified": true,
+    "results_url": "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote",
+    "results_label": "California Statement of Vote",
+    "note": "U.S. House notes are filled only where the sitting member’s 119th Congress district number matches the district on the certified Statement of Vote. California’s 2026 map renumbered some districts, so those cards are left blank rather than matched by number."
+   },
+   "MO": {
+    "certified_date": "2026-12-04",
+    "certified_by": "Missouri Board of Canvassers",
+    "source_url": "https://www.sos.mo.gov/default.aspx?PageId=10693",
+    "source_says_certified": true,
+    "results_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf",
+    "results_label": "Missouri Secretary of State official results"
+   },
+   "NV": {
+    "certified_date": "2026-11-24",
+    "certified_by": "Nevada Supreme Court, sitting as the state board of canvassers",
+    "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000",
+    "source_says_certified": true,
+    "note": "The official abstract says the Secretary of State certified it as a true abstract of the votes, and the Supreme Court canvass is dated Nov. 24, 2026. Questions 6 and 7 were the second of two required votes."
+   },
+   "OH": {
+    "certified_date": "2026-12-05",
+    "certified_by": "Ohio Secretary of State",
+    "source_url": "https://www.ohiosos.gov/media-center/press-releases/",
+    "source_says_certified": true,
+    "results_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx",
+    "results_label": "Ohio Secretary of State official canvass",
+    "note": "The Secretary of State’s Dec. 5, 2026 release list says the official results were certified that day. State Issue 3 is not filled: the official canvass workbook opened for this update does not include Issue 3 totals, and the unofficial issue file still shows zeros. The U.S. Senate unexpired-term winner is not listed, because the date that term begins was not confirmed from an official source."
+   },
+   "VA": {
+    "certified_date": "2026-12-07",
+    "certified_by": "Virginia State Board of Elections",
+    "source_url": "https://townhall.virginia.gov/l/GetFile.cfm?File=meeting%5C151%5C44023%5CMinutes_ELECT_44023_v1.pdf",
+    "source_says_certified": true,
+    "results_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General",
+    "results_label": "Virginia Department of Elections official results",
+    "note": "The State Board’s Dec. 7, 2026 minutes, posted Dec. 29, 2026 and marked draft, record a unanimous vote to certify the Nov. 3 general and special elections."
+   },
+   "WA": {
+    "certified_date": "2026-12-03",
+    "certified_by": "Washington Secretary of State",
+    "source_url": "https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results",
+    "source_says_certified": true,
+    "results_url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+    "results_label": "Washington certified election results"
    }
   },
   "not_yet": {
-   "CA": "Secretary of State certifies the Statement of Vote on Dec. 11, 2026.",
-   "MA": "Governor's Council certification scheduled for Dec. 1, 2026.",
-   "MO": "Not certified as of Nov. 29, 2026 (no state certification found).",
-   "NV": "Supreme Court canvass was scheduled for Nov. 24, 2026, but no official certified results page could be confirmed on Nov. 29; the state results site still read 'unofficial'.",
-   "OH": "Secretary of State certification expected Dec. 4, 2026.",
-   "VA": "State Board of Elections certifies on Dec. 7, 2026; results site still reads 'unofficial'.",
-   "WA": "Secretary of State certifies by Dec. 3, 2026."
+   "MA": "Governor's Council certification scheduled for Dec. 1, 2026."
   },
   "measures": {
    "arizona-proposition-141": {
@@ -474,6 +518,149 @@
     "certified_date": "2026-11-24",
     "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
     "note": "Listed as 'Constitutional Amendment - Property Tax Levy Limit' (For/Against)."
+   },
+   "nevada-question-6": {
+    "outcome": "passed",
+    "yes_votes": 678152,
+    "no_votes": 388571,
+    "yes_pct": 63.57,
+    "no_pct": 36.43,
+    "certified_date": "2026-11-24",
+    "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000",
+    "note": "Second of two required votes. A majority of yes votes was enough to pass."
+   },
+   "nevada-question-7": {
+    "outcome": "passed",
+    "yes_votes": 667463,
+    "no_votes": 406720,
+    "yes_pct": 62.14,
+    "no_pct": 37.86,
+    "certified_date": "2026-11-24",
+    "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000",
+    "note": "Second of two required votes. A majority of yes votes was enough to pass."
+   },
+   "washington-initiative-645": {
+    "outcome": "failed",
+    "yes_votes": 1348772,
+    "no_votes": 1864302,
+    "yes_pct": 41.98,
+    "no_pct": 58.02,
+    "certified_date": "2026-12-03",
+    "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+   },
+   "washington-initiative-1": {
+    "outcome": "failed",
+    "yes_votes": 1486018,
+    "no_votes": 1637994,
+    "yes_pct": 47.57,
+    "no_pct": 52.43,
+    "certified_date": "2026-12-03",
+    "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+    "note": "Listed on the certified results as Initiative Measure No. IL26-001."
+   },
+   "washington-initiative-638": {
+    "outcome": "passed",
+    "yes_votes": 1784160,
+    "no_votes": 1407284,
+    "yes_pct": 55.9,
+    "no_pct": 44.1,
+    "certified_date": "2026-12-03",
+    "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+    "note": "Listed on the certified results as Initiative Measure No. IL26-638."
+   },
+   "missouri-proposition-a": {
+    "outcome": "failed",
+    "yes_votes": 788504,
+    "no_votes": 1280872,
+    "yes_pct": 38.1,
+    "no_pct": 61.9,
+    "certified_date": "2026-12-04",
+    "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf",
+    "note": "A majority of yes votes was required to approve the referred act."
+   },
+   "missouri-amendment-3": {
+    "outcome": "failed",
+    "yes_votes": 945365,
+    "no_votes": 1178101,
+    "yes_pct": 44.52,
+    "no_pct": 55.48,
+    "certified_date": "2026-12-04",
+    "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf",
+    "note": "A majority of yes votes was required."
+   },
+   "virginia-question-1": {
+    "outcome": "passed",
+    "yes_votes": 2260197,
+    "no_votes": 1335082,
+    "yes_pct": 62.87,
+    "no_pct": 37.13,
+    "certified_date": "2026-12-07",
+    "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+   },
+   "virginia-question-2": {
+    "outcome": "passed",
+    "yes_votes": 2100170,
+    "no_votes": 1528111,
+    "yes_pct": 57.88,
+    "no_pct": 42.12,
+    "certified_date": "2026-12-07",
+    "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+   },
+   "virginia-question-3": {
+    "outcome": "passed",
+    "yes_votes": 2061817,
+    "no_votes": 1559115,
+    "yes_pct": 56.94,
+    "no_pct": 43.06,
+    "certified_date": "2026-12-07",
+    "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+   },
+   "california-proposition-3": {
+    "outcome": "passed",
+    "yes_votes": 7939714,
+    "no_votes": 5102664,
+    "yes_pct": 60.88,
+    "no_pct": 39.12,
+    "certified_date": "2026-12-11",
+    "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx"
+   },
+   "california-proposition-39": {
+    "outcome": "failed",
+    "yes_votes": 5176727,
+    "no_votes": 7943414,
+    "yes_pct": 39.46,
+    "no_pct": 60.54,
+    "certified_date": "2026-12-11",
+    "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx"
+   },
+   "california-proposition-40": {
+    "outcome": "failed",
+    "yes_votes": 6303853,
+    "no_votes": 6836153,
+    "yes_pct": 47.97,
+    "no_pct": 52.03,
+    "certified_date": "2026-12-11",
+    "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx",
+    "note": "Failed with 47.97% yes. A majority was required."
+   },
+   "california-proposition-41": {
+    "outcome": "failed",
+    "yes_votes": 5770329,
+    "no_votes": 7127228,
+    "yes_pct": 44.74,
+    "no_pct": 55.26,
+    "certified_date": "2026-12-11",
+    "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx"
+   },
+   "california-proposition-42": {
+    "outcome": "passed",
+    "yes_votes": 6661449,
+    "no_votes": 6362092,
+    "yes_pct": 51.15,
+    "no_pct": 48.85,
+    "certified_date": "2026-12-11",
+    "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx",
+    "note": "Passed with 51.15% yes. Proposition 40, which the voter guide said could conflict with this measure, failed."
    }
   }
  }
