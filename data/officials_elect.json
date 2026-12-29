@@ -2,7 +2,7 @@
  "meta": {
   "description": "Optional post-election notes for officials shown on address results. Empty until results are certified. Each entry needs: kind ('fed' or 'st'), id (bioguide or Open States id of the CURRENT officeholder shown on the card), seat, elected_name, takes_office (YYYY-MM-DD), certified_date (YYYY-MM-DD) and source_url (the state's certified results). An entry missing any of these is ignored.",
   "election_date": "2026-11-03",
-  "filled": "2026-11-29: U.S. House and Senate seats in Arizona, Colorado and North Carolina, from each state's certified results. For an incumbent who won, elected_name is the name shown on their card, so the note reads 'Re-elected'. State legislative seats and other states are not filled in yet."
+  "filled": "2026-12-29: U.S. House and Senate seats in Arizona, Colorado, North Carolina, Nevada, Washington, Ohio, Missouri, Virginia and California, from each state's certified results. For an incumbent who won, elected_name is the name shown on their card, so the note reads 'Re-elected'. Ohio's U.S. Senate unexpired term is not filled. California House cards are filled only where the sitting member's district number matches the certified 2026 contest. State legislative seats are not filled in yet."
  },
  "entries": [
   {
@@ -301,6 +301,852 @@
    "takes_office": "2027-01-03",
    "certified_date": "2026-11-24",
    "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "T000468",
+   "seat": "U.S. House, Nevada District 1",
+   "elected_name": "Dina Titus",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000"
+  },
+  {
+   "kind": "fed",
+   "id": "A000369",
+   "seat": "U.S. House, Nevada District 2",
+   "elected_name": "Teresa F. Benitez-Thompson",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000"
+  },
+  {
+   "kind": "fed",
+   "id": "L000590",
+   "seat": "U.S. House, Nevada District 3",
+   "elected_name": "Susie Lee",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000"
+  },
+  {
+   "kind": "fed",
+   "id": "H001066",
+   "seat": "U.S. House, Nevada District 4",
+   "elected_name": "Steven Horsford",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-11-24",
+   "source_url": "https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000"
+  },
+  {
+   "kind": "fed",
+   "id": "D000617",
+   "seat": "U.S. House, Washington District 1",
+   "elected_name": "Suzan K. DelBene",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "L000560",
+   "seat": "U.S. House, Washington District 2",
+   "elected_name": "Rick Larsen",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "G000600",
+   "seat": "U.S. House, Washington District 3",
+   "elected_name": "Marie Gluesenkamp Perez",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "N000189",
+   "seat": "U.S. House, Washington District 4",
+   "elected_name": "Amanda McKinney",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "B001322",
+   "seat": "U.S. House, Washington District 5",
+   "elected_name": "Michael Baumgartner",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "R000621",
+   "seat": "U.S. House, Washington District 6",
+   "elected_name": "Emily Randall",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "J000298",
+   "seat": "U.S. House, Washington District 7",
+   "elected_name": "Pramila Jayapal",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "S001216",
+   "seat": "U.S. House, Washington District 8",
+   "elected_name": "Kim Schrier",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "S000510",
+   "seat": "U.S. House, Washington District 9",
+   "elected_name": "Adam Smith",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "S001159",
+   "seat": "U.S. House, Washington District 10",
+   "elected_name": "Marilyn Strickland",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-03",
+   "source_url": "https://results.votewa.gov/results/public/washington/elections/20261103"
+  },
+  {
+   "kind": "fed",
+   "id": "L000601",
+   "seat": "U.S. House, Ohio District 1",
+   "elected_name": "Greg Landsman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000490",
+   "seat": "U.S. House, Ohio District 2",
+   "elected_name": "David J. Taylor",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "B001281",
+   "seat": "U.S. House, Ohio District 3",
+   "elected_name": "Joyce Beatty",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "J000289",
+   "seat": "U.S. House, Ohio District 4",
+   "elected_name": "Jim Jordan",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "L000566",
+   "seat": "U.S. House, Ohio District 5",
+   "elected_name": "Robert E. Latta",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "R000619",
+   "seat": "U.S. House, Ohio District 6",
+   "elected_name": "Michael A. Rulli",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "M001222",
+   "seat": "U.S. House, Ohio District 7",
+   "elected_name": "Brian Poindexter",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "D000626",
+   "seat": "U.S. House, Ohio District 8",
+   "elected_name": "Warren Davidson",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "K000009",
+   "seat": "U.S. House, Ohio District 9",
+   "elected_name": "Marcy Kaptur",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000463",
+   "seat": "U.S. House, Ohio District 10",
+   "elected_name": "Kristina Knickerbocker",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "B001313",
+   "seat": "U.S. House, Ohio District 11",
+   "elected_name": "Shontel M. Brown",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "B001306",
+   "seat": "U.S. House, Ohio District 12",
+   "elected_name": "Troy Balderson",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "S001223",
+   "seat": "U.S. House, Ohio District 13",
+   "elected_name": "Emilia Strong Sykes",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "J000295",
+   "seat": "U.S. House, Ohio District 14",
+   "elected_name": "David P. Joyce",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001126",
+   "seat": "U.S. House, Ohio District 15",
+   "elected_name": "Don Leonard",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-05",
+   "source_url": "https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "B001324",
+   "seat": "U.S. House, Missouri District 1",
+   "elected_name": "Wesley Bell",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "W000812",
+   "seat": "U.S. House, Missouri District 2",
+   "elected_name": "Fred Wellman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "O000177",
+   "seat": "U.S. House, Missouri District 3",
+   "elected_name": "Robert F. Onder, Jr.",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "A000379",
+   "seat": "U.S. House, Missouri District 4",
+   "elected_name": "Mark Alford",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "C001061",
+   "seat": "U.S. House, Missouri District 5",
+   "elected_name": "Emanuel Cleaver",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "G000546",
+   "seat": "U.S. House, Missouri District 6",
+   "elected_name": "Chris Stigall",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "B001316",
+   "seat": "U.S. House, Missouri District 7",
+   "elected_name": "Eric Burlison",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "S001195",
+   "seat": "U.S. House, Missouri District 8",
+   "elected_name": "Jason Smith",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-04",
+   "source_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
+  },
+  {
+   "kind": "fed",
+   "id": "W000805",
+   "seat": "U.S. Senate, Virginia",
+   "elected_name": "Mark R. Warner",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "W000804",
+   "seat": "U.S. House, Virginia District 1",
+   "elected_name": "Shannon L. Taylor",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "K000399",
+   "seat": "U.S. House, Virginia District 2",
+   "elected_name": "Elaine G. Luria",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "S000185",
+   "seat": "U.S. House, Virginia District 3",
+   "elected_name": "Robert C. \"Bobby\" Scott",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "M001227",
+   "seat": "U.S. House, Virginia District 4",
+   "elected_name": "Jennifer L. McClellan",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "M001239",
+   "seat": "U.S. House, Virginia District 5",
+   "elected_name": "John J. McGuire III",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "C001118",
+   "seat": "U.S. House, Virginia District 6",
+   "elected_name": "Ben Cline",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "V000138",
+   "seat": "U.S. House, Virginia District 7",
+   "elected_name": "Eugene Simon Vindman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "B001292",
+   "seat": "U.S. House, Virginia District 8",
+   "elected_name": "Donald S. Beyer, Jr.",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "G000568",
+   "seat": "U.S. House, Virginia District 9",
+   "elected_name": "H. Morgan Griffith",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "S001230",
+   "seat": "U.S. House, Virginia District 10",
+   "elected_name": "Suhas Subramanyam",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "W000831",
+   "seat": "U.S. House, Virginia District 11",
+   "elected_name": "James R. Walkinshaw",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-07",
+   "source_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General"
+  },
+  {
+   "kind": "fed",
+   "id": "G000607",
+   "seat": "U.S. House, California District 1",
+   "elected_name": "Mike McGuire",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "H001068",
+   "seat": "U.S. House, California District 2",
+   "elected_name": "Jared Huffman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000460",
+   "seat": "U.S. House, California District 4",
+   "elected_name": "Eric Jones",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "M001177",
+   "seat": "U.S. House, California District 5",
+   "elected_name": "Tom McClintock",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "M001163",
+   "seat": "U.S. House, California District 7",
+   "elected_name": "Doris O. Matsui",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "G000559",
+   "seat": "U.S. House, California District 8",
+   "elected_name": "John Garamendi",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "H001090",
+   "seat": "U.S. House, California District 9",
+   "elected_name": "Josh Harder",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "D000623",
+   "seat": "U.S. House, California District 10",
+   "elected_name": "Mark DeSaulnier",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "S001231",
+   "seat": "U.S. House, California District 12",
+   "elected_name": "Lateefah Simon",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "G000605",
+   "seat": "U.S. House, California District 13",
+   "elected_name": "Adam Gray",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "W000832",
+   "seat": "U.S. House, California District 14",
+   "elected_name": "Aisha Wahab",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "M001225",
+   "seat": "U.S. House, California District 15",
+   "elected_name": "Kevin Mullin",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "L000607",
+   "seat": "U.S. House, California District 16",
+   "elected_name": "Sam T. Liccardo",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "K000389",
+   "seat": "U.S. House, California District 17",
+   "elected_name": "Ro Khanna",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "L000397",
+   "seat": "U.S. House, California District 18",
+   "elected_name": "Zoe Lofgren",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "P000613",
+   "seat": "U.S. House, California District 19",
+   "elected_name": "Jimmy Panetta",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "F000480",
+   "seat": "U.S. House, California District 20",
+   "elected_name": "Vince Fong",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001059",
+   "seat": "U.S. House, California District 21",
+   "elected_name": "Jim Costa",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "V000129",
+   "seat": "U.S. House, California District 22",
+   "elected_name": "Randy Villegas",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "O000019",
+   "seat": "U.S. House, California District 23",
+   "elected_name": "Jay Obernolte",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001112",
+   "seat": "U.S. House, California District 24",
+   "elected_name": "Salud O. Carbajal",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "R000599",
+   "seat": "U.S. House, California District 25",
+   "elected_name": "Raul Ruiz",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "W000830",
+   "seat": "U.S. House, California District 27",
+   "elected_name": "George Whitesides",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001080",
+   "seat": "U.S. House, California District 28",
+   "elected_name": "Judy Chu",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "R000620",
+   "seat": "U.S. House, California District 29",
+   "elected_name": "Luz M. Rivas",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "F000483",
+   "seat": "U.S. House, California District 30",
+   "elected_name": "Laura Friedman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001123",
+   "seat": "U.S. House, California District 31",
+   "elected_name": "Gilbert Ray Cisneros, Jr.",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "S000344",
+   "seat": "U.S. House, California District 32",
+   "elected_name": "Brad Sherman",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "A000371",
+   "seat": "U.S. House, California District 33",
+   "elected_name": "Pete Aguilar",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "G000585",
+   "seat": "U.S. House, California District 34",
+   "elected_name": "Angela Gonzales-Torres",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000474",
+   "seat": "U.S. House, California District 35",
+   "elected_name": "Norma J. Torres",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "L000582",
+   "seat": "U.S. House, California District 36",
+   "elected_name": "Ted Lieu",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "K000400",
+   "seat": "U.S. House, California District 37",
+   "elected_name": "Sydney Kamlager-Dove",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000472",
+   "seat": "U.S. House, California District 39",
+   "elected_name": "Mark Takano",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "K000397",
+   "seat": "U.S. House, California District 40",
+   "elected_name": "Ken Calvert",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "G000598",
+   "seat": "U.S. House, California District 42",
+   "elected_name": "Robert Garcia",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "W000187",
+   "seat": "U.S. House, California District 43",
+   "elected_name": "Maxine Waters",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "B001300",
+   "seat": "U.S. House, California District 44",
+   "elected_name": "Nanette Diaz Barragán",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "T000491",
+   "seat": "U.S. House, California District 45",
+   "elected_name": "Derek Tran",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "C001110",
+   "seat": "U.S. House, California District 46",
+   "elected_name": "J. Luis Correa",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "M001241",
+   "seat": "U.S. House, California District 47",
+   "elected_name": "Dave Min",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "L000593",
+   "seat": "U.S. House, California District 49",
+   "elected_name": "Mike Levin",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "P000608",
+   "seat": "U.S. House, California District 50",
+   "elected_name": "Scott H. Peters",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "J000305",
+   "seat": "U.S. House, California District 51",
+   "elected_name": "Sara Jacobs",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
+  },
+  {
+   "kind": "fed",
+   "id": "V000130",
+   "seat": "U.S. House, California District 52",
+   "elected_name": "Juan Vargas",
+   "takes_office": "2027-01-03",
+   "certified_date": "2026-12-11",
+   "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.xlsx"
   }
  ]
 }

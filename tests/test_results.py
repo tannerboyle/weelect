@@ -63,7 +63,7 @@ class LinksData(unittest.TestCase):
 class Stamp(unittest.TestCase):
     def test_outcome_requires_certified_sourced_data(self):
         it = first_measure()
-        self.assertIsNone(rs.outcome(it))  # California has not certified (Dec. 11)
+        self.assertIsNone(rs.outcome(ms_mod.get("massachusetts-question-1")))  # Massachusetts is not filled
         self.assertIsNone(rs.outcome(dict(it, outcome="passed")))
         self.assertIsNone(rs.outcome(dict(it, outcome="passed", certified_date="2026-12-05")))
         self.assertIsNone(rs.outcome(dict(it, **dict(FAKE, outcome="won"))))
@@ -137,7 +137,7 @@ class Pages(unittest.TestCase):
         return r, r.get_data(as_text=True)
 
     def test_measure_page_box_switches_by_date(self):
-        it = first_measure()
+        it = ms_mod.get("massachusetts-question-1")  # still uncertified; California's first measure is now certified
         r, html = self.get(f"/measures/{it['id']}", BEFORE)
         self.assertEqual(r.status_code, 200)
         self.assertIn('class="offres"', html)
@@ -201,6 +201,10 @@ class Pages(unittest.TestCase):
         self.assertIn("that were on the Nov. 3, 2026 ballot", idx)
 
     def test_certified_state_box_wording(self):
+        self.assertIsNone(rs.outcome(ms_mod.get("ohio-issue-3")))
+        _, oh = self.get("/measures/ohio-issue-3", AFTER)
+        self.assertIn("Ohio certified its results on Dec. 5, 2026.", oh)
+        self.assertNotIn("ms-stamp", oh)
         _, html = self.get("/measures/arizona-proposition-318", AFTER)
         self.assertIn("Arizona certified its results on Nov. 23, 2026.", html)
         self.assertNotIn("Counts are unofficial until the state certifies them.", html)
@@ -212,7 +216,7 @@ class Pages(unittest.TestCase):
         self.assertIsNone(rs.certified_state("FL"))
         self.assertIsNotNone(rs.held_state("FL"))
         self.assertIsNone(rs.box("FL", AFTER))
-        for st in ("AZ", "CO", "MI", "NC"):
+        for st in ("AZ", "CO", "MI", "NC", "CA", "MO", "NV", "OH", "VA", "WA"):
             self.assertIsNotNone(rs.certified_state(st), st)
             self.assertIsNone(rs.held_state(st), st)
         _, html = self.get("/measures/florida-amendment-3", AFTER)
@@ -221,7 +225,10 @@ class Pages(unittest.TestCase):
         self.assertIn("What it proposed.", html)
         _, recap = self.get("/results", AFTER)
         self.assertNotIn("Florida", recap)
-        self.assertIn("9 passed · 4 failed", recap)
+        self.assertIn("17 passed · 11 failed", recap)
+        self.assertIn("California", recap)
+        self.assertIn("Nevada", recap)
+        self.assertNotIn("Require photo ID to vote", recap)  # Ohio Issue 3 totals were not in the official canvass file
 
     def test_held_state_switches_on_with_one_flag(self):
         doc = json.loads(_read(rs.LINKS_PATH))
@@ -292,6 +299,10 @@ class OfficialsElect(unittest.TestCase):
             n = rs.elect_note("fed", "S001183", "David Schweikert")
             self.assertEqual(n["text"], "Amish Shah was elected to this seat on Nov. 3, 2026 and takes office Jan. 3, 2027.")
             self.assertTrue(rs.elect_note("fed", "G000565", "Paul A. Gosar")["reelected"])
+            self.assertTrue(rs.elect_note("fed", "W000805", "Mark R. Warner")["reelected"])
+            self.assertEqual(rs.elect_note("fed", "W000804", "Robert J. Wittman")["elected_name"], "Shannon L. Taylor")
+            self.assertIsNone(rs.elect_note("fed", "H001104", "Jon Husted"))  # Ohio Senate take-office date not confirmed
+            self.assertIsNone(rs.elect_note("fed", "K000401", "Kevin Kiley"))  # CA district number does not match the 2026 contest
 
     def test_note_wording_and_expiry(self):
         with self.entries(self.ENTRY), mock.patch("results.today", return_value=AFTER):
